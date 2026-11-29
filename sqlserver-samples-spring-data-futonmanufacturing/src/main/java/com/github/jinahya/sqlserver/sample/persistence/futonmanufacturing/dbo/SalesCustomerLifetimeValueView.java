@@ -32,7 +32,8 @@ import jakarta.persistence.Table;
 @Entity(name = "DboSalesCustomerLifetimeValueView")
 @Table(schema = MappedSalesCustomerLifetimeValueView.TABLE_SCHEMA,
        name = MappedSalesCustomerLifetimeValueView.TABLE_NAME)
-public class SalesCustomerLifetimeValueView extends MappedSalesCustomerLifetimeValueView {
+public class SalesCustomerLifetimeValueView
+        extends MappedSalesCustomerLifetimeValueView {
 
     // -------------------------------------------------------------------------------- CONSTRUCTORS
 

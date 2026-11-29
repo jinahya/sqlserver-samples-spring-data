@@ -5,7 +5,8 @@ import com.github.jinahya.sqlserver.sample.persistence.futonmanufacturing.dbo.Un
 import org.springframework.stereotype.Repository;
 
 /**
- * A repository for {@link UnitOfMeasure}, the {@code dbo.UnitOfMeasure} table of FutonManufacturing.
+ * A repository for {@link UnitOfMeasure}, the {@code dbo.UnitOfMeasure} table of
+ * FutonManufacturing.
  * <p>
  * The id is {@link Integer}.
  *

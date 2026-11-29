@@ -40,30 +40,33 @@ import jakarta.persistence.Table;
 @Entity(name = "PurchasingPurchaseOrderLine")
 @Table(schema = MappedPurchaseOrderLine.TABLE_SCHEMA, name = MappedPurchaseOrderLine.TABLE_NAME,
        comment = "Detail lines from supplier purchase orders")
-public class PurchaseOrderLine extends MappedPurchaseOrderLine {
+public class PurchaseOrderLine
+        extends MappedPurchaseOrderLine {
 
     /**
      * The name of the attribute of the
-     * {@code FK_Purchasing_PurchaseOrderLines_PurchaseOrderID_Purchasing_PurchaseOrders} foreign key. The value is
-     * {@value}.
+     * {@code FK_Purchasing_PurchaseOrderLines_PurchaseOrderID_Purchasing_PurchaseOrders} foreign
+     * key. The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_PURCHASE_ORDER = "purchaseOrder";
 
     /**
-     * The name of the attribute of the {@code FK_Purchasing_PurchaseOrderLines_StockItemID_Warehouse_StockItems}
-     * foreign key. The value is {@value}.
+     * The name of the attribute of the
+     * {@code FK_Purchasing_PurchaseOrderLines_StockItemID_Warehouse_StockItems} foreign key. The
+     * value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_STOCK_ITEM = "stockItem";
 
     /**
-     * The name of the attribute of the {@code FK_Purchasing_PurchaseOrderLines_PackageTypeID_Warehouse_PackageTypes}
-     * foreign key. The value is {@value}.
+     * The name of the attribute of the
+     * {@code FK_Purchasing_PurchaseOrderLines_PackageTypeID_Warehouse_PackageTypes} foreign key.
+     * The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_PACKAGE_TYPE = "packageType";
 
     /**
-     * The name of the attribute of the {@code FK_Purchasing_PurchaseOrderLines_Application_People} foreign key. The
-     * value is {@value}.
+     * The name of the attribute of the {@code FK_Purchasing_PurchaseOrderLines_Application_People}
+     * foreign key. The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_LAST_EDITED_BY_PERSON = "lastEditedByPerson";
 
@@ -80,7 +83,8 @@ public class PurchaseOrderLine extends MappedPurchaseOrderLine {
 
     /**
      * Returns the {@code PurchaseOrder} which the
-     * {@code FK_Purchasing_PurchaseOrderLines_PurchaseOrderID_Purchasing_PurchaseOrders} foreign key references.
+     * {@code FK_Purchasing_PurchaseOrderLines_PurchaseOrderID_Purchasing_PurchaseOrders} foreign
+     * key references.
      *
      * @return the {@code PurchaseOrder} referenced; {@code null} when none is.
      */
@@ -90,8 +94,8 @@ public class PurchaseOrderLine extends MappedPurchaseOrderLine {
 
     /**
      * Replaces the {@code PurchaseOrder} which the
-     * {@code FK_Purchasing_PurchaseOrderLines_PurchaseOrderID_Purchasing_PurchaseOrders} foreign key references, and
-     * the value of the column it consists of.
+     * {@code FK_Purchasing_PurchaseOrderLines_PurchaseOrderID_Purchasing_PurchaseOrders} foreign
+     * key references, and the value of the column it consists of.
      *
      * @param purchaseOrder the {@code PurchaseOrder} to reference; {@code null} for none.
      */
@@ -103,8 +107,9 @@ public class PurchaseOrderLine extends MappedPurchaseOrderLine {
     // ----------------------------------------------------------------------------------- stockItem
 
     /**
-     * Returns the {@code StockItem} which the {@code FK_Purchasing_PurchaseOrderLines_StockItemID_Warehouse_StockItems}
-     * foreign key references.
+     * Returns the {@code StockItem} which the
+     * {@code FK_Purchasing_PurchaseOrderLines_StockItemID_Warehouse_StockItems} foreign key
+     * references.
      *
      * @return the {@code StockItem} referenced; {@code null} when none is.
      */
@@ -114,8 +119,8 @@ public class PurchaseOrderLine extends MappedPurchaseOrderLine {
 
     /**
      * Replaces the {@code StockItem} which the
-     * {@code FK_Purchasing_PurchaseOrderLines_StockItemID_Warehouse_StockItems} foreign key references, and the value
-     * of the column it consists of.
+     * {@code FK_Purchasing_PurchaseOrderLines_StockItemID_Warehouse_StockItems} foreign key
+     * references, and the value of the column it consists of.
      *
      * @param stockItem the {@code StockItem} to reference; {@code null} for none.
      */
@@ -128,7 +133,8 @@ public class PurchaseOrderLine extends MappedPurchaseOrderLine {
 
     /**
      * Returns the {@code PackageType} which the
-     * {@code FK_Purchasing_PurchaseOrderLines_PackageTypeID_Warehouse_PackageTypes} foreign key references.
+     * {@code FK_Purchasing_PurchaseOrderLines_PackageTypeID_Warehouse_PackageTypes} foreign key
+     * references.
      *
      * @return the {@code PackageType} referenced; {@code null} when none is.
      */
@@ -138,8 +144,8 @@ public class PurchaseOrderLine extends MappedPurchaseOrderLine {
 
     /**
      * Replaces the {@code PackageType} which the
-     * {@code FK_Purchasing_PurchaseOrderLines_PackageTypeID_Warehouse_PackageTypes} foreign key references, and the
-     * value of the column it consists of.
+     * {@code FK_Purchasing_PurchaseOrderLines_PackageTypeID_Warehouse_PackageTypes} foreign key
+     * references, and the value of the column it consists of.
      *
      * @param packageType the {@code PackageType} to reference; {@code null} for none.
      */
@@ -151,8 +157,8 @@ public class PurchaseOrderLine extends MappedPurchaseOrderLine {
     // -------------------------------------------------------------------------- lastEditedByPerson
 
     /**
-     * Returns the {@code Person} which the {@code FK_Purchasing_PurchaseOrderLines_Application_People} foreign key
-     * references.
+     * Returns the {@code Person} which the
+     * {@code FK_Purchasing_PurchaseOrderLines_Application_People} foreign key references.
      *
      * @return the {@code Person} referenced; {@code null} when none is.
      */
@@ -161,8 +167,9 @@ public class PurchaseOrderLine extends MappedPurchaseOrderLine {
     }
 
     /**
-     * Replaces the {@code Person} which the {@code FK_Purchasing_PurchaseOrderLines_Application_People} foreign key
-     * references, and the value of the column it consists of.
+     * Replaces the {@code Person} which the
+     * {@code FK_Purchasing_PurchaseOrderLines_Application_People} foreign key references, and the
+     * value of the column it consists of.
      *
      * @param lastEditedByPerson the {@code Person} to reference; {@code null} for none.
      */

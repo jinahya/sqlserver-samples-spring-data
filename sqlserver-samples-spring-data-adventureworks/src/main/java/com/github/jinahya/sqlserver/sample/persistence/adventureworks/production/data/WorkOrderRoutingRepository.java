@@ -6,9 +6,11 @@ import com.github.jinahya.sqlserver.sample.persistence.adventureworks.production
 import org.springframework.stereotype.Repository;
 
 /**
- * A repository for {@link WorkOrderRouting}, the {@code Production.WorkOrderRouting} table of AdventureWorks.
+ * A repository for {@link WorkOrderRouting}, the {@code Production.WorkOrderRouting} table of
+ * AdventureWorks.
  * <p>
- * The id is {@link WorkOrderRoutingId}, upstream's id class, which the entity names with {@code @IdClass}.
+ * The id is {@link WorkOrderRoutingId}, upstream's id class, which the entity names with
+ * {@code @IdClass}.
  *
  * @see WorkOrderRouting
  */

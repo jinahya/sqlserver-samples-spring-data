@@ -9,19 +9,20 @@ import com.github.jinahya.sqlserver.sample.persistence.adventureworks.production
  * Tests {@link ProductModelProductDescriptionCultureRepository} against AdventureWorks, through
  * {@link _Repository_SpringBootIT}.
  * <p>
- * See that class for the context and the transactions. Needs the database of {@code application.yaml} up, with
- * AdventureWorks loaded; see that file.
+ * See that class for the context and the transactions. Needs the database of
+ * {@code application.yaml} up, with AdventureWorks loaded; see that file.
  */
 class ProductModelProductDescriptionCultureRepository_SpringBootIT
         extends _Repository_SpringBootIT<ProductModelProductDescriptionCultureRepository,
-                                         ProductModelProductDescriptionCulture,
-                                         ProductModelProductDescriptionCultureId> {
+        ProductModelProductDescriptionCulture,
+        ProductModelProductDescriptionCultureId> {
 
     /**
      * Creates a new instance.
      */
     ProductModelProductDescriptionCultureRepository_SpringBootIT() {
-        super(ProductModelProductDescriptionCultureRepository.class, ProductModelProductDescriptionCulture.class,
+        super(ProductModelProductDescriptionCultureRepository.class,
+              ProductModelProductDescriptionCulture.class,
               ProductModelProductDescriptionCultureId.class);
     }
 }

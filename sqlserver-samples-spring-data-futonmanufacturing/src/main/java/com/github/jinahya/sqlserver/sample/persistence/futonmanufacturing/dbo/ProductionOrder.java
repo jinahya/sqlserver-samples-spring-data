@@ -45,20 +45,24 @@ import jakarta.persistence.UniqueConstraint;
                )
        }
 )
-public class ProductionOrder extends MappedProductionOrder {
+public class ProductionOrder
+        extends MappedProductionOrder {
 
     /**
-     * The name of the attribute of the {@code FK_ProdOrder_Item} foreign key. The value is {@value}.
+     * The name of the attribute of the {@code FK_ProdOrder_Item} foreign key. The value is
+     * {@value}.
      */
     public static final String ATTRIBUTE_NAME_ITEM = "item";
 
     /**
-     * The name of the attribute of the {@code FK_ProdOrder_Warehouse} foreign key. The value is {@value}.
+     * The name of the attribute of the {@code FK_ProdOrder_Warehouse} foreign key. The value is
+     * {@value}.
      */
     public static final String ATTRIBUTE_NAME_WAREHOUSE = "warehouse";
 
     /**
-     * The name of the attribute of the {@code FK_ProdOrder_WorkCenter} foreign key. The value is {@value}.
+     * The name of the attribute of the {@code FK_ProdOrder_WorkCenter} foreign key. The value is
+     * {@value}.
      */
     public static final String ATTRIBUTE_NAME_WORK_CENTER = "workCenter";
 
@@ -83,8 +87,8 @@ public class ProductionOrder extends MappedProductionOrder {
     }
 
     /**
-     * Replaces the {@code Item} which the {@code FK_ProdOrder_Item} foreign key references, and the value of the column
-     * it consists of.
+     * Replaces the {@code Item} which the {@code FK_ProdOrder_Item} foreign key references, and the
+     * value of the column it consists of.
      *
      * @param item the {@code Item} to reference; {@code null} for none.
      */
@@ -96,7 +100,8 @@ public class ProductionOrder extends MappedProductionOrder {
     // ----------------------------------------------------------------------------------- warehouse
 
     /**
-     * Returns the {@code Warehouse} which the {@code FK_ProdOrder_Warehouse} foreign key references.
+     * Returns the {@code Warehouse} which the {@code FK_ProdOrder_Warehouse} foreign key
+     * references.
      *
      * @return the {@code Warehouse} referenced; {@code null} when none is.
      */
@@ -105,8 +110,8 @@ public class ProductionOrder extends MappedProductionOrder {
     }
 
     /**
-     * Replaces the {@code Warehouse} which the {@code FK_ProdOrder_Warehouse} foreign key references, and the value of
-     * the column it consists of.
+     * Replaces the {@code Warehouse} which the {@code FK_ProdOrder_Warehouse} foreign key
+     * references, and the value of the column it consists of.
      *
      * @param warehouse the {@code Warehouse} to reference; {@code null} for none.
      */
@@ -118,7 +123,8 @@ public class ProductionOrder extends MappedProductionOrder {
     // ---------------------------------------------------------------------------------- workCenter
 
     /**
-     * Returns the {@code WorkCenter} which the {@code FK_ProdOrder_WorkCenter} foreign key references.
+     * Returns the {@code WorkCenter} which the {@code FK_ProdOrder_WorkCenter} foreign key
+     * references.
      *
      * @return the {@code WorkCenter} referenced; {@code null} when none is.
      */
@@ -127,8 +133,8 @@ public class ProductionOrder extends MappedProductionOrder {
     }
 
     /**
-     * Replaces the {@code WorkCenter} which the {@code FK_ProdOrder_WorkCenter} foreign key references, and the value
-     * of the column it consists of.
+     * Replaces the {@code WorkCenter} which the {@code FK_ProdOrder_WorkCenter} foreign key
+     * references, and the value of the column it consists of.
      *
      * @param workCenter the {@code WorkCenter} to reference; {@code null} for none.
      */

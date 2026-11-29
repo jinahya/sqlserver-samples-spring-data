@@ -6,13 +6,15 @@ import com.github.jinahya.sqlserver.sample.persistence.adventureworks.production
 import com.github.jinahya.sqlserver.sample.persistence.adventureworks.production.data.ProductInventoryRepository;
 
 /**
- * Tests {@link ProductInventoryRepository} against AdventureWorks, through {@link _Repository_SpringBootIT}.
+ * Tests {@link ProductInventoryRepository} against AdventureWorks, through
+ * {@link _Repository_SpringBootIT}.
  * <p>
- * See that class for the context and the transactions. Needs the database of {@code application.yaml} up, with
- * AdventureWorks loaded; see that file.
+ * See that class for the context and the transactions. Needs the database of
+ * {@code application.yaml} up, with AdventureWorks loaded; see that file.
  */
 class ProductInventoryRepository_SpringBootIT
-        extends _Repository_SpringBootIT<ProductInventoryRepository, ProductInventory, ProductInventoryId> {
+        extends
+        _Repository_SpringBootIT<ProductInventoryRepository, ProductInventory, ProductInventoryId> {
 
     /**
      * Creates a new instance.

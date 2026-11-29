@@ -5,8 +5,8 @@ import com.github.jinahya.sqlserver.sample.persistence.adventureworks.production
 import org.springframework.stereotype.Repository;
 
 /**
- * A repository for {@link TransactionHistoryArchive}, the {@code Production.TransactionHistoryArchive} table of
- * AdventureWorks.
+ * A repository for {@link TransactionHistoryArchive}, the
+ * {@code Production.TransactionHistoryArchive} table of AdventureWorks.
  * <p>
  * The id is {@link Integer}.
  *

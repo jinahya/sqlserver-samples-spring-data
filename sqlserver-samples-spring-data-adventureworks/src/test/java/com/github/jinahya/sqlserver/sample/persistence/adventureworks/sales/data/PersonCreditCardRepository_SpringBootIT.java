@@ -6,13 +6,15 @@ import com.github.jinahya.sqlserver.sample.persistence.adventureworks.sales.Pers
 import com.github.jinahya.sqlserver.sample.persistence.adventureworks.sales.data.PersonCreditCardRepository;
 
 /**
- * Tests {@link PersonCreditCardRepository} against AdventureWorks, through {@link _Repository_SpringBootIT}.
+ * Tests {@link PersonCreditCardRepository} against AdventureWorks, through
+ * {@link _Repository_SpringBootIT}.
  * <p>
- * See that class for the context and the transactions. Needs the database of {@code application.yaml} up, with
- * AdventureWorks loaded; see that file.
+ * See that class for the context and the transactions. Needs the database of
+ * {@code application.yaml} up, with AdventureWorks loaded; see that file.
  */
 class PersonCreditCardRepository_SpringBootIT
-        extends _Repository_SpringBootIT<PersonCreditCardRepository, PersonCreditCard, PersonCreditCardId> {
+        extends
+        _Repository_SpringBootIT<PersonCreditCardRepository, PersonCreditCard, PersonCreditCardId> {
 
     /**
      * Creates a new instance.

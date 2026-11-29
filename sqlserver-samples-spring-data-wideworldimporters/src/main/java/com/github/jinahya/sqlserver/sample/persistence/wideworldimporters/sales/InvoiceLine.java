@@ -40,29 +40,32 @@ import jakarta.persistence.Table;
 @Entity(name = "SalesInvoiceLine")
 @Table(schema = MappedInvoiceLine.TABLE_SCHEMA, name = MappedInvoiceLine.TABLE_NAME,
        comment = "Detail lines from customer invoices")
-public class InvoiceLine extends MappedInvoiceLine {
+public class InvoiceLine
+        extends MappedInvoiceLine {
 
     /**
-     * The name of the attribute of the {@code FK_Sales_InvoiceLines_InvoiceID_Sales_Invoices} foreign key. The value is
-     * {@value}.
+     * The name of the attribute of the {@code FK_Sales_InvoiceLines_InvoiceID_Sales_Invoices}
+     * foreign key. The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_INVOICE = "invoice";
 
     /**
-     * The name of the attribute of the {@code FK_Sales_InvoiceLines_StockItemID_Warehouse_StockItems} foreign key. The
-     * value is {@value}.
+     * The name of the attribute of the
+     * {@code FK_Sales_InvoiceLines_StockItemID_Warehouse_StockItems} foreign key. The value is
+     * {@value}.
      */
     public static final String ATTRIBUTE_NAME_STOCK_ITEM = "stockItem";
 
     /**
-     * The name of the attribute of the {@code FK_Sales_InvoiceLines_PackageTypeID_Warehouse_PackageTypes} foreign key.
-     * The value is {@value}.
+     * The name of the attribute of the
+     * {@code FK_Sales_InvoiceLines_PackageTypeID_Warehouse_PackageTypes} foreign key. The value is
+     * {@value}.
      */
     public static final String ATTRIBUTE_NAME_PACKAGE_TYPE = "packageType";
 
     /**
-     * The name of the attribute of the {@code FK_Sales_InvoiceLines_Application_People} foreign key. The value is
-     * {@value}.
+     * The name of the attribute of the {@code FK_Sales_InvoiceLines_Application_People} foreign
+     * key. The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_LAST_EDITED_BY_PERSON = "lastEditedByPerson";
 
@@ -78,8 +81,8 @@ public class InvoiceLine extends MappedInvoiceLine {
     // ------------------------------------------------------------------------------------- invoice
 
     /**
-     * Returns the {@code Invoice} which the {@code FK_Sales_InvoiceLines_InvoiceID_Sales_Invoices} foreign key
-     * references.
+     * Returns the {@code Invoice} which the {@code FK_Sales_InvoiceLines_InvoiceID_Sales_Invoices}
+     * foreign key references.
      *
      * @return the {@code Invoice} referenced; {@code null} when none is.
      */
@@ -88,8 +91,8 @@ public class InvoiceLine extends MappedInvoiceLine {
     }
 
     /**
-     * Replaces the {@code Invoice} which the {@code FK_Sales_InvoiceLines_InvoiceID_Sales_Invoices} foreign key
-     * references, and the value of the column it consists of.
+     * Replaces the {@code Invoice} which the {@code FK_Sales_InvoiceLines_InvoiceID_Sales_Invoices}
+     * foreign key references, and the value of the column it consists of.
      *
      * @param invoice the {@code Invoice} to reference; {@code null} for none.
      */
@@ -101,8 +104,8 @@ public class InvoiceLine extends MappedInvoiceLine {
     // ----------------------------------------------------------------------------------- stockItem
 
     /**
-     * Returns the {@code StockItem} which the {@code FK_Sales_InvoiceLines_StockItemID_Warehouse_StockItems} foreign
-     * key references.
+     * Returns the {@code StockItem} which the
+     * {@code FK_Sales_InvoiceLines_StockItemID_Warehouse_StockItems} foreign key references.
      *
      * @return the {@code StockItem} referenced; {@code null} when none is.
      */
@@ -111,8 +114,9 @@ public class InvoiceLine extends MappedInvoiceLine {
     }
 
     /**
-     * Replaces the {@code StockItem} which the {@code FK_Sales_InvoiceLines_StockItemID_Warehouse_StockItems} foreign
-     * key references, and the value of the column it consists of.
+     * Replaces the {@code StockItem} which the
+     * {@code FK_Sales_InvoiceLines_StockItemID_Warehouse_StockItems} foreign key references, and
+     * the value of the column it consists of.
      *
      * @param stockItem the {@code StockItem} to reference; {@code null} for none.
      */
@@ -124,8 +128,8 @@ public class InvoiceLine extends MappedInvoiceLine {
     // --------------------------------------------------------------------------------- packageType
 
     /**
-     * Returns the {@code PackageType} which the {@code FK_Sales_InvoiceLines_PackageTypeID_Warehouse_PackageTypes}
-     * foreign key references.
+     * Returns the {@code PackageType} which the
+     * {@code FK_Sales_InvoiceLines_PackageTypeID_Warehouse_PackageTypes} foreign key references.
      *
      * @return the {@code PackageType} referenced; {@code null} when none is.
      */
@@ -134,8 +138,9 @@ public class InvoiceLine extends MappedInvoiceLine {
     }
 
     /**
-     * Replaces the {@code PackageType} which the {@code FK_Sales_InvoiceLines_PackageTypeID_Warehouse_PackageTypes}
-     * foreign key references, and the value of the column it consists of.
+     * Replaces the {@code PackageType} which the
+     * {@code FK_Sales_InvoiceLines_PackageTypeID_Warehouse_PackageTypes} foreign key references,
+     * and the value of the column it consists of.
      *
      * @param packageType the {@code PackageType} to reference; {@code null} for none.
      */
@@ -147,7 +152,8 @@ public class InvoiceLine extends MappedInvoiceLine {
     // -------------------------------------------------------------------------- lastEditedByPerson
 
     /**
-     * Returns the {@code Person} which the {@code FK_Sales_InvoiceLines_Application_People} foreign key references.
+     * Returns the {@code Person} which the {@code FK_Sales_InvoiceLines_Application_People} foreign
+     * key references.
      *
      * @return the {@code Person} referenced; {@code null} when none is.
      */
@@ -156,8 +162,8 @@ public class InvoiceLine extends MappedInvoiceLine {
     }
 
     /**
-     * Replaces the {@code Person} which the {@code FK_Sales_InvoiceLines_Application_People} foreign key references,
-     * and the value of the column it consists of.
+     * Replaces the {@code Person} which the {@code FK_Sales_InvoiceLines_Application_People}
+     * foreign key references, and the value of the column it consists of.
      *
      * @param lastEditedByPerson the {@code Person} to reference; {@code null} for none.
      */

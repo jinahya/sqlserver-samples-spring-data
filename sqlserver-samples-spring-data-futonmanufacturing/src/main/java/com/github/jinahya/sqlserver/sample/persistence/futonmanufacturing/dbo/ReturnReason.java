@@ -39,7 +39,8 @@ import jakarta.persistence.UniqueConstraint;
                )
        }
 )
-public class ReturnReason extends MappedReturnReason {
+public class ReturnReason
+        extends MappedReturnReason {
 
     // -------------------------------------------------------------------------------- CONSTRUCTORS
 

@@ -5,7 +5,8 @@ import com.github.jinahya.sqlserver.sample.persistence.futonmanufacturing.dbo.Bi
 import org.springframework.stereotype.Repository;
 
 /**
- * A repository for {@link BillOfMaterials}, the {@code dbo.BillOfMaterials} table of FutonManufacturing.
+ * A repository for {@link BillOfMaterials}, the {@code dbo.BillOfMaterials} table of
+ * FutonManufacturing.
  * <p>
  * The id is {@link Integer}.
  *

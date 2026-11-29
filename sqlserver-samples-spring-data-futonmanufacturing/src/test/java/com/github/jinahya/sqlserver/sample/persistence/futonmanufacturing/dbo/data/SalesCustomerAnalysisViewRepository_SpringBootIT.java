@@ -8,16 +8,19 @@ import com.github.jinahya.sqlserver.sample.persistence.futonmanufacturing.dbo.da
  * Tests {@link SalesCustomerAnalysisViewRepository} against FutonManufacturing, through
  * {@link _Repository_SpringBootIT}.
  * <p>
- * See that class for the context and the transactions. Needs the database of {@code application.yaml} up, with
- * FutonManufacturing loaded; see that file.
+ * See that class for the context and the transactions. Needs the database of
+ * {@code application.yaml} up, with FutonManufacturing loaded; see that file.
  */
 class SalesCustomerAnalysisViewRepository_SpringBootIT
-        extends _Repository_SpringBootIT<SalesCustomerAnalysisViewRepository, SalesCustomerAnalysisView, Integer> {
+        extends
+        _Repository_SpringBootIT<SalesCustomerAnalysisViewRepository, SalesCustomerAnalysisView,
+                Integer> {
 
     /**
      * Creates a new instance.
      */
     SalesCustomerAnalysisViewRepository_SpringBootIT() {
-        super(SalesCustomerAnalysisViewRepository.class, SalesCustomerAnalysisView.class, Integer.class);
+        super(SalesCustomerAnalysisViewRepository.class, SalesCustomerAnalysisView.class,
+              Integer.class);
     }
 }

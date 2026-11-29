@@ -36,17 +36,19 @@ import jakarta.persistence.Table;
 @Entity(name = "WarehouseStockItemHolding")
 @Table(schema = MappedStockItemHolding.TABLE_SCHEMA, name = MappedStockItemHolding.TABLE_NAME,
        comment = "Non-temporal attributes for stock items")
-public class StockItemHolding extends MappedStockItemHolding {
+public class StockItemHolding
+        extends MappedStockItemHolding {
 
     /**
-     * The name of the attribute of the {@code PKFK_Warehouse_StockItemHoldings_StockItemID_Warehouse_StockItems}
-     * foreign key. The value is {@value}.
+     * The name of the attribute of the
+     * {@code PKFK_Warehouse_StockItemHoldings_StockItemID_Warehouse_StockItems} foreign key. The
+     * value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_STOCK_ITEM = "stockItem";
 
     /**
-     * The name of the attribute of the {@code FK_Warehouse_StockItemHoldings_Application_People} foreign key. The value
-     * is {@value}.
+     * The name of the attribute of the {@code FK_Warehouse_StockItemHoldings_Application_People}
+     * foreign key. The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_LAST_EDITED_BY_PERSON = "lastEditedByPerson";
 
@@ -62,8 +64,9 @@ public class StockItemHolding extends MappedStockItemHolding {
     // ----------------------------------------------------------------------------------- stockItem
 
     /**
-     * Returns the {@code StockItem} which the {@code PKFK_Warehouse_StockItemHoldings_StockItemID_Warehouse_StockItems}
-     * foreign key references.
+     * Returns the {@code StockItem} which the
+     * {@code PKFK_Warehouse_StockItemHoldings_StockItemID_Warehouse_StockItems} foreign key
+     * references.
      *
      * @return the {@code StockItem} referenced; {@code null} when none is.
      */
@@ -73,8 +76,8 @@ public class StockItemHolding extends MappedStockItemHolding {
 
     /**
      * Replaces the {@code StockItem} which the
-     * {@code PKFK_Warehouse_StockItemHoldings_StockItemID_Warehouse_StockItems} foreign key references, and the value
-     * of the column it consists of.
+     * {@code PKFK_Warehouse_StockItemHoldings_StockItemID_Warehouse_StockItems} foreign key
+     * references, and the value of the column it consists of.
      *
      * @param stockItem the {@code StockItem} to reference; {@code null} for none.
      */
@@ -86,8 +89,8 @@ public class StockItemHolding extends MappedStockItemHolding {
     // -------------------------------------------------------------------------- lastEditedByPerson
 
     /**
-     * Returns the {@code Person} which the {@code FK_Warehouse_StockItemHoldings_Application_People} foreign key
-     * references.
+     * Returns the {@code Person} which the
+     * {@code FK_Warehouse_StockItemHoldings_Application_People} foreign key references.
      *
      * @return the {@code Person} referenced; {@code null} when none is.
      */
@@ -96,8 +99,9 @@ public class StockItemHolding extends MappedStockItemHolding {
     }
 
     /**
-     * Replaces the {@code Person} which the {@code FK_Warehouse_StockItemHoldings_Application_People} foreign key
-     * references, and the value of the column it consists of.
+     * Replaces the {@code Person} which the
+     * {@code FK_Warehouse_StockItemHoldings_Application_People} foreign key references, and the
+     * value of the column it consists of.
      *
      * @param lastEditedByPerson the {@code Person} to reference; {@code null} for none.
      */

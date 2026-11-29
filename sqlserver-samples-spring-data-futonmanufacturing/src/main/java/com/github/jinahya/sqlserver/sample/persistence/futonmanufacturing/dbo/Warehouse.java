@@ -39,7 +39,8 @@ import jakarta.persistence.UniqueConstraint;
                )
        }
 )
-public class Warehouse extends MappedWarehouse {
+public class Warehouse
+        extends MappedWarehouse {
 
     // -------------------------------------------------------------------------------- CONSTRUCTORS
 

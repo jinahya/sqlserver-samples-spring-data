@@ -33,7 +33,8 @@ import jakarta.persistence.Table;
  */
 @Entity(name = "DboQualityInspection")
 @Table(schema = MappedQualityInspection.TABLE_SCHEMA, name = MappedQualityInspection.TABLE_NAME)
-public class QualityInspection extends MappedQualityInspection {
+public class QualityInspection
+        extends MappedQualityInspection {
 
     /**
      * The name of the attribute of the {@code FK_Quality_Item} foreign key. The value is {@value}.
@@ -61,8 +62,8 @@ public class QualityInspection extends MappedQualityInspection {
     }
 
     /**
-     * Replaces the {@code Item} which the {@code FK_Quality_Item} foreign key references, and the value of the column
-     * it consists of.
+     * Replaces the {@code Item} which the {@code FK_Quality_Item} foreign key references, and the
+     * value of the column it consists of.
      *
      * @param item the {@code Item} to reference; {@code null} for none.
      */

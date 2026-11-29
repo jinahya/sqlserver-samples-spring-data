@@ -6,10 +6,11 @@ import com.github.jinahya.sqlserver.sample.persistence.adventureworks.person.Bus
 import org.springframework.stereotype.Repository;
 
 /**
- * A repository for {@link BusinessEntityContact}, the {@code Person.BusinessEntityContact} table of AdventureWorks.
+ * A repository for {@link BusinessEntityContact}, the {@code Person.BusinessEntityContact} table of
+ * AdventureWorks.
  * <p>
- * The id is {@link BusinessEntityContactId}, upstream's {@code @Embeddable} id class, which the entity maps with
- * {@code @EmbeddedId}.
+ * The id is {@link BusinessEntityContactId}, upstream's {@code @Embeddable} id class, which the
+ * entity maps with {@code @EmbeddedId}.
  *
  * @see BusinessEntityContact
  */

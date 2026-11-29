@@ -39,7 +39,8 @@ import jakarta.persistence.UniqueConstraint;
                )
        }
 )
-public class TransactionType extends MappedTransactionType {
+public class TransactionType
+        extends MappedTransactionType {
 
     // -------------------------------------------------------------------------------- CONSTRUCTORS
 

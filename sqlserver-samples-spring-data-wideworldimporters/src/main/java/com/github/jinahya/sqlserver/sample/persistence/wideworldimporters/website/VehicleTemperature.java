@@ -31,7 +31,8 @@ import jakarta.persistence.Table;
  */
 @Entity(name = "WebsiteVehicleTemperature")
 @Table(schema = MappedVehicleTemperature.TABLE_SCHEMA, name = MappedVehicleTemperature.TABLE_NAME)
-public class VehicleTemperature extends MappedVehicleTemperature {
+public class VehicleTemperature
+        extends MappedVehicleTemperature {
 
     // -------------------------------------------------------------------------------- CONSTRUCTORS
 

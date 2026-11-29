@@ -5,7 +5,8 @@ import com.github.jinahya.sqlserver.sample.persistence.futonmanufacturing.dbo.Wo
 import org.springframework.stereotype.Repository;
 
 /**
- * A repository for {@link WorkCenterCapacityView}, the {@code dbo.vw_WorkCenterCapacity} view of FutonManufacturing.
+ * A repository for {@link WorkCenterCapacityView}, the {@code dbo.vw_WorkCenterCapacity} view of
+ * FutonManufacturing.
  * <p>
  * The id is {@link String}.
  *

@@ -6,19 +6,21 @@ import com.github.jinahya.sqlserver.sample.persistence.adventureworks.purchasing
 import com.github.jinahya.sqlserver.sample.persistence.adventureworks.purchasing.data.PurchaseOrderDetailRepository;
 
 /**
- * Tests {@link PurchaseOrderDetailRepository} against AdventureWorks, through {@link _Repository_SpringBootIT}.
+ * Tests {@link PurchaseOrderDetailRepository} against AdventureWorks, through
+ * {@link _Repository_SpringBootIT}.
  * <p>
- * See that class for the context and the transactions. Needs the database of {@code application.yaml} up, with
- * AdventureWorks loaded; see that file.
+ * See that class for the context and the transactions. Needs the database of
+ * {@code application.yaml} up, with AdventureWorks loaded; see that file.
  */
 class PurchaseOrderDetailRepository_SpringBootIT
         extends _Repository_SpringBootIT<PurchaseOrderDetailRepository, PurchaseOrderDetail,
-                                         PurchaseOrderDetailId> {
+        PurchaseOrderDetailId> {
 
     /**
      * Creates a new instance.
      */
     PurchaseOrderDetailRepository_SpringBootIT() {
-        super(PurchaseOrderDetailRepository.class, PurchaseOrderDetail.class, PurchaseOrderDetailId.class);
+        super(PurchaseOrderDetailRepository.class, PurchaseOrderDetail.class,
+              PurchaseOrderDetailId.class);
     }
 }

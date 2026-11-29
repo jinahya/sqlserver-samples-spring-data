@@ -5,10 +5,11 @@ import com.github.jinahya.sqlserver.sample.persistence.adventureworks.sales.Spec
 import com.github.jinahya.sqlserver.sample.persistence.adventureworks.sales.data.SpecialOfferRepository;
 
 /**
- * Tests {@link SpecialOfferRepository} against AdventureWorks, through {@link _Repository_SpringBootIT}.
+ * Tests {@link SpecialOfferRepository} against AdventureWorks, through
+ * {@link _Repository_SpringBootIT}.
  * <p>
- * See that class for the context and the transactions. Needs the database of {@code application.yaml} up, with
- * AdventureWorks loaded; see that file.
+ * See that class for the context and the transactions. Needs the database of
+ * {@code application.yaml} up, with AdventureWorks loaded; see that file.
  */
 class SpecialOfferRepository_SpringBootIT
         extends _Repository_SpringBootIT<SpecialOfferRepository, SpecialOffer, Integer> {

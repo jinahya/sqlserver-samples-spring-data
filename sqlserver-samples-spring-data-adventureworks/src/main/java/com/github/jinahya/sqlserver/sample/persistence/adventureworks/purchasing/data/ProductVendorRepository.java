@@ -6,9 +6,11 @@ import com.github.jinahya.sqlserver.sample.persistence.adventureworks.purchasing
 import org.springframework.stereotype.Repository;
 
 /**
- * A repository for {@link ProductVendor}, the {@code Purchasing.ProductVendor} table of AdventureWorks.
+ * A repository for {@link ProductVendor}, the {@code Purchasing.ProductVendor} table of
+ * AdventureWorks.
  * <p>
- * The id is {@link ProductVendorId}, upstream's id class, which the entity names with {@code @IdClass}.
+ * The id is {@link ProductVendorId}, upstream's id class, which the entity names with
+ * {@code @IdClass}.
  *
  * @see ProductVendor
  */

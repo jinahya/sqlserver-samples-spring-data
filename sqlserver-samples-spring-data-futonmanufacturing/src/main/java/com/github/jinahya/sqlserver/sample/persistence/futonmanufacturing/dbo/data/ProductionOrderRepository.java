@@ -5,7 +5,8 @@ import com.github.jinahya.sqlserver.sample.persistence.futonmanufacturing.dbo.Pr
 import org.springframework.stereotype.Repository;
 
 /**
- * A repository for {@link ProductionOrder}, the {@code dbo.ProductionOrder} table of FutonManufacturing.
+ * A repository for {@link ProductionOrder}, the {@code dbo.ProductionOrder} table of
+ * FutonManufacturing.
  * <p>
  * The id is {@link Integer}.
  *

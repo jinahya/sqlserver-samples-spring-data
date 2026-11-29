@@ -5,7 +5,8 @@ import com.github.jinahya.sqlserver.sample.persistence.adventureworks.sales.Sale
 import org.springframework.stereotype.Repository;
 
 /**
- * A repository for {@link SalesOrderHeader}, the {@code Sales.SalesOrderHeader} table of AdventureWorks.
+ * A repository for {@link SalesOrderHeader}, the {@code Sales.SalesOrderHeader} table of
+ * AdventureWorks.
  * <p>
  * The id is {@link Integer}.
  *

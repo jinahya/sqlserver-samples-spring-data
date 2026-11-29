@@ -50,35 +50,39 @@ import jakarta.persistence.UniqueConstraint;
                )
        }
 )
-public class StockItem extends MappedStockItem {
+public class StockItem
+        extends MappedStockItem {
 
     /**
-     * The name of the attribute of the {@code FK_Warehouse_StockItems_SupplierID_Purchasing_Suppliers} foreign key. The
-     * value is {@value}.
+     * The name of the attribute of the
+     * {@code FK_Warehouse_StockItems_SupplierID_Purchasing_Suppliers} foreign key. The value is
+     * {@value}.
      */
     public static final String ATTRIBUTE_NAME_SUPPLIER = "supplier";
 
     /**
-     * The name of the attribute of the {@code FK_Warehouse_StockItems_ColorID_Warehouse_Colors} foreign key. The value
-     * is {@value}.
+     * The name of the attribute of the {@code FK_Warehouse_StockItems_ColorID_Warehouse_Colors}
+     * foreign key. The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_COLOR = "color";
 
     /**
-     * The name of the attribute of the {@code FK_Warehouse_StockItems_UnitPackageID_Warehouse_PackageTypes} foreign
-     * key. The value is {@value}.
+     * The name of the attribute of the
+     * {@code FK_Warehouse_StockItems_UnitPackageID_Warehouse_PackageTypes} foreign key. The value
+     * is {@value}.
      */
     public static final String ATTRIBUTE_NAME_UNIT_PACKAGE = "unitPackage";
 
     /**
-     * The name of the attribute of the {@code FK_Warehouse_StockItems_OuterPackageID_Warehouse_PackageTypes} foreign
-     * key. The value is {@value}.
+     * The name of the attribute of the
+     * {@code FK_Warehouse_StockItems_OuterPackageID_Warehouse_PackageTypes} foreign key. The value
+     * is {@value}.
      */
     public static final String ATTRIBUTE_NAME_OUTER_PACKAGE = "outerPackage";
 
     /**
-     * The name of the attribute of the {@code FK_Warehouse_StockItems_Application_People} foreign key. The value is
-     * {@value}.
+     * The name of the attribute of the {@code FK_Warehouse_StockItems_Application_People} foreign
+     * key. The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_LAST_EDITED_BY_PERSON = "lastEditedByPerson";
 
@@ -94,8 +98,8 @@ public class StockItem extends MappedStockItem {
     // ------------------------------------------------------------------------------------ supplier
 
     /**
-     * Returns the {@code Supplier} which the {@code FK_Warehouse_StockItems_SupplierID_Purchasing_Suppliers} foreign
-     * key references.
+     * Returns the {@code Supplier} which the
+     * {@code FK_Warehouse_StockItems_SupplierID_Purchasing_Suppliers} foreign key references.
      *
      * @return the {@code Supplier} referenced; {@code null} when none is.
      */
@@ -104,8 +108,9 @@ public class StockItem extends MappedStockItem {
     }
 
     /**
-     * Replaces the {@code Supplier} which the {@code FK_Warehouse_StockItems_SupplierID_Purchasing_Suppliers} foreign
-     * key references, and the value of the column it consists of.
+     * Replaces the {@code Supplier} which the
+     * {@code FK_Warehouse_StockItems_SupplierID_Purchasing_Suppliers} foreign key references, and
+     * the value of the column it consists of.
      *
      * @param supplier the {@code Supplier} to reference; {@code null} for none.
      */
@@ -117,8 +122,8 @@ public class StockItem extends MappedStockItem {
     // --------------------------------------------------------------------------------------- color
 
     /**
-     * Returns the {@code Color} which the {@code FK_Warehouse_StockItems_ColorID_Warehouse_Colors} foreign key
-     * references.
+     * Returns the {@code Color} which the {@code FK_Warehouse_StockItems_ColorID_Warehouse_Colors}
+     * foreign key references.
      *
      * @return the {@code Color} referenced; {@code null} when none is.
      */
@@ -127,8 +132,8 @@ public class StockItem extends MappedStockItem {
     }
 
     /**
-     * Replaces the {@code Color} which the {@code FK_Warehouse_StockItems_ColorID_Warehouse_Colors} foreign key
-     * references, and the value of the column it consists of.
+     * Replaces the {@code Color} which the {@code FK_Warehouse_StockItems_ColorID_Warehouse_Colors}
+     * foreign key references, and the value of the column it consists of.
      *
      * @param color the {@code Color} to reference; {@code null} for none.
      */
@@ -140,8 +145,8 @@ public class StockItem extends MappedStockItem {
     // --------------------------------------------------------------------------------- unitPackage
 
     /**
-     * Returns the {@code PackageType} which the {@code FK_Warehouse_StockItems_UnitPackageID_Warehouse_PackageTypes}
-     * foreign key references.
+     * Returns the {@code PackageType} which the
+     * {@code FK_Warehouse_StockItems_UnitPackageID_Warehouse_PackageTypes} foreign key references.
      *
      * @return the {@code PackageType} referenced; {@code null} when none is.
      */
@@ -150,8 +155,9 @@ public class StockItem extends MappedStockItem {
     }
 
     /**
-     * Replaces the {@code PackageType} which the {@code FK_Warehouse_StockItems_UnitPackageID_Warehouse_PackageTypes}
-     * foreign key references, and the value of the column it consists of.
+     * Replaces the {@code PackageType} which the
+     * {@code FK_Warehouse_StockItems_UnitPackageID_Warehouse_PackageTypes} foreign key references,
+     * and the value of the column it consists of.
      *
      * @param unitPackage the {@code PackageType} to reference; {@code null} for none.
      */
@@ -163,8 +169,9 @@ public class StockItem extends MappedStockItem {
     // -------------------------------------------------------------------------------- outerPackage
 
     /**
-     * Returns the {@code PackageType} which the {@code FK_Warehouse_StockItems_OuterPackageID_Warehouse_PackageTypes}
-     * foreign key references.
+     * Returns the {@code PackageType} which the
+     * {@code FK_Warehouse_StockItems_OuterPackageID_Warehouse_PackageTypes} foreign key
+     * references.
      *
      * @return the {@code PackageType} referenced; {@code null} when none is.
      */
@@ -173,8 +180,9 @@ public class StockItem extends MappedStockItem {
     }
 
     /**
-     * Replaces the {@code PackageType} which the {@code FK_Warehouse_StockItems_OuterPackageID_Warehouse_PackageTypes}
-     * foreign key references, and the value of the column it consists of.
+     * Replaces the {@code PackageType} which the
+     * {@code FK_Warehouse_StockItems_OuterPackageID_Warehouse_PackageTypes} foreign key references,
+     * and the value of the column it consists of.
      *
      * @param outerPackage the {@code PackageType} to reference; {@code null} for none.
      */
@@ -186,7 +194,8 @@ public class StockItem extends MappedStockItem {
     // -------------------------------------------------------------------------- lastEditedByPerson
 
     /**
-     * Returns the {@code Person} which the {@code FK_Warehouse_StockItems_Application_People} foreign key references.
+     * Returns the {@code Person} which the {@code FK_Warehouse_StockItems_Application_People}
+     * foreign key references.
      *
      * @return the {@code Person} referenced; {@code null} when none is.
      */
@@ -195,8 +204,8 @@ public class StockItem extends MappedStockItem {
     }
 
     /**
-     * Replaces the {@code Person} which the {@code FK_Warehouse_StockItems_Application_People} foreign key references,
-     * and the value of the column it consists of.
+     * Replaces the {@code Person} which the {@code FK_Warehouse_StockItems_Application_People}
+     * foreign key references, and the value of the column it consists of.
      *
      * @param lastEditedByPerson the {@code Person} to reference; {@code null} for none.
      */

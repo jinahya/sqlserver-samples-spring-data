@@ -1,5 +1,6 @@
 /**
- * What the repositories of WideWorldImporters share: {@link _Repository}, the base of every repository.
+ * What the repositories of WideWorldImporters share: {@link _Repository}, the base of every
+ * repository.
  * <p>
  * The repositories themselves live next to their entities, one {@code data} package per schema
  * ({@code application.data}, {@code purchasing.data}, {@code sales.data}, {@code warehouse.data},

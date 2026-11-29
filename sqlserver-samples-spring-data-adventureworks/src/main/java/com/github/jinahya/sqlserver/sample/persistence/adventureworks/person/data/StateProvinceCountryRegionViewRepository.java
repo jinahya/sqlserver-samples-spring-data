@@ -5,8 +5,8 @@ import com.github.jinahya.sqlserver.sample.persistence.adventureworks.person.Sta
 import org.springframework.stereotype.Repository;
 
 /**
- * A repository for {@link StateProvinceCountryRegionView}, the {@code Person.vStateProvinceCountryRegion} view of
- * AdventureWorks.
+ * A repository for {@link StateProvinceCountryRegionView}, the
+ * {@code Person.vStateProvinceCountryRegion} view of AdventureWorks.
  * <p>
  * The id is {@link Integer}.
  *

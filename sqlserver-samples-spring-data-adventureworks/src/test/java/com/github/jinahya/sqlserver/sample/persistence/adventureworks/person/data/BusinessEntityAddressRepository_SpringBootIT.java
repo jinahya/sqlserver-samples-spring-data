@@ -6,19 +6,21 @@ import com.github.jinahya.sqlserver.sample.persistence.adventureworks.person.Bus
 import com.github.jinahya.sqlserver.sample.persistence.adventureworks.person.data.BusinessEntityAddressRepository;
 
 /**
- * Tests {@link BusinessEntityAddressRepository} against AdventureWorks, through {@link _Repository_SpringBootIT}.
+ * Tests {@link BusinessEntityAddressRepository} against AdventureWorks, through
+ * {@link _Repository_SpringBootIT}.
  * <p>
- * See that class for the context and the transactions. Needs the database of {@code application.yaml} up, with
- * AdventureWorks loaded; see that file.
+ * See that class for the context and the transactions. Needs the database of
+ * {@code application.yaml} up, with AdventureWorks loaded; see that file.
  */
 class BusinessEntityAddressRepository_SpringBootIT
         extends _Repository_SpringBootIT<BusinessEntityAddressRepository, BusinessEntityAddress,
-                                         BusinessEntityAddressId> {
+        BusinessEntityAddressId> {
 
     /**
      * Creates a new instance.
      */
     BusinessEntityAddressRepository_SpringBootIT() {
-        super(BusinessEntityAddressRepository.class, BusinessEntityAddress.class, BusinessEntityAddressId.class);
+        super(BusinessEntityAddressRepository.class, BusinessEntityAddress.class,
+              BusinessEntityAddressId.class);
     }
 }

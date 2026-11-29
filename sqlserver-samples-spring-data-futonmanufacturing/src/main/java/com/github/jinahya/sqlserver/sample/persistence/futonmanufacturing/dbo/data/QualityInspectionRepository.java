@@ -5,7 +5,8 @@ import com.github.jinahya.sqlserver.sample.persistence.futonmanufacturing.dbo.Qu
 import org.springframework.stereotype.Repository;
 
 /**
- * A repository for {@link QualityInspection}, the {@code dbo.QualityInspection} table of FutonManufacturing.
+ * A repository for {@link QualityInspection}, the {@code dbo.QualityInspection} table of
+ * FutonManufacturing.
  * <p>
  * The id is {@link Integer}.
  *

@@ -43,15 +43,18 @@ import jakarta.persistence.Table;
                )
        }
 )
-public class BillOfMaterials extends MappedBillOfMaterials {
+public class BillOfMaterials
+        extends MappedBillOfMaterials {
 
     /**
-     * The name of the attribute of the {@code FK_BOM_ParentItem} foreign key. The value is {@value}.
+     * The name of the attribute of the {@code FK_BOM_ParentItem} foreign key. The value is
+     * {@value}.
      */
     public static final String ATTRIBUTE_NAME_PARENT_ITEM = "parentItem";
 
     /**
-     * The name of the attribute of the {@code FK_BOM_ComponentItem} foreign key. The value is {@value}.
+     * The name of the attribute of the {@code FK_BOM_ComponentItem} foreign key. The value is
+     * {@value}.
      */
     public static final String ATTRIBUTE_NAME_COMPONENT_ITEM = "componentItem";
 
@@ -81,8 +84,8 @@ public class BillOfMaterials extends MappedBillOfMaterials {
     }
 
     /**
-     * Replaces the {@code Item} which the {@code FK_BOM_ParentItem} foreign key references, and the value of the column
-     * it consists of.
+     * Replaces the {@code Item} which the {@code FK_BOM_ParentItem} foreign key references, and the
+     * value of the column it consists of.
      *
      * @param parentItem the {@code Item} to reference; {@code null} for none.
      */
@@ -103,8 +106,8 @@ public class BillOfMaterials extends MappedBillOfMaterials {
     }
 
     /**
-     * Replaces the {@code Item} which the {@code FK_BOM_ComponentItem} foreign key references, and the value of the
-     * column it consists of.
+     * Replaces the {@code Item} which the {@code FK_BOM_ComponentItem} foreign key references, and
+     * the value of the column it consists of.
      *
      * @param componentItem the {@code Item} to reference; {@code null} for none.
      */
@@ -125,8 +128,8 @@ public class BillOfMaterials extends MappedBillOfMaterials {
     }
 
     /**
-     * Replaces the {@code UnitOfMeasure} which the {@code FK_BOM_Unit} foreign key references, and the value of the
-     * column it consists of.
+     * Replaces the {@code UnitOfMeasure} which the {@code FK_BOM_Unit} foreign key references, and
+     * the value of the column it consists of.
      *
      * @param unit the {@code UnitOfMeasure} to reference; {@code null} for none.
      */

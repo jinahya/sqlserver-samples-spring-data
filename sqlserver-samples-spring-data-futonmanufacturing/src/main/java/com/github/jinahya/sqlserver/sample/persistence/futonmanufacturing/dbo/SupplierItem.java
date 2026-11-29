@@ -34,15 +34,18 @@ import jakarta.persistence.Table;
  */
 @Entity(name = "DboSupplierItem")
 @Table(schema = MappedSupplierItem.TABLE_SCHEMA, name = MappedSupplierItem.TABLE_NAME)
-public class SupplierItem extends MappedSupplierItem {
+public class SupplierItem
+        extends MappedSupplierItem {
 
     /**
-     * The name of the attribute of the {@code FK_SupplierItem_Supplier} foreign key. The value is {@value}.
+     * The name of the attribute of the {@code FK_SupplierItem_Supplier} foreign key. The value is
+     * {@value}.
      */
     public static final String ATTRIBUTE_NAME_SUPPLIER = "supplier";
 
     /**
-     * The name of the attribute of the {@code FK_SupplierItem_Item} foreign key. The value is {@value}.
+     * The name of the attribute of the {@code FK_SupplierItem_Item} foreign key. The value is
+     * {@value}.
      */
     public static final String ATTRIBUTE_NAME_ITEM = "item";
 
@@ -58,7 +61,8 @@ public class SupplierItem extends MappedSupplierItem {
     // ------------------------------------------------------------------------------------ supplier
 
     /**
-     * Returns the {@code Supplier} which the {@code FK_SupplierItem_Supplier} foreign key references.
+     * Returns the {@code Supplier} which the {@code FK_SupplierItem_Supplier} foreign key
+     * references.
      *
      * @return the {@code Supplier} referenced; {@code null} when none is.
      */
@@ -67,8 +71,8 @@ public class SupplierItem extends MappedSupplierItem {
     }
 
     /**
-     * Replaces the {@code Supplier} which the {@code FK_SupplierItem_Supplier} foreign key references, and the value of
-     * the column it consists of.
+     * Replaces the {@code Supplier} which the {@code FK_SupplierItem_Supplier} foreign key
+     * references, and the value of the column it consists of.
      *
      * @param supplier the {@code Supplier} to reference; {@code null} for none.
      */
@@ -89,8 +93,8 @@ public class SupplierItem extends MappedSupplierItem {
     }
 
     /**
-     * Replaces the {@code Item} which the {@code FK_SupplierItem_Item} foreign key references, and the value of the
-     * column it consists of.
+     * Replaces the {@code Item} which the {@code FK_SupplierItem_Item} foreign key references, and
+     * the value of the column it consists of.
      *
      * @param item the {@code Item} to reference; {@code null} for none.
      */

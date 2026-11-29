@@ -39,7 +39,8 @@ import jakarta.persistence.UniqueConstraint;
                )
        }
 )
-public class Supplier extends MappedSupplier {
+public class Supplier
+        extends MappedSupplier {
 
     // -------------------------------------------------------------------------------- CONSTRUCTORS
 

@@ -13,11 +13,13 @@ import static org.assertj.core.api.Assertions.assertThat;
 /**
  * Tests {@link ___Spring_TestContext}, in the full context.
  * <p>
- * Booting proves that the {@code @EntityScan} finds the entities of every schema package of this module.
+ * Booting proves that the {@code @EntityScan} finds the entities of every schema package of this
+ * module.
  * <p>
- * It does <em>not</em> prove that the database is reachable. {@code application.yaml} names the dialect, so Hibernate
- * only logs a failed metadata connection and starts anyway. Nothing here runs a query, so this test passes with no
- * database at all. The first repository test that queries it will cover that.
+ * It does <em>not</em> prove that the database is reachable. {@code application.yaml} names the
+ * dialect, so Hibernate only logs a failed metadata connection and starts anyway. Nothing here runs
+ * a query, so this test passes with no database at all. The first repository test that queries it
+ * will cover that.
  *
  * @see ___Spring_TestContext
  */
@@ -32,11 +34,11 @@ class SpringTestContext_SpringBootTest {
     class Metamodel_Test {
 
         /**
-         * Asserts that the persistence unit holds all 82 entities of this module, among them the named ones, by
-         * their entity names.
+         * Asserts that the persistence unit holds all 82 entities of this module, among them the
+         * named ones, by their entity names.
          * <p>
-         * {@code SalesOrderDetail} ({@code @IdClass}) is named so that a composite-key mapping breaking the scan is
-         * noticed.
+         * {@code SalesOrderDetail} ({@code @IdClass}) is named so that a composite-key mapping
+         * breaking the scan is noticed.
          */
         @Test
         void __() {

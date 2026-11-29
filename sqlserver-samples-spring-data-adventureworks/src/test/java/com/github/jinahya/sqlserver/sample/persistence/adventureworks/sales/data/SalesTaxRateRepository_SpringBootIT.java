@@ -5,10 +5,11 @@ import com.github.jinahya.sqlserver.sample.persistence.adventureworks.sales.Sale
 import com.github.jinahya.sqlserver.sample.persistence.adventureworks.sales.data.SalesTaxRateRepository;
 
 /**
- * Tests {@link SalesTaxRateRepository} against AdventureWorks, through {@link _Repository_SpringBootIT}.
+ * Tests {@link SalesTaxRateRepository} against AdventureWorks, through
+ * {@link _Repository_SpringBootIT}.
  * <p>
- * See that class for the context and the transactions. Needs the database of {@code application.yaml} up, with
- * AdventureWorks loaded; see that file.
+ * See that class for the context and the transactions. Needs the database of
+ * {@code application.yaml} up, with AdventureWorks loaded; see that file.
  */
 class SalesTaxRateRepository_SpringBootIT
         extends _Repository_SpringBootIT<SalesTaxRateRepository, SalesTaxRate, Integer> {

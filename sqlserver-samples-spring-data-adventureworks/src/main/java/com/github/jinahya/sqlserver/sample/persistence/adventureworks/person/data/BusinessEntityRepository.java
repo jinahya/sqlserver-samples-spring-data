@@ -5,7 +5,8 @@ import com.github.jinahya.sqlserver.sample.persistence.adventureworks.person.Bus
 import org.springframework.stereotype.Repository;
 
 /**
- * A repository for {@link BusinessEntity}, the {@code Person.BusinessEntity} table of AdventureWorks.
+ * A repository for {@link BusinessEntity}, the {@code Person.BusinessEntity} table of
+ * AdventureWorks.
  * <p>
  * The id is {@link Integer}.
  *

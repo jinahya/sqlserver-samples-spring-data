@@ -52,59 +52,64 @@ import jakarta.persistence.UniqueConstraint;
                )
        }
 )
-public class Customer extends MappedCustomer {
+public class Customer
+        extends MappedCustomer {
 
     /**
-     * The name of the attribute of the {@code FK_Sales_Customers_BillToCustomerID_Sales_Customers} foreign key. The
-     * value is {@value}.
+     * The name of the attribute of the {@code FK_Sales_Customers_BillToCustomerID_Sales_Customers}
+     * foreign key. The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_BILL_TO_CUSTOMER = "billToCustomer";
 
     /**
-     * The name of the attribute of the {@code FK_Sales_Customers_CustomerCategoryID_Sales_CustomerCategories} foreign
-     * key. The value is {@value}.
+     * The name of the attribute of the
+     * {@code FK_Sales_Customers_CustomerCategoryID_Sales_CustomerCategories} foreign key. The value
+     * is {@value}.
      */
     public static final String ATTRIBUTE_NAME_CUSTOMER_CATEGORY = "customerCategory";
 
     /**
-     * The name of the attribute of the {@code FK_Sales_Customers_BuyingGroupID_Sales_BuyingGroups} foreign key. The
-     * value is {@value}.
+     * The name of the attribute of the {@code FK_Sales_Customers_BuyingGroupID_Sales_BuyingGroups}
+     * foreign key. The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_BUYING_GROUP = "buyingGroup";
 
     /**
-     * The name of the attribute of the {@code FK_Sales_Customers_PrimaryContactPersonID_Application_People} foreign
-     * key. The value is {@value}.
+     * The name of the attribute of the
+     * {@code FK_Sales_Customers_PrimaryContactPersonID_Application_People} foreign key. The value
+     * is {@value}.
      */
     public static final String ATTRIBUTE_NAME_PRIMARY_CONTACT_PERSON = "primaryContactPerson";
 
     /**
-     * The name of the attribute of the {@code FK_Sales_Customers_AlternateContactPersonID_Application_People} foreign
-     * key. The value is {@value}.
+     * The name of the attribute of the
+     * {@code FK_Sales_Customers_AlternateContactPersonID_Application_People} foreign key. The value
+     * is {@value}.
      */
     public static final String ATTRIBUTE_NAME_ALTERNATE_CONTACT_PERSON = "alternateContactPerson";
 
     /**
-     * The name of the attribute of the {@code FK_Sales_Customers_DeliveryMethodID_Application_DeliveryMethods} foreign
-     * key. The value is {@value}.
+     * The name of the attribute of the
+     * {@code FK_Sales_Customers_DeliveryMethodID_Application_DeliveryMethods} foreign key. The
+     * value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_DELIVERY_METHOD = "deliveryMethod";
 
     /**
-     * The name of the attribute of the {@code FK_Sales_Customers_DeliveryCityID_Application_Cities} foreign key. The
-     * value is {@value}.
+     * The name of the attribute of the {@code FK_Sales_Customers_DeliveryCityID_Application_Cities}
+     * foreign key. The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_DELIVERY_CITY = "deliveryCity";
 
     /**
-     * The name of the attribute of the {@code FK_Sales_Customers_PostalCityID_Application_Cities} foreign key. The
-     * value is {@value}.
+     * The name of the attribute of the {@code FK_Sales_Customers_PostalCityID_Application_Cities}
+     * foreign key. The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_POSTAL_CITY = "postalCity";
 
     /**
-     * The name of the attribute of the {@code FK_Sales_Customers_Application_People} foreign key. The value is
-     * {@value}.
+     * The name of the attribute of the {@code FK_Sales_Customers_Application_People} foreign key.
+     * The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_LAST_EDITED_BY_PERSON = "lastEditedByPerson";
 
@@ -120,8 +125,8 @@ public class Customer extends MappedCustomer {
     // ------------------------------------------------------------------------------ billToCustomer
 
     /**
-     * Returns the {@code Customer} which the {@code FK_Sales_Customers_BillToCustomerID_Sales_Customers} foreign key
-     * references.
+     * Returns the {@code Customer} which the
+     * {@code FK_Sales_Customers_BillToCustomerID_Sales_Customers} foreign key references.
      *
      * @return the {@code Customer} referenced; {@code null} when none is.
      */
@@ -130,8 +135,9 @@ public class Customer extends MappedCustomer {
     }
 
     /**
-     * Replaces the {@code Customer} which the {@code FK_Sales_Customers_BillToCustomerID_Sales_Customers} foreign key
-     * references, and the value of the column it consists of.
+     * Replaces the {@code Customer} which the
+     * {@code FK_Sales_Customers_BillToCustomerID_Sales_Customers} foreign key references, and the
+     * value of the column it consists of.
      *
      * @param billToCustomer the {@code Customer} to reference; {@code null} for none.
      */
@@ -144,7 +150,8 @@ public class Customer extends MappedCustomer {
 
     /**
      * Returns the {@code CustomerCategory} which the
-     * {@code FK_Sales_Customers_CustomerCategoryID_Sales_CustomerCategories} foreign key references.
+     * {@code FK_Sales_Customers_CustomerCategoryID_Sales_CustomerCategories} foreign key
+     * references.
      *
      * @return the {@code CustomerCategory} referenced; {@code null} when none is.
      */
@@ -154,21 +161,22 @@ public class Customer extends MappedCustomer {
 
     /**
      * Replaces the {@code CustomerCategory} which the
-     * {@code FK_Sales_Customers_CustomerCategoryID_Sales_CustomerCategories} foreign key references, and the value of
-     * the column it consists of.
+     * {@code FK_Sales_Customers_CustomerCategoryID_Sales_CustomerCategories} foreign key
+     * references, and the value of the column it consists of.
      *
      * @param customerCategory the {@code CustomerCategory} to reference; {@code null} for none.
      */
     public void setCustomerCategory(final CustomerCategory customerCategory) {
         this.customerCategory = customerCategory;
-        setCustomerCategoryId(customerCategory == null ? null : customerCategory.getCustomerCategoryId());
+        setCustomerCategoryId(
+                customerCategory == null ? null : customerCategory.getCustomerCategoryId());
     }
 
     // --------------------------------------------------------------------------------- buyingGroup
 
     /**
-     * Returns the {@code BuyingGroup} which the {@code FK_Sales_Customers_BuyingGroupID_Sales_BuyingGroups} foreign key
-     * references.
+     * Returns the {@code BuyingGroup} which the
+     * {@code FK_Sales_Customers_BuyingGroupID_Sales_BuyingGroups} foreign key references.
      *
      * @return the {@code BuyingGroup} referenced; {@code null} when none is.
      */
@@ -177,8 +185,9 @@ public class Customer extends MappedCustomer {
     }
 
     /**
-     * Replaces the {@code BuyingGroup} which the {@code FK_Sales_Customers_BuyingGroupID_Sales_BuyingGroups} foreign
-     * key references, and the value of the column it consists of.
+     * Replaces the {@code BuyingGroup} which the
+     * {@code FK_Sales_Customers_BuyingGroupID_Sales_BuyingGroups} foreign key references, and the
+     * value of the column it consists of.
      *
      * @param buyingGroup the {@code BuyingGroup} to reference; {@code null} for none.
      */
@@ -190,8 +199,8 @@ public class Customer extends MappedCustomer {
     // ------------------------------------------------------------------------ primaryContactPerson
 
     /**
-     * Returns the {@code Person} which the {@code FK_Sales_Customers_PrimaryContactPersonID_Application_People} foreign
-     * key references.
+     * Returns the {@code Person} which the
+     * {@code FK_Sales_Customers_PrimaryContactPersonID_Application_People} foreign key references.
      *
      * @return the {@code Person} referenced; {@code null} when none is.
      */
@@ -200,21 +209,24 @@ public class Customer extends MappedCustomer {
     }
 
     /**
-     * Replaces the {@code Person} which the {@code FK_Sales_Customers_PrimaryContactPersonID_Application_People}
-     * foreign key references, and the value of the column it consists of.
+     * Replaces the {@code Person} which the
+     * {@code FK_Sales_Customers_PrimaryContactPersonID_Application_People} foreign key references,
+     * and the value of the column it consists of.
      *
      * @param primaryContactPerson the {@code Person} to reference; {@code null} for none.
      */
     public void setPrimaryContactPerson(final Person primaryContactPerson) {
         this.primaryContactPerson = primaryContactPerson;
-        setPrimaryContactPersonId(primaryContactPerson == null ? null : primaryContactPerson.getPersonId());
+        setPrimaryContactPersonId(
+                primaryContactPerson == null ? null : primaryContactPerson.getPersonId());
     }
 
     // ---------------------------------------------------------------------- alternateContactPerson
 
     /**
-     * Returns the {@code Person} which the {@code FK_Sales_Customers_AlternateContactPersonID_Application_People}
-     * foreign key references.
+     * Returns the {@code Person} which the
+     * {@code FK_Sales_Customers_AlternateContactPersonID_Application_People} foreign key
+     * references.
      *
      * @return the {@code Person} referenced; {@code null} when none is.
      */
@@ -223,21 +235,24 @@ public class Customer extends MappedCustomer {
     }
 
     /**
-     * Replaces the {@code Person} which the {@code FK_Sales_Customers_AlternateContactPersonID_Application_People}
-     * foreign key references, and the value of the column it consists of.
+     * Replaces the {@code Person} which the
+     * {@code FK_Sales_Customers_AlternateContactPersonID_Application_People} foreign key
+     * references, and the value of the column it consists of.
      *
      * @param alternateContactPerson the {@code Person} to reference; {@code null} for none.
      */
     public void setAlternateContactPerson(final Person alternateContactPerson) {
         this.alternateContactPerson = alternateContactPerson;
-        setAlternateContactPersonId(alternateContactPerson == null ? null : alternateContactPerson.getPersonId());
+        setAlternateContactPersonId(
+                alternateContactPerson == null ? null : alternateContactPerson.getPersonId());
     }
 
     // ------------------------------------------------------------------------------ deliveryMethod
 
     /**
      * Returns the {@code DeliveryMethod} which the
-     * {@code FK_Sales_Customers_DeliveryMethodID_Application_DeliveryMethods} foreign key references.
+     * {@code FK_Sales_Customers_DeliveryMethodID_Application_DeliveryMethods} foreign key
+     * references.
      *
      * @return the {@code DeliveryMethod} referenced; {@code null} when none is.
      */
@@ -247,8 +262,8 @@ public class Customer extends MappedCustomer {
 
     /**
      * Replaces the {@code DeliveryMethod} which the
-     * {@code FK_Sales_Customers_DeliveryMethodID_Application_DeliveryMethods} foreign key references, and the value of
-     * the column it consists of.
+     * {@code FK_Sales_Customers_DeliveryMethodID_Application_DeliveryMethods} foreign key
+     * references, and the value of the column it consists of.
      *
      * @param deliveryMethod the {@code DeliveryMethod} to reference; {@code null} for none.
      */
@@ -260,8 +275,8 @@ public class Customer extends MappedCustomer {
     // -------------------------------------------------------------------------------- deliveryCity
 
     /**
-     * Returns the {@code City} which the {@code FK_Sales_Customers_DeliveryCityID_Application_Cities} foreign key
-     * references.
+     * Returns the {@code City} which the
+     * {@code FK_Sales_Customers_DeliveryCityID_Application_Cities} foreign key references.
      *
      * @return the {@code City} referenced; {@code null} when none is.
      */
@@ -270,8 +285,9 @@ public class Customer extends MappedCustomer {
     }
 
     /**
-     * Replaces the {@code City} which the {@code FK_Sales_Customers_DeliveryCityID_Application_Cities} foreign key
-     * references, and the value of the column it consists of.
+     * Replaces the {@code City} which the
+     * {@code FK_Sales_Customers_DeliveryCityID_Application_Cities} foreign key references, and the
+     * value of the column it consists of.
      *
      * @param deliveryCity the {@code City} to reference; {@code null} for none.
      */
@@ -283,8 +299,8 @@ public class Customer extends MappedCustomer {
     // ---------------------------------------------------------------------------------- postalCity
 
     /**
-     * Returns the {@code City} which the {@code FK_Sales_Customers_PostalCityID_Application_Cities} foreign key
-     * references.
+     * Returns the {@code City} which the {@code FK_Sales_Customers_PostalCityID_Application_Cities}
+     * foreign key references.
      *
      * @return the {@code City} referenced; {@code null} when none is.
      */
@@ -293,8 +309,9 @@ public class Customer extends MappedCustomer {
     }
 
     /**
-     * Replaces the {@code City} which the {@code FK_Sales_Customers_PostalCityID_Application_Cities} foreign key
-     * references, and the value of the column it consists of.
+     * Replaces the {@code City} which the
+     * {@code FK_Sales_Customers_PostalCityID_Application_Cities} foreign key references, and the
+     * value of the column it consists of.
      *
      * @param postalCity the {@code City} to reference; {@code null} for none.
      */
@@ -306,7 +323,8 @@ public class Customer extends MappedCustomer {
     // -------------------------------------------------------------------------- lastEditedByPerson
 
     /**
-     * Returns the {@code Person} which the {@code FK_Sales_Customers_Application_People} foreign key references.
+     * Returns the {@code Person} which the {@code FK_Sales_Customers_Application_People} foreign
+     * key references.
      *
      * @return the {@code Person} referenced; {@code null} when none is.
      */
@@ -315,8 +333,8 @@ public class Customer extends MappedCustomer {
     }
 
     /**
-     * Replaces the {@code Person} which the {@code FK_Sales_Customers_Application_People} foreign key references, and
-     * the value of the column it consists of.
+     * Replaces the {@code Person} which the {@code FK_Sales_Customers_Application_People} foreign
+     * key references, and the value of the column it consists of.
      *
      * @param lastEditedByPerson the {@code Person} to reference; {@code null} for none.
      */

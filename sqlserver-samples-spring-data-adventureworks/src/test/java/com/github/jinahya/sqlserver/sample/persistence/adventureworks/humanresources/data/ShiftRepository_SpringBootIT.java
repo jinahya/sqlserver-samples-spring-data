@@ -7,8 +7,8 @@ import com.github.jinahya.sqlserver.sample.persistence.adventureworks.humanresou
 /**
  * Tests {@link ShiftRepository} against AdventureWorks, through {@link _Repository_SpringBootIT}.
  * <p>
- * See that class for the context and the transactions. Needs the database of {@code application.yaml} up, with
- * AdventureWorks loaded; see that file.
+ * See that class for the context and the transactions. Needs the database of
+ * {@code application.yaml} up, with AdventureWorks loaded; see that file.
  */
 class ShiftRepository_SpringBootIT
         extends _Repository_SpringBootIT<ShiftRepository, Shift, Long> {

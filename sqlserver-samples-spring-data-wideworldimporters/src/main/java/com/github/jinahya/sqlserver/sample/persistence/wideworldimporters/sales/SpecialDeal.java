@@ -48,51 +48,58 @@ import jakarta.persistence.Table;
                @CheckConstraint(
                        name = "CK_Sales_SpecialDeals_Exactly_One_NOT_NULL_Pricing_Option_Is_Required",
                        constraint = "(((case when [DiscountAmount] IS NULL then (0) else (1) "
-                               + "end+case when [DiscountPercentage] IS NULL then (0) else (1) "
-                               + "end)+case when [UnitPrice] IS NULL then (0) else (1) end)=(1))"
+                                    +
+                                    "end+case when [DiscountPercentage] IS NULL then (0) else (1) "
+                                    +
+                                    "end)+case when [UnitPrice] IS NULL then (0) else (1) end)=(1))"
                ),
                @CheckConstraint(
                        name = "CK_Sales_SpecialDeals_Unit_Price_Deal_Requires_Special_StockItem",
                        constraint = "([StockItemID] IS NOT NULL AND [UnitPrice] IS NOT NULL OR "
-                               + "[UnitPrice] IS NULL)"
+                                    + "[UnitPrice] IS NULL)"
                )
        }
 )
-public class SpecialDeal extends MappedSpecialDeal {
+public class SpecialDeal
+        extends MappedSpecialDeal {
 
     /**
-     * The name of the attribute of the {@code FK_Sales_SpecialDeals_StockItemID_Warehouse_StockItems} foreign key. The
-     * value is {@value}.
+     * The name of the attribute of the
+     * {@code FK_Sales_SpecialDeals_StockItemID_Warehouse_StockItems} foreign key. The value is
+     * {@value}.
      */
     public static final String ATTRIBUTE_NAME_STOCK_ITEM = "stockItem";
 
     /**
-     * The name of the attribute of the {@code FK_Sales_SpecialDeals_CustomerID_Sales_Customers} foreign key. The value
-     * is {@value}.
+     * The name of the attribute of the {@code FK_Sales_SpecialDeals_CustomerID_Sales_Customers}
+     * foreign key. The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_CUSTOMER = "customer";
 
     /**
-     * The name of the attribute of the {@code FK_Sales_SpecialDeals_BuyingGroupID_Sales_BuyingGroups} foreign key. The
-     * value is {@value}.
+     * The name of the attribute of the
+     * {@code FK_Sales_SpecialDeals_BuyingGroupID_Sales_BuyingGroups} foreign key. The value is
+     * {@value}.
      */
     public static final String ATTRIBUTE_NAME_BUYING_GROUP = "buyingGroup";
 
     /**
-     * The name of the attribute of the {@code FK_Sales_SpecialDeals_CustomerCategoryID_Sales_CustomerCategories}
-     * foreign key. The value is {@value}.
+     * The name of the attribute of the
+     * {@code FK_Sales_SpecialDeals_CustomerCategoryID_Sales_CustomerCategories} foreign key. The
+     * value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_CUSTOMER_CATEGORY = "customerCategory";
 
     /**
-     * The name of the attribute of the {@code FK_Sales_SpecialDeals_StockGroupID_Warehouse_StockGroups} foreign key.
-     * The value is {@value}.
+     * The name of the attribute of the
+     * {@code FK_Sales_SpecialDeals_StockGroupID_Warehouse_StockGroups} foreign key. The value is
+     * {@value}.
      */
     public static final String ATTRIBUTE_NAME_STOCK_GROUP = "stockGroup";
 
     /**
-     * The name of the attribute of the {@code FK_Sales_SpecialDeals_Application_People} foreign key. The value is
-     * {@value}.
+     * The name of the attribute of the {@code FK_Sales_SpecialDeals_Application_People} foreign
+     * key. The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_LAST_EDITED_BY_PERSON = "lastEditedByPerson";
 
@@ -108,8 +115,8 @@ public class SpecialDeal extends MappedSpecialDeal {
     // ----------------------------------------------------------------------------------- stockItem
 
     /**
-     * Returns the {@code StockItem} which the {@code FK_Sales_SpecialDeals_StockItemID_Warehouse_StockItems} foreign
-     * key references.
+     * Returns the {@code StockItem} which the
+     * {@code FK_Sales_SpecialDeals_StockItemID_Warehouse_StockItems} foreign key references.
      *
      * @return the {@code StockItem} referenced; {@code null} when none is.
      */
@@ -118,8 +125,9 @@ public class SpecialDeal extends MappedSpecialDeal {
     }
 
     /**
-     * Replaces the {@code StockItem} which the {@code FK_Sales_SpecialDeals_StockItemID_Warehouse_StockItems} foreign
-     * key references, and the value of the column it consists of.
+     * Replaces the {@code StockItem} which the
+     * {@code FK_Sales_SpecialDeals_StockItemID_Warehouse_StockItems} foreign key references, and
+     * the value of the column it consists of.
      *
      * @param stockItem the {@code StockItem} to reference; {@code null} for none.
      */
@@ -131,8 +139,8 @@ public class SpecialDeal extends MappedSpecialDeal {
     // ------------------------------------------------------------------------------------ customer
 
     /**
-     * Returns the {@code Customer} which the {@code FK_Sales_SpecialDeals_CustomerID_Sales_Customers} foreign key
-     * references.
+     * Returns the {@code Customer} which the
+     * {@code FK_Sales_SpecialDeals_CustomerID_Sales_Customers} foreign key references.
      *
      * @return the {@code Customer} referenced; {@code null} when none is.
      */
@@ -141,8 +149,9 @@ public class SpecialDeal extends MappedSpecialDeal {
     }
 
     /**
-     * Replaces the {@code Customer} which the {@code FK_Sales_SpecialDeals_CustomerID_Sales_Customers} foreign key
-     * references, and the value of the column it consists of.
+     * Replaces the {@code Customer} which the
+     * {@code FK_Sales_SpecialDeals_CustomerID_Sales_Customers} foreign key references, and the
+     * value of the column it consists of.
      *
      * @param customer the {@code Customer} to reference; {@code null} for none.
      */
@@ -154,8 +163,8 @@ public class SpecialDeal extends MappedSpecialDeal {
     // --------------------------------------------------------------------------------- buyingGroup
 
     /**
-     * Returns the {@code BuyingGroup} which the {@code FK_Sales_SpecialDeals_BuyingGroupID_Sales_BuyingGroups} foreign
-     * key references.
+     * Returns the {@code BuyingGroup} which the
+     * {@code FK_Sales_SpecialDeals_BuyingGroupID_Sales_BuyingGroups} foreign key references.
      *
      * @return the {@code BuyingGroup} referenced; {@code null} when none is.
      */
@@ -164,8 +173,9 @@ public class SpecialDeal extends MappedSpecialDeal {
     }
 
     /**
-     * Replaces the {@code BuyingGroup} which the {@code FK_Sales_SpecialDeals_BuyingGroupID_Sales_BuyingGroups} foreign
-     * key references, and the value of the column it consists of.
+     * Replaces the {@code BuyingGroup} which the
+     * {@code FK_Sales_SpecialDeals_BuyingGroupID_Sales_BuyingGroups} foreign key references, and
+     * the value of the column it consists of.
      *
      * @param buyingGroup the {@code BuyingGroup} to reference; {@code null} for none.
      */
@@ -178,7 +188,8 @@ public class SpecialDeal extends MappedSpecialDeal {
 
     /**
      * Returns the {@code CustomerCategory} which the
-     * {@code FK_Sales_SpecialDeals_CustomerCategoryID_Sales_CustomerCategories} foreign key references.
+     * {@code FK_Sales_SpecialDeals_CustomerCategoryID_Sales_CustomerCategories} foreign key
+     * references.
      *
      * @return the {@code CustomerCategory} referenced; {@code null} when none is.
      */
@@ -188,21 +199,22 @@ public class SpecialDeal extends MappedSpecialDeal {
 
     /**
      * Replaces the {@code CustomerCategory} which the
-     * {@code FK_Sales_SpecialDeals_CustomerCategoryID_Sales_CustomerCategories} foreign key references, and the value
-     * of the column it consists of.
+     * {@code FK_Sales_SpecialDeals_CustomerCategoryID_Sales_CustomerCategories} foreign key
+     * references, and the value of the column it consists of.
      *
      * @param customerCategory the {@code CustomerCategory} to reference; {@code null} for none.
      */
     public void setCustomerCategory(final CustomerCategory customerCategory) {
         this.customerCategory = customerCategory;
-        setCustomerCategoryId(customerCategory == null ? null : customerCategory.getCustomerCategoryId());
+        setCustomerCategoryId(
+                customerCategory == null ? null : customerCategory.getCustomerCategoryId());
     }
 
     // ---------------------------------------------------------------------------------- stockGroup
 
     /**
-     * Returns the {@code StockGroup} which the {@code FK_Sales_SpecialDeals_StockGroupID_Warehouse_StockGroups} foreign
-     * key references.
+     * Returns the {@code StockGroup} which the
+     * {@code FK_Sales_SpecialDeals_StockGroupID_Warehouse_StockGroups} foreign key references.
      *
      * @return the {@code StockGroup} referenced; {@code null} when none is.
      */
@@ -211,8 +223,9 @@ public class SpecialDeal extends MappedSpecialDeal {
     }
 
     /**
-     * Replaces the {@code StockGroup} which the {@code FK_Sales_SpecialDeals_StockGroupID_Warehouse_StockGroups}
-     * foreign key references, and the value of the column it consists of.
+     * Replaces the {@code StockGroup} which the
+     * {@code FK_Sales_SpecialDeals_StockGroupID_Warehouse_StockGroups} foreign key references, and
+     * the value of the column it consists of.
      *
      * @param stockGroup the {@code StockGroup} to reference; {@code null} for none.
      */
@@ -224,7 +237,8 @@ public class SpecialDeal extends MappedSpecialDeal {
     // -------------------------------------------------------------------------- lastEditedByPerson
 
     /**
-     * Returns the {@code Person} which the {@code FK_Sales_SpecialDeals_Application_People} foreign key references.
+     * Returns the {@code Person} which the {@code FK_Sales_SpecialDeals_Application_People} foreign
+     * key references.
      *
      * @return the {@code Person} referenced; {@code null} when none is.
      */
@@ -233,8 +247,8 @@ public class SpecialDeal extends MappedSpecialDeal {
     }
 
     /**
-     * Replaces the {@code Person} which the {@code FK_Sales_SpecialDeals_Application_People} foreign key references,
-     * and the value of the column it consists of.
+     * Replaces the {@code Person} which the {@code FK_Sales_SpecialDeals_Application_People}
+     * foreign key references, and the value of the column it consists of.
      *
      * @param lastEditedByPerson the {@code Person} to reference; {@code null} for none.
      */

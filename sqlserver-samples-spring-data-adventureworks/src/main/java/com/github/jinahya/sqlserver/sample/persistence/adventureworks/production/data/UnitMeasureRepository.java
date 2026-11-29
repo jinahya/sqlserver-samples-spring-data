@@ -5,7 +5,8 @@ import com.github.jinahya.sqlserver.sample.persistence.adventureworks.production
 import org.springframework.stereotype.Repository;
 
 /**
- * A repository for {@link UnitMeasure}, the {@code Production.UnitMeasure} table of AdventureWorks.
+ * A repository for {@link UnitMeasure}, the {@code Production.UnitMeasure} table of
+ * AdventureWorks.
  * <p>
  * The id is {@link String}.
  *

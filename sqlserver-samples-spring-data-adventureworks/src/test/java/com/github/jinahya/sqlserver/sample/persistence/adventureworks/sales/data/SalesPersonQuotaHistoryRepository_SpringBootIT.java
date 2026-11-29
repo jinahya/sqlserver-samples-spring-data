@@ -6,14 +6,15 @@ import com.github.jinahya.sqlserver.sample.persistence.adventureworks.sales.Sale
 import com.github.jinahya.sqlserver.sample.persistence.adventureworks.sales.data.SalesPersonQuotaHistoryRepository;
 
 /**
- * Tests {@link SalesPersonQuotaHistoryRepository} against AdventureWorks, through {@link _Repository_SpringBootIT}.
+ * Tests {@link SalesPersonQuotaHistoryRepository} against AdventureWorks, through
+ * {@link _Repository_SpringBootIT}.
  * <p>
- * See that class for the context and the transactions. Needs the database of {@code application.yaml} up, with
- * AdventureWorks loaded; see that file.
+ * See that class for the context and the transactions. Needs the database of
+ * {@code application.yaml} up, with AdventureWorks loaded; see that file.
  */
 class SalesPersonQuotaHistoryRepository_SpringBootIT
         extends _Repository_SpringBootIT<SalesPersonQuotaHistoryRepository, SalesPersonQuotaHistory,
-                                         SalesPersonQuotaHistoryId> {
+        SalesPersonQuotaHistoryId> {
 
     /**
      * Creates a new instance.

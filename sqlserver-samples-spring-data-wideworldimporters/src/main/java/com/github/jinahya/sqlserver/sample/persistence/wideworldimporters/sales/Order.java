@@ -36,40 +36,43 @@ import jakarta.persistence.Table;
 @Entity(name = "SalesOrder")
 @Table(schema = MappedOrder.TABLE_SCHEMA, name = MappedOrder.TABLE_NAME,
        comment = "Detail of customer orders")
-public class Order extends MappedOrder {
+public class Order
+        extends MappedOrder {
 
     /**
-     * The name of the attribute of the {@code FK_Sales_Orders_CustomerID_Sales_Customers} foreign key. The value is
-     * {@value}.
+     * The name of the attribute of the {@code FK_Sales_Orders_CustomerID_Sales_Customers} foreign
+     * key. The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_CUSTOMER = "customer";
 
     /**
-     * The name of the attribute of the {@code FK_Sales_Orders_SalespersonPersonID_Application_People} foreign key. The
-     * value is {@value}.
+     * The name of the attribute of the
+     * {@code FK_Sales_Orders_SalespersonPersonID_Application_People} foreign key. The value is
+     * {@value}.
      */
     public static final String ATTRIBUTE_NAME_SALESPERSON_PERSON = "salespersonPerson";
 
     /**
-     * The name of the attribute of the {@code FK_Sales_Orders_PickedByPersonID_Application_People} foreign key. The
-     * value is {@value}.
+     * The name of the attribute of the {@code FK_Sales_Orders_PickedByPersonID_Application_People}
+     * foreign key. The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_PICKED_BY_PERSON = "pickedByPerson";
 
     /**
-     * The name of the attribute of the {@code FK_Sales_Orders_ContactPersonID_Application_People} foreign key. The
-     * value is {@value}.
+     * The name of the attribute of the {@code FK_Sales_Orders_ContactPersonID_Application_People}
+     * foreign key. The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_CONTACT_PERSON = "contactPerson";
 
     /**
-     * The name of the attribute of the {@code FK_Sales_Orders_BackorderOrderID_Sales_Orders} foreign key. The value is
-     * {@value}.
+     * The name of the attribute of the {@code FK_Sales_Orders_BackorderOrderID_Sales_Orders}
+     * foreign key. The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_BACKORDER_ORDER = "backorderOrder";
 
     /**
-     * The name of the attribute of the {@code FK_Sales_Orders_Application_People} foreign key. The value is {@value}.
+     * The name of the attribute of the {@code FK_Sales_Orders_Application_People} foreign key. The
+     * value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_LAST_EDITED_BY_PERSON = "lastEditedByPerson";
 
@@ -85,8 +88,8 @@ public class Order extends MappedOrder {
     // ------------------------------------------------------------------------------------ customer
 
     /**
-     * Returns the {@code Customer} which the {@code FK_Sales_Orders_CustomerID_Sales_Customers} foreign key
-     * references.
+     * Returns the {@code Customer} which the {@code FK_Sales_Orders_CustomerID_Sales_Customers}
+     * foreign key references.
      *
      * @return the {@code Customer} referenced; {@code null} when none is.
      */
@@ -95,8 +98,8 @@ public class Order extends MappedOrder {
     }
 
     /**
-     * Replaces the {@code Customer} which the {@code FK_Sales_Orders_CustomerID_Sales_Customers} foreign key
-     * references, and the value of the column it consists of.
+     * Replaces the {@code Customer} which the {@code FK_Sales_Orders_CustomerID_Sales_Customers}
+     * foreign key references, and the value of the column it consists of.
      *
      * @param customer the {@code Customer} to reference; {@code null} for none.
      */
@@ -108,8 +111,8 @@ public class Order extends MappedOrder {
     // --------------------------------------------------------------------------- salespersonPerson
 
     /**
-     * Returns the {@code Person} which the {@code FK_Sales_Orders_SalespersonPersonID_Application_People} foreign key
-     * references.
+     * Returns the {@code Person} which the
+     * {@code FK_Sales_Orders_SalespersonPersonID_Application_People} foreign key references.
      *
      * @return the {@code Person} referenced; {@code null} when none is.
      */
@@ -118,8 +121,9 @@ public class Order extends MappedOrder {
     }
 
     /**
-     * Replaces the {@code Person} which the {@code FK_Sales_Orders_SalespersonPersonID_Application_People} foreign key
-     * references, and the value of the column it consists of.
+     * Replaces the {@code Person} which the
+     * {@code FK_Sales_Orders_SalespersonPersonID_Application_People} foreign key references, and
+     * the value of the column it consists of.
      *
      * @param salespersonPerson the {@code Person} to reference; {@code null} for none.
      */
@@ -131,8 +135,8 @@ public class Order extends MappedOrder {
     // ------------------------------------------------------------------------------ pickedByPerson
 
     /**
-     * Returns the {@code Person} which the {@code FK_Sales_Orders_PickedByPersonID_Application_People} foreign key
-     * references.
+     * Returns the {@code Person} which the
+     * {@code FK_Sales_Orders_PickedByPersonID_Application_People} foreign key references.
      *
      * @return the {@code Person} referenced; {@code null} when none is.
      */
@@ -141,8 +145,9 @@ public class Order extends MappedOrder {
     }
 
     /**
-     * Replaces the {@code Person} which the {@code FK_Sales_Orders_PickedByPersonID_Application_People} foreign key
-     * references, and the value of the column it consists of.
+     * Replaces the {@code Person} which the
+     * {@code FK_Sales_Orders_PickedByPersonID_Application_People} foreign key references, and the
+     * value of the column it consists of.
      *
      * @param pickedByPerson the {@code Person} to reference; {@code null} for none.
      */
@@ -154,8 +159,8 @@ public class Order extends MappedOrder {
     // ------------------------------------------------------------------------------- contactPerson
 
     /**
-     * Returns the {@code Person} which the {@code FK_Sales_Orders_ContactPersonID_Application_People} foreign key
-     * references.
+     * Returns the {@code Person} which the
+     * {@code FK_Sales_Orders_ContactPersonID_Application_People} foreign key references.
      *
      * @return the {@code Person} referenced; {@code null} when none is.
      */
@@ -164,8 +169,9 @@ public class Order extends MappedOrder {
     }
 
     /**
-     * Replaces the {@code Person} which the {@code FK_Sales_Orders_ContactPersonID_Application_People} foreign key
-     * references, and the value of the column it consists of.
+     * Replaces the {@code Person} which the
+     * {@code FK_Sales_Orders_ContactPersonID_Application_People} foreign key references, and the
+     * value of the column it consists of.
      *
      * @param contactPerson the {@code Person} to reference; {@code null} for none.
      */
@@ -177,8 +183,8 @@ public class Order extends MappedOrder {
     // ------------------------------------------------------------------------------ backorderOrder
 
     /**
-     * Returns the {@code Order} which the {@code FK_Sales_Orders_BackorderOrderID_Sales_Orders} foreign key
-     * references.
+     * Returns the {@code Order} which the {@code FK_Sales_Orders_BackorderOrderID_Sales_Orders}
+     * foreign key references.
      *
      * @return the {@code Order} referenced; {@code null} when none is.
      */
@@ -187,8 +193,8 @@ public class Order extends MappedOrder {
     }
 
     /**
-     * Replaces the {@code Order} which the {@code FK_Sales_Orders_BackorderOrderID_Sales_Orders} foreign key
-     * references, and the value of the column it consists of.
+     * Replaces the {@code Order} which the {@code FK_Sales_Orders_BackorderOrderID_Sales_Orders}
+     * foreign key references, and the value of the column it consists of.
      *
      * @param backorderOrder the {@code Order} to reference; {@code null} for none.
      */
@@ -200,7 +206,8 @@ public class Order extends MappedOrder {
     // -------------------------------------------------------------------------- lastEditedByPerson
 
     /**
-     * Returns the {@code Person} which the {@code FK_Sales_Orders_Application_People} foreign key references.
+     * Returns the {@code Person} which the {@code FK_Sales_Orders_Application_People} foreign key
+     * references.
      *
      * @return the {@code Person} referenced; {@code null} when none is.
      */
@@ -209,8 +216,8 @@ public class Order extends MappedOrder {
     }
 
     /**
-     * Replaces the {@code Person} which the {@code FK_Sales_Orders_Application_People} foreign key references, and the
-     * value of the column it consists of.
+     * Replaces the {@code Person} which the {@code FK_Sales_Orders_Application_People} foreign key
+     * references, and the value of the column it consists of.
      *
      * @param lastEditedByPerson the {@code Person} to reference; {@code null} for none.
      */

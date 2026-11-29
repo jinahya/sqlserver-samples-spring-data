@@ -56,23 +56,26 @@ import jakarta.persistence.UniqueConstraint;
                )
        }
 )
-public class StockItemStockGroup extends MappedStockItemStockGroup {
+public class StockItemStockGroup
+        extends MappedStockItemStockGroup {
 
     /**
-     * The name of the attribute of the {@code FK_Warehouse_StockItemStockGroups_StockItemID_Warehouse_StockItems}
-     * foreign key. The value is {@value}.
+     * The name of the attribute of the
+     * {@code FK_Warehouse_StockItemStockGroups_StockItemID_Warehouse_StockItems} foreign key. The
+     * value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_STOCK_ITEM = "stockItem";
 
     /**
-     * The name of the attribute of the {@code FK_Warehouse_StockItemStockGroups_StockGroupID_Warehouse_StockGroups}
-     * foreign key. The value is {@value}.
+     * The name of the attribute of the
+     * {@code FK_Warehouse_StockItemStockGroups_StockGroupID_Warehouse_StockGroups} foreign key. The
+     * value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_STOCK_GROUP = "stockGroup";
 
     /**
-     * The name of the attribute of the {@code FK_Warehouse_StockItemStockGroups_Application_People} foreign key. The
-     * value is {@value}.
+     * The name of the attribute of the {@code FK_Warehouse_StockItemStockGroups_Application_People}
+     * foreign key. The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_LAST_EDITED_BY_PERSON = "lastEditedByPerson";
 
@@ -89,7 +92,8 @@ public class StockItemStockGroup extends MappedStockItemStockGroup {
 
     /**
      * Returns the {@code StockItem} which the
-     * {@code FK_Warehouse_StockItemStockGroups_StockItemID_Warehouse_StockItems} foreign key references.
+     * {@code FK_Warehouse_StockItemStockGroups_StockItemID_Warehouse_StockItems} foreign key
+     * references.
      *
      * @return the {@code StockItem} referenced; {@code null} when none is.
      */
@@ -99,8 +103,8 @@ public class StockItemStockGroup extends MappedStockItemStockGroup {
 
     /**
      * Replaces the {@code StockItem} which the
-     * {@code FK_Warehouse_StockItemStockGroups_StockItemID_Warehouse_StockItems} foreign key references, and the value
-     * of the column it consists of.
+     * {@code FK_Warehouse_StockItemStockGroups_StockItemID_Warehouse_StockItems} foreign key
+     * references, and the value of the column it consists of.
      *
      * @param stockItem the {@code StockItem} to reference; {@code null} for none.
      */
@@ -113,7 +117,8 @@ public class StockItemStockGroup extends MappedStockItemStockGroup {
 
     /**
      * Returns the {@code StockGroup} which the
-     * {@code FK_Warehouse_StockItemStockGroups_StockGroupID_Warehouse_StockGroups} foreign key references.
+     * {@code FK_Warehouse_StockItemStockGroups_StockGroupID_Warehouse_StockGroups} foreign key
+     * references.
      *
      * @return the {@code StockGroup} referenced; {@code null} when none is.
      */
@@ -123,8 +128,8 @@ public class StockItemStockGroup extends MappedStockItemStockGroup {
 
     /**
      * Replaces the {@code StockGroup} which the
-     * {@code FK_Warehouse_StockItemStockGroups_StockGroupID_Warehouse_StockGroups} foreign key references, and the
-     * value of the column it consists of.
+     * {@code FK_Warehouse_StockItemStockGroups_StockGroupID_Warehouse_StockGroups} foreign key
+     * references, and the value of the column it consists of.
      *
      * @param stockGroup the {@code StockGroup} to reference; {@code null} for none.
      */
@@ -136,8 +141,8 @@ public class StockItemStockGroup extends MappedStockItemStockGroup {
     // -------------------------------------------------------------------------- lastEditedByPerson
 
     /**
-     * Returns the {@code Person} which the {@code FK_Warehouse_StockItemStockGroups_Application_People} foreign key
-     * references.
+     * Returns the {@code Person} which the
+     * {@code FK_Warehouse_StockItemStockGroups_Application_People} foreign key references.
      *
      * @return the {@code Person} referenced; {@code null} when none is.
      */
@@ -146,8 +151,9 @@ public class StockItemStockGroup extends MappedStockItemStockGroup {
     }
 
     /**
-     * Replaces the {@code Person} which the {@code FK_Warehouse_StockItemStockGroups_Application_People} foreign key
-     * references, and the value of the column it consists of.
+     * Replaces the {@code Person} which the
+     * {@code FK_Warehouse_StockItemStockGroups_Application_People} foreign key references, and the
+     * value of the column it consists of.
      *
      * @param lastEditedByPerson the {@code Person} to reference; {@code null} for none.
      */

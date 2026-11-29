@@ -5,7 +5,8 @@ import com.github.jinahya.sqlserver.sample.persistence.wideworldimporters.purcha
 import org.springframework.stereotype.Repository;
 
 /**
- * A repository for {@link PurchaseOrder}, the {@code Purchasing.PurchaseOrders} table of WideWorldImporters.
+ * A repository for {@link PurchaseOrder}, the {@code Purchasing.PurchaseOrders} table of
+ * WideWorldImporters.
  * <p>
  * The id is {@link Integer}.
  *

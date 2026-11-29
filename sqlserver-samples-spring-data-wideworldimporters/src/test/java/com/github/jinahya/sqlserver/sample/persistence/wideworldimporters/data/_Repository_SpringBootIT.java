@@ -10,15 +10,16 @@ import java.util.Optional;
 import static org.assertj.core.api.Assumptions.assumeThat;
 
 /**
- * The base of the tests that run a repository against WideWorldImporters, through the full context of
- * {@link ___Spring_TestContext}.
+ * The base of the tests that run a repository against WideWorldImporters, through the full context
+ * of {@link ___Spring_TestContext}.
  * <p>
- * A {@code @SpringBootTest} neither swaps in an embedded database nor wraps a test in a rolled-back transaction. Each
- * repository call runs in its own transaction, and in a persistence context of its own, and commits, unless the test
- * itself is {@code @Transactional}; then Spring's test support runs it in one transaction, and rolls that back.
+ * A {@code @SpringBootTest} neither swaps in an embedded database nor wraps a test in a rolled-back
+ * transaction. Each repository call runs in its own transaction, and in a persistence context of
+ * its own, and commits, unless the test itself is {@code @Transactional}; then Spring's test
+ * support runs it in one transaction, and rolls that back.
  * <p>
- * It declares no tests yet. Needs the database of {@code application.yaml} up, with WideWorldImporters loaded; see that
- * file.
+ * It declares no tests yet. Needs the database of {@code application.yaml} up, with
+ * WideWorldImporters loaded; see that file.
  *
  * @param <T> the type of the repository under test.
  * @param <U> the type of the entity the repository manages.
@@ -52,10 +53,11 @@ public abstract class _Repository_SpringBootIT<T extends _Repository<U, V>, U, V
     }
 
     /**
-     * Selects a random entity of the {@link #entityClass}, and aborts the calling test if the table holds none.
+     * Selects a random entity of the {@link #entityClass}, and aborts the calling test if the table
+     * holds none.
      * <p>
-     * An empty table is a missing fixture, not wrong behaviour, so the test is skipped by an assumption rather than
-     * failed.
+     * An empty table is a missing fixture, not wrong behaviour, so the test is skipped by an
+     * assumption rather than failed.
      *
      * @return a random entity.
      */

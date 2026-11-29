@@ -6,9 +6,11 @@ import com.github.jinahya.sqlserver.sample.persistence.adventureworks.production
 import org.springframework.stereotype.Repository;
 
 /**
- * A repository for {@link ProductInventory}, the {@code Production.ProductInventory} table of AdventureWorks.
+ * A repository for {@link ProductInventory}, the {@code Production.ProductInventory} table of
+ * AdventureWorks.
  * <p>
- * The id is {@link ProductInventoryId}, upstream's id class, which the entity names with {@code @IdClass}.
+ * The id is {@link ProductInventoryId}, upstream's id class, which the entity names with
+ * {@code @IdClass}.
  *
  * @see ProductInventory
  */

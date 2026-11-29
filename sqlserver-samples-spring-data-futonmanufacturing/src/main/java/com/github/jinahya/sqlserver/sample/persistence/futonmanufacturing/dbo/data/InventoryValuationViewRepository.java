@@ -5,7 +5,8 @@ import com.github.jinahya.sqlserver.sample.persistence.futonmanufacturing.dbo.In
 import org.springframework.stereotype.Repository;
 
 /**
- * A repository for {@link InventoryValuationView}, the {@code dbo.vw_InventoryValuation} view of FutonManufacturing.
+ * A repository for {@link InventoryValuationView}, the {@code dbo.vw_InventoryValuation} view of
+ * FutonManufacturing.
  * <p>
  * The id is {@link String}.
  *

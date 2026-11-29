@@ -39,7 +39,8 @@ import jakarta.persistence.UniqueConstraint;
                )
        }
 )
-public class SalesChannel extends MappedSalesChannel {
+public class SalesChannel
+        extends MappedSalesChannel {
 
     // -------------------------------------------------------------------------------- CONSTRUCTORS
 

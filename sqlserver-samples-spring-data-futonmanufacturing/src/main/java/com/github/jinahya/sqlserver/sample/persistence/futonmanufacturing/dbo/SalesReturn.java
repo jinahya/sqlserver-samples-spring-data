@@ -45,20 +45,24 @@ import jakarta.persistence.UniqueConstraint;
                )
        }
 )
-public class SalesReturn extends MappedSalesReturn {
+public class SalesReturn
+        extends MappedSalesReturn {
 
     /**
-     * The name of the attribute of the {@code FK_Return_SalesOrder} foreign key. The value is {@value}.
+     * The name of the attribute of the {@code FK_Return_SalesOrder} foreign key. The value is
+     * {@value}.
      */
     public static final String ATTRIBUTE_NAME_SALES_ORDER = "salesOrder";
 
     /**
-     * The name of the attribute of the {@code FK_Return_Customer} foreign key. The value is {@value}.
+     * The name of the attribute of the {@code FK_Return_Customer} foreign key. The value is
+     * {@value}.
      */
     public static final String ATTRIBUTE_NAME_CUSTOMER = "customer";
 
     /**
-     * The name of the attribute of the {@code FK_Return_Reason} foreign key. The value is {@value}.
+     * The name of the attribute of the {@code FK_Return_Reason} foreign key. The value is
+     * {@value}.
      */
     public static final String ATTRIBUTE_NAME_RETURN_REASON = "returnReason";
 
@@ -74,7 +78,8 @@ public class SalesReturn extends MappedSalesReturn {
     // ---------------------------------------------------------------------------------- salesOrder
 
     /**
-     * Returns the {@code SalesOrder} which the {@code FK_Return_SalesOrder} foreign key references.
+     * Returns the {@code SalesOrder} which the {@code FK_Return_SalesOrder} foreign key
+     * references.
      *
      * @return the {@code SalesOrder} referenced; {@code null} when none is.
      */
@@ -83,8 +88,8 @@ public class SalesReturn extends MappedSalesReturn {
     }
 
     /**
-     * Replaces the {@code SalesOrder} which the {@code FK_Return_SalesOrder} foreign key references, and the value of
-     * the column it consists of.
+     * Replaces the {@code SalesOrder} which the {@code FK_Return_SalesOrder} foreign key
+     * references, and the value of the column it consists of.
      *
      * @param salesOrder the {@code SalesOrder} to reference; {@code null} for none.
      */
@@ -105,8 +110,8 @@ public class SalesReturn extends MappedSalesReturn {
     }
 
     /**
-     * Replaces the {@code Customer} which the {@code FK_Return_Customer} foreign key references, and the value of the
-     * column it consists of.
+     * Replaces the {@code Customer} which the {@code FK_Return_Customer} foreign key references,
+     * and the value of the column it consists of.
      *
      * @param customer the {@code Customer} to reference; {@code null} for none.
      */
@@ -127,8 +132,8 @@ public class SalesReturn extends MappedSalesReturn {
     }
 
     /**
-     * Replaces the {@code ReturnReason} which the {@code FK_Return_Reason} foreign key references, and the value of the
-     * column it consists of.
+     * Replaces the {@code ReturnReason} which the {@code FK_Return_Reason} foreign key references,
+     * and the value of the column it consists of.
      *
      * @param returnReason the {@code ReturnReason} to reference; {@code null} for none.
      */

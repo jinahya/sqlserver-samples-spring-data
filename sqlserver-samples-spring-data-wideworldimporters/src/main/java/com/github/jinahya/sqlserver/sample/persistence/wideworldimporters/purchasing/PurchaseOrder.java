@@ -38,30 +38,33 @@ import jakarta.persistence.Table;
 @Entity(name = "PurchasingPurchaseOrder")
 @Table(schema = MappedPurchaseOrder.TABLE_SCHEMA, name = MappedPurchaseOrder.TABLE_NAME,
        comment = "Details of supplier purchase orders")
-public class PurchaseOrder extends MappedPurchaseOrder {
+public class PurchaseOrder
+        extends MappedPurchaseOrder {
 
     /**
-     * The name of the attribute of the {@code FK_Purchasing_PurchaseOrders_SupplierID_Purchasing_Suppliers} foreign
-     * key. The value is {@value}.
+     * The name of the attribute of the
+     * {@code FK_Purchasing_PurchaseOrders_SupplierID_Purchasing_Suppliers} foreign key. The value
+     * is {@value}.
      */
     public static final String ATTRIBUTE_NAME_SUPPLIER = "supplier";
 
     /**
      * The name of the attribute of the
-     * {@code FK_Purchasing_PurchaseOrders_DeliveryMethodID_Application_DeliveryMethods} foreign key. The value is
-     * {@value}.
+     * {@code FK_Purchasing_PurchaseOrders_DeliveryMethodID_Application_DeliveryMethods} foreign
+     * key. The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_DELIVERY_METHOD = "deliveryMethod";
 
     /**
-     * The name of the attribute of the {@code FK_Purchasing_PurchaseOrders_ContactPersonID_Application_People} foreign
-     * key. The value is {@value}.
+     * The name of the attribute of the
+     * {@code FK_Purchasing_PurchaseOrders_ContactPersonID_Application_People} foreign key. The
+     * value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_CONTACT_PERSON = "contactPerson";
 
     /**
-     * The name of the attribute of the {@code FK_Purchasing_PurchaseOrders_Application_People} foreign key. The value
-     * is {@value}.
+     * The name of the attribute of the {@code FK_Purchasing_PurchaseOrders_Application_People}
+     * foreign key. The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_LAST_EDITED_BY_PERSON = "lastEditedByPerson";
 
@@ -77,8 +80,8 @@ public class PurchaseOrder extends MappedPurchaseOrder {
     // ------------------------------------------------------------------------------------ supplier
 
     /**
-     * Returns the {@code Supplier} which the {@code FK_Purchasing_PurchaseOrders_SupplierID_Purchasing_Suppliers}
-     * foreign key references.
+     * Returns the {@code Supplier} which the
+     * {@code FK_Purchasing_PurchaseOrders_SupplierID_Purchasing_Suppliers} foreign key references.
      *
      * @return the {@code Supplier} referenced; {@code null} when none is.
      */
@@ -87,8 +90,9 @@ public class PurchaseOrder extends MappedPurchaseOrder {
     }
 
     /**
-     * Replaces the {@code Supplier} which the {@code FK_Purchasing_PurchaseOrders_SupplierID_Purchasing_Suppliers}
-     * foreign key references, and the value of the column it consists of.
+     * Replaces the {@code Supplier} which the
+     * {@code FK_Purchasing_PurchaseOrders_SupplierID_Purchasing_Suppliers} foreign key references,
+     * and the value of the column it consists of.
      *
      * @param supplier the {@code Supplier} to reference; {@code null} for none.
      */
@@ -101,7 +105,8 @@ public class PurchaseOrder extends MappedPurchaseOrder {
 
     /**
      * Returns the {@code DeliveryMethod} which the
-     * {@code FK_Purchasing_PurchaseOrders_DeliveryMethodID_Application_DeliveryMethods} foreign key references.
+     * {@code FK_Purchasing_PurchaseOrders_DeliveryMethodID_Application_DeliveryMethods} foreign key
+     * references.
      *
      * @return the {@code DeliveryMethod} referenced; {@code null} when none is.
      */
@@ -111,8 +116,8 @@ public class PurchaseOrder extends MappedPurchaseOrder {
 
     /**
      * Replaces the {@code DeliveryMethod} which the
-     * {@code FK_Purchasing_PurchaseOrders_DeliveryMethodID_Application_DeliveryMethods} foreign key references, and the
-     * value of the column it consists of.
+     * {@code FK_Purchasing_PurchaseOrders_DeliveryMethodID_Application_DeliveryMethods} foreign key
+     * references, and the value of the column it consists of.
      *
      * @param deliveryMethod the {@code DeliveryMethod} to reference; {@code null} for none.
      */
@@ -124,8 +129,9 @@ public class PurchaseOrder extends MappedPurchaseOrder {
     // ------------------------------------------------------------------------------- contactPerson
 
     /**
-     * Returns the {@code Person} which the {@code FK_Purchasing_PurchaseOrders_ContactPersonID_Application_People}
-     * foreign key references.
+     * Returns the {@code Person} which the
+     * {@code FK_Purchasing_PurchaseOrders_ContactPersonID_Application_People} foreign key
+     * references.
      *
      * @return the {@code Person} referenced; {@code null} when none is.
      */
@@ -134,8 +140,9 @@ public class PurchaseOrder extends MappedPurchaseOrder {
     }
 
     /**
-     * Replaces the {@code Person} which the {@code FK_Purchasing_PurchaseOrders_ContactPersonID_Application_People}
-     * foreign key references, and the value of the column it consists of.
+     * Replaces the {@code Person} which the
+     * {@code FK_Purchasing_PurchaseOrders_ContactPersonID_Application_People} foreign key
+     * references, and the value of the column it consists of.
      *
      * @param contactPerson the {@code Person} to reference; {@code null} for none.
      */
@@ -147,8 +154,8 @@ public class PurchaseOrder extends MappedPurchaseOrder {
     // -------------------------------------------------------------------------- lastEditedByPerson
 
     /**
-     * Returns the {@code Person} which the {@code FK_Purchasing_PurchaseOrders_Application_People} foreign key
-     * references.
+     * Returns the {@code Person} which the {@code FK_Purchasing_PurchaseOrders_Application_People}
+     * foreign key references.
      *
      * @return the {@code Person} referenced; {@code null} when none is.
      */
@@ -157,8 +164,8 @@ public class PurchaseOrder extends MappedPurchaseOrder {
     }
 
     /**
-     * Replaces the {@code Person} which the {@code FK_Purchasing_PurchaseOrders_Application_People} foreign key
-     * references, and the value of the column it consists of.
+     * Replaces the {@code Person} which the {@code FK_Purchasing_PurchaseOrders_Application_People}
+     * foreign key references, and the value of the column it consists of.
      *
      * @param lastEditedByPerson the {@code Person} to reference; {@code null} for none.
      */

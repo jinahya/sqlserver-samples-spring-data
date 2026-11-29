@@ -5,8 +5,8 @@ import com.github.jinahya.sqlserver.sample.persistence.futonmanufacturing.dbo.Sa
 import org.springframework.stereotype.Repository;
 
 /**
- * A repository for {@link SalesCustomerSegmentationView}, the {@code dbo.vw_Sales_CustomerSegmentation} view of
- * FutonManufacturing.
+ * A repository for {@link SalesCustomerSegmentationView}, the
+ * {@code dbo.vw_Sales_CustomerSegmentation} view of FutonManufacturing.
  * <p>
  * The id is {@link Integer}.
  *

@@ -5,7 +5,8 @@ import com.github.jinahya.sqlserver.sample.persistence.futonmanufacturing.dbo.Pu
 import org.springframework.stereotype.Repository;
 
 /**
- * A repository for {@link PurchaseOrderStatusView}, the {@code dbo.vw_PurchaseOrderStatus} view of FutonManufacturing.
+ * A repository for {@link PurchaseOrderStatusView}, the {@code dbo.vw_PurchaseOrderStatus} view of
+ * FutonManufacturing.
  * <p>
  * The id is {@link String}.
  *

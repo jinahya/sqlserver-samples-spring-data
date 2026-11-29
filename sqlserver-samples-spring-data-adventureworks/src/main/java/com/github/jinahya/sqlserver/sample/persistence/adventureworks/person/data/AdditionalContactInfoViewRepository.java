@@ -5,7 +5,8 @@ import com.github.jinahya.sqlserver.sample.persistence.adventureworks.person.Add
 import org.springframework.stereotype.Repository;
 
 /**
- * A repository for {@link AdditionalContactInfoView}, the {@code Person.vAdditionalContactInfo} view of AdventureWorks.
+ * A repository for {@link AdditionalContactInfoView}, the {@code Person.vAdditionalContactInfo}
+ * view of AdventureWorks.
  * <p>
  * The id is {@link Integer}.
  *

@@ -6,10 +6,11 @@ import com.github.jinahya.sqlserver.sample.persistence.adventureworks.person.Per
 import com.github.jinahya.sqlserver.sample.persistence.adventureworks.person.data.PersonPhoneRepository;
 
 /**
- * Tests {@link PersonPhoneRepository} against AdventureWorks, through {@link _Repository_SpringBootIT}.
+ * Tests {@link PersonPhoneRepository} against AdventureWorks, through
+ * {@link _Repository_SpringBootIT}.
  * <p>
- * See that class for the context and the transactions. Needs the database of {@code application.yaml} up, with
- * AdventureWorks loaded; see that file.
+ * See that class for the context and the transactions. Needs the database of
+ * {@code application.yaml} up, with AdventureWorks loaded; see that file.
  */
 class PersonPhoneRepository_SpringBootIT
         extends _Repository_SpringBootIT<PersonPhoneRepository, PersonPhone, PersonPhoneId> {

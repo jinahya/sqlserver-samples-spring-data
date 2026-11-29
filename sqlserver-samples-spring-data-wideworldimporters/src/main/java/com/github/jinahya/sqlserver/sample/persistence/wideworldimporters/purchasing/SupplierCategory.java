@@ -46,11 +46,12 @@ import jakarta.persistence.UniqueConstraint;
                )
        }
 )
-public class SupplierCategory extends MappedSupplierCategory {
+public class SupplierCategory
+        extends MappedSupplierCategory {
 
     /**
-     * The name of the attribute of the {@code FK_Purchasing_SupplierCategories_Application_People} foreign key. The
-     * value is {@value}.
+     * The name of the attribute of the {@code FK_Purchasing_SupplierCategories_Application_People}
+     * foreign key. The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_LAST_EDITED_BY_PERSON = "lastEditedByPerson";
 
@@ -66,8 +67,8 @@ public class SupplierCategory extends MappedSupplierCategory {
     // -------------------------------------------------------------------------- lastEditedByPerson
 
     /**
-     * Returns the {@code Person} which the {@code FK_Purchasing_SupplierCategories_Application_People} foreign key
-     * references.
+     * Returns the {@code Person} which the
+     * {@code FK_Purchasing_SupplierCategories_Application_People} foreign key references.
      *
      * @return the {@code Person} referenced; {@code null} when none is.
      */
@@ -76,8 +77,9 @@ public class SupplierCategory extends MappedSupplierCategory {
     }
 
     /**
-     * Replaces the {@code Person} which the {@code FK_Purchasing_SupplierCategories_Application_People} foreign key
-     * references, and the value of the column it consists of.
+     * Replaces the {@code Person} which the
+     * {@code FK_Purchasing_SupplierCategories_Application_People} foreign key references, and the
+     * value of the column it consists of.
      *
      * @param lastEditedByPerson the {@code Person} to reference; {@code null} for none.
      */

@@ -5,7 +5,8 @@ import com.github.jinahya.sqlserver.sample.persistence.adventureworks.purchasing
 import org.springframework.stereotype.Repository;
 
 /**
- * A repository for {@link VendorWithAddressesView}, the {@code Purchasing.vVendorWithAddresses} view of AdventureWorks.
+ * A repository for {@link VendorWithAddressesView}, the {@code Purchasing.vVendorWithAddresses}
+ * view of AdventureWorks.
  * <p>
  * The id is {@link Integer}.
  *

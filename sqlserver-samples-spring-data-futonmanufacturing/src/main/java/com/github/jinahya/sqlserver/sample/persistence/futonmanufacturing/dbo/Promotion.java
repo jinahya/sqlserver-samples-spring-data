@@ -39,7 +39,8 @@ import jakarta.persistence.UniqueConstraint;
                )
        }
 )
-public class Promotion extends MappedPromotion {
+public class Promotion
+        extends MappedPromotion {
 
     // -------------------------------------------------------------------------------- CONSTRUCTORS
 

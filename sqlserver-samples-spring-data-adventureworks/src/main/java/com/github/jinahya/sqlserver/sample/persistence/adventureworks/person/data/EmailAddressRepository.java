@@ -8,7 +8,8 @@ import org.springframework.stereotype.Repository;
 /**
  * A repository for {@link EmailAddress}, the {@code Person.EmailAddress} table of AdventureWorks.
  * <p>
- * The id is {@link EmailAddressId}, upstream's id class, which the entity names with {@code @IdClass}.
+ * The id is {@link EmailAddressId}, upstream's id class, which the entity names with
+ * {@code @IdClass}.
  *
  * @see EmailAddress
  */

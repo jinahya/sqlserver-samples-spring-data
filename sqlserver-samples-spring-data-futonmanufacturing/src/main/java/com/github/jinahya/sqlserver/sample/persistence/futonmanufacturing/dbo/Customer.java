@@ -44,15 +44,18 @@ import jakarta.persistence.UniqueConstraint;
                )
        }
 )
-public class Customer extends MappedCustomer {
+public class Customer
+        extends MappedCustomer {
 
     /**
-     * The name of the attribute of the {@code FK_Customer_SalesRep} foreign key. The value is {@value}.
+     * The name of the attribute of the {@code FK_Customer_SalesRep} foreign key. The value is
+     * {@value}.
      */
     public static final String ATTRIBUTE_NAME_SALES_REP = "salesRep";
 
     /**
-     * The name of the attribute of the {@code FK_Customer_Territory} foreign key. The value is {@value}.
+     * The name of the attribute of the {@code FK_Customer_Territory} foreign key. The value is
+     * {@value}.
      */
     public static final String ATTRIBUTE_NAME_TERRITORY = "territory";
 
@@ -77,8 +80,8 @@ public class Customer extends MappedCustomer {
     }
 
     /**
-     * Replaces the {@code SalesRep} which the {@code FK_Customer_SalesRep} foreign key references, and the value of the
-     * column it consists of.
+     * Replaces the {@code SalesRep} which the {@code FK_Customer_SalesRep} foreign key references,
+     * and the value of the column it consists of.
      *
      * @param salesRep the {@code SalesRep} to reference; {@code null} for none.
      */
@@ -90,7 +93,8 @@ public class Customer extends MappedCustomer {
     // ----------------------------------------------------------------------------------- territory
 
     /**
-     * Returns the {@code SalesTerritory} which the {@code FK_Customer_Territory} foreign key references.
+     * Returns the {@code SalesTerritory} which the {@code FK_Customer_Territory} foreign key
+     * references.
      *
      * @return the {@code SalesTerritory} referenced; {@code null} when none is.
      */
@@ -99,8 +103,8 @@ public class Customer extends MappedCustomer {
     }
 
     /**
-     * Replaces the {@code SalesTerritory} which the {@code FK_Customer_Territory} foreign key references, and the value
-     * of the column it consists of.
+     * Replaces the {@code SalesTerritory} which the {@code FK_Customer_Territory} foreign key
+     * references, and the value of the column it consists of.
      *
      * @param territory the {@code SalesTerritory} to reference; {@code null} for none.
      */

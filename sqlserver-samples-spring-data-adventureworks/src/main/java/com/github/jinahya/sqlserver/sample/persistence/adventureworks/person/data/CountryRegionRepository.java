@@ -5,7 +5,8 @@ import com.github.jinahya.sqlserver.sample.persistence.adventureworks.person.Cou
 import org.springframework.stereotype.Repository;
 
 /**
- * A repository for {@link CountryRegion}, the {@code Person.CountryRegion} table of AdventureWorks.
+ * A repository for {@link CountryRegion}, the {@code Person.CountryRegion} table of
+ * AdventureWorks.
  * <p>
  * The id is {@link String}.
  *

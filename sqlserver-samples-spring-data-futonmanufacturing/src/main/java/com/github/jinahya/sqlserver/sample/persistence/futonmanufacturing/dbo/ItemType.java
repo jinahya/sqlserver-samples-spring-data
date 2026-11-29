@@ -39,7 +39,8 @@ import jakarta.persistence.UniqueConstraint;
                )
        }
 )
-public class ItemType extends MappedItemType {
+public class ItemType
+        extends MappedItemType {
 
     // -------------------------------------------------------------------------------- CONSTRUCTORS
 

@@ -34,15 +34,18 @@ import jakarta.persistence.Table;
  */
 @Entity(name = "DboPriceListDetail")
 @Table(schema = MappedPriceListDetail.TABLE_SCHEMA, name = MappedPriceListDetail.TABLE_NAME)
-public class PriceListDetail extends MappedPriceListDetail {
+public class PriceListDetail
+        extends MappedPriceListDetail {
 
     /**
-     * The name of the attribute of the {@code FK_PriceListDetail_PriceList} foreign key. The value is {@value}.
+     * The name of the attribute of the {@code FK_PriceListDetail_PriceList} foreign key. The value
+     * is {@value}.
      */
     public static final String ATTRIBUTE_NAME_PRICE_LIST = "priceList";
 
     /**
-     * The name of the attribute of the {@code FK_PriceListDetail_Item} foreign key. The value is {@value}.
+     * The name of the attribute of the {@code FK_PriceListDetail_Item} foreign key. The value is
+     * {@value}.
      */
     public static final String ATTRIBUTE_NAME_ITEM = "item";
 
@@ -58,7 +61,8 @@ public class PriceListDetail extends MappedPriceListDetail {
     // ----------------------------------------------------------------------------------- priceList
 
     /**
-     * Returns the {@code PriceList} which the {@code FK_PriceListDetail_PriceList} foreign key references.
+     * Returns the {@code PriceList} which the {@code FK_PriceListDetail_PriceList} foreign key
+     * references.
      *
      * @return the {@code PriceList} referenced; {@code null} when none is.
      */
@@ -67,8 +71,8 @@ public class PriceListDetail extends MappedPriceListDetail {
     }
 
     /**
-     * Replaces the {@code PriceList} which the {@code FK_PriceListDetail_PriceList} foreign key references, and the
-     * value of the column it consists of.
+     * Replaces the {@code PriceList} which the {@code FK_PriceListDetail_PriceList} foreign key
+     * references, and the value of the column it consists of.
      *
      * @param priceList the {@code PriceList} to reference; {@code null} for none.
      */
@@ -89,8 +93,8 @@ public class PriceListDetail extends MappedPriceListDetail {
     }
 
     /**
-     * Replaces the {@code Item} which the {@code FK_PriceListDetail_Item} foreign key references, and the value of the
-     * column it consists of.
+     * Replaces the {@code Item} which the {@code FK_PriceListDetail_Item} foreign key references,
+     * and the value of the column it consists of.
      *
      * @param item the {@code Item} to reference; {@code null} for none.
      */

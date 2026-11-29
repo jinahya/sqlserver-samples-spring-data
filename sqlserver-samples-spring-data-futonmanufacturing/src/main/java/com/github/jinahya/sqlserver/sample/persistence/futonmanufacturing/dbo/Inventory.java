@@ -46,15 +46,18 @@ import jakarta.persistence.UniqueConstraint;
                )
        }
 )
-public class Inventory extends MappedInventory {
+public class Inventory
+        extends MappedInventory {
 
     /**
-     * The name of the attribute of the {@code FK_Inventory_Item} foreign key. The value is {@value}.
+     * The name of the attribute of the {@code FK_Inventory_Item} foreign key. The value is
+     * {@value}.
      */
     public static final String ATTRIBUTE_NAME_ITEM = "item";
 
     /**
-     * The name of the attribute of the {@code FK_Inventory_Warehouse} foreign key. The value is {@value}.
+     * The name of the attribute of the {@code FK_Inventory_Warehouse} foreign key. The value is
+     * {@value}.
      */
     public static final String ATTRIBUTE_NAME_WAREHOUSE = "warehouse";
 
@@ -79,8 +82,8 @@ public class Inventory extends MappedInventory {
     }
 
     /**
-     * Replaces the {@code Item} which the {@code FK_Inventory_Item} foreign key references, and the value of the column
-     * it consists of.
+     * Replaces the {@code Item} which the {@code FK_Inventory_Item} foreign key references, and the
+     * value of the column it consists of.
      *
      * @param item the {@code Item} to reference; {@code null} for none.
      */
@@ -92,7 +95,8 @@ public class Inventory extends MappedInventory {
     // ----------------------------------------------------------------------------------- warehouse
 
     /**
-     * Returns the {@code Warehouse} which the {@code FK_Inventory_Warehouse} foreign key references.
+     * Returns the {@code Warehouse} which the {@code FK_Inventory_Warehouse} foreign key
+     * references.
      *
      * @return the {@code Warehouse} referenced; {@code null} when none is.
      */
@@ -101,8 +105,8 @@ public class Inventory extends MappedInventory {
     }
 
     /**
-     * Replaces the {@code Warehouse} which the {@code FK_Inventory_Warehouse} foreign key references, and the value of
-     * the column it consists of.
+     * Replaces the {@code Warehouse} which the {@code FK_Inventory_Warehouse} foreign key
+     * references, and the value of the column it consists of.
      *
      * @param warehouse the {@code Warehouse} to reference; {@code null} for none.
      */

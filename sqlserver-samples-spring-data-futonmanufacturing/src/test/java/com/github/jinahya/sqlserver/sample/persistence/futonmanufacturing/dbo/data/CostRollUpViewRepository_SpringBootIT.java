@@ -5,10 +5,11 @@ import com.github.jinahya.sqlserver.sample.persistence.futonmanufacturing.dbo.Co
 import com.github.jinahya.sqlserver.sample.persistence.futonmanufacturing.dbo.data.CostRollUpViewRepository;
 
 /**
- * Tests {@link CostRollUpViewRepository} against FutonManufacturing, through {@link _Repository_SpringBootIT}.
+ * Tests {@link CostRollUpViewRepository} against FutonManufacturing, through
+ * {@link _Repository_SpringBootIT}.
  * <p>
- * See that class for the context and the transactions. Needs the database of {@code application.yaml} up, with
- * FutonManufacturing loaded; see that file.
+ * See that class for the context and the transactions. Needs the database of
+ * {@code application.yaml} up, with FutonManufacturing loaded; see that file.
  */
 class CostRollUpViewRepository_SpringBootIT
         extends _Repository_SpringBootIT<CostRollUpViewRepository, CostRollUpView, String> {

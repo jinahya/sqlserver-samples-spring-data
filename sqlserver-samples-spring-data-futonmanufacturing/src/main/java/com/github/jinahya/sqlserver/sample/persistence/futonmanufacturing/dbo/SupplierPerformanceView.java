@@ -30,8 +30,10 @@ import jakarta.persistence.Table;
  * A view is read, not written; the entity maps no association.
  */
 @Entity(name = "DboSupplierPerformanceView")
-@Table(schema = MappedSupplierPerformanceView.TABLE_SCHEMA, name = MappedSupplierPerformanceView.TABLE_NAME)
-public class SupplierPerformanceView extends MappedSupplierPerformanceView {
+@Table(schema = MappedSupplierPerformanceView.TABLE_SCHEMA,
+       name = MappedSupplierPerformanceView.TABLE_NAME)
+public class SupplierPerformanceView
+        extends MappedSupplierPerformanceView {
 
     // -------------------------------------------------------------------------------- CONSTRUCTORS
 

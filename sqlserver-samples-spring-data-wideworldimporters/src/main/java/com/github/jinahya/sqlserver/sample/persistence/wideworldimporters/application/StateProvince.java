@@ -46,17 +46,19 @@ import jakarta.persistence.UniqueConstraint;
                )
        }
 )
-public class StateProvince extends MappedStateProvince {
+public class StateProvince
+        extends MappedStateProvince {
 
     /**
-     * The name of the attribute of the {@code FK_Application_StateProvinces_CountryID_Application_Countries} foreign
-     * key. The value is {@value}.
+     * The name of the attribute of the
+     * {@code FK_Application_StateProvinces_CountryID_Application_Countries} foreign key. The value
+     * is {@value}.
      */
     public static final String ATTRIBUTE_NAME_COUNTRY = "country";
 
     /**
-     * The name of the attribute of the {@code FK_Application_StateProvinces_Application_People} foreign key. The value
-     * is {@value}.
+     * The name of the attribute of the {@code FK_Application_StateProvinces_Application_People}
+     * foreign key. The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_LAST_EDITED_BY_PERSON = "lastEditedByPerson";
 
@@ -72,8 +74,9 @@ public class StateProvince extends MappedStateProvince {
     // ------------------------------------------------------------------------------------- country
 
     /**
-     * Returns the {@code Country} which the {@code FK_Application_StateProvinces_CountryID_Application_Countries}
-     * foreign key references.
+     * Returns the {@code Country} which the
+     * {@code FK_Application_StateProvinces_CountryID_Application_Countries} foreign key
+     * references.
      *
      * @return the {@code Country} referenced; {@code null} when none is.
      */
@@ -82,8 +85,9 @@ public class StateProvince extends MappedStateProvince {
     }
 
     /**
-     * Replaces the {@code Country} which the {@code FK_Application_StateProvinces_CountryID_Application_Countries}
-     * foreign key references, and the value of the column it consists of.
+     * Replaces the {@code Country} which the
+     * {@code FK_Application_StateProvinces_CountryID_Application_Countries} foreign key references,
+     * and the value of the column it consists of.
      *
      * @param country the {@code Country} to reference; {@code null} for none.
      */
@@ -95,8 +99,8 @@ public class StateProvince extends MappedStateProvince {
     // -------------------------------------------------------------------------- lastEditedByPerson
 
     /**
-     * Returns the {@code Person} which the {@code FK_Application_StateProvinces_Application_People} foreign key
-     * references.
+     * Returns the {@code Person} which the {@code FK_Application_StateProvinces_Application_People}
+     * foreign key references.
      *
      * @return the {@code Person} referenced; {@code null} when none is.
      */
@@ -105,8 +109,9 @@ public class StateProvince extends MappedStateProvince {
     }
 
     /**
-     * Replaces the {@code Person} which the {@code FK_Application_StateProvinces_Application_People} foreign key
-     * references, and the value of the column it consists of.
+     * Replaces the {@code Person} which the
+     * {@code FK_Application_StateProvinces_Application_People} foreign key references, and the
+     * value of the column it consists of.
      *
      * @param lastEditedByPerson the {@code Person} to reference; {@code null} for none.
      */

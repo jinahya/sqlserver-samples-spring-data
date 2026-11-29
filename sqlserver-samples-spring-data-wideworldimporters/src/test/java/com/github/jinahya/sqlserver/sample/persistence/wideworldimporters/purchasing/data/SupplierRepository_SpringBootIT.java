@@ -5,10 +5,11 @@ import com.github.jinahya.sqlserver.sample.persistence.wideworldimporters.purcha
 import com.github.jinahya.sqlserver.sample.persistence.wideworldimporters.purchasing.data.SupplierRepository;
 
 /**
- * Tests {@link SupplierRepository} against WideWorldImporters, through {@link _Repository_SpringBootIT}.
+ * Tests {@link SupplierRepository} against WideWorldImporters, through
+ * {@link _Repository_SpringBootIT}.
  * <p>
- * See that class for the context and the transactions. Needs the database of {@code application.yaml} up, with
- * WideWorldImporters loaded; see that file.
+ * See that class for the context and the transactions. Needs the database of
+ * {@code application.yaml} up, with WideWorldImporters loaded; see that file.
  */
 class SupplierRepository_SpringBootIT
         extends _Repository_SpringBootIT<SupplierRepository, Supplier, Integer> {

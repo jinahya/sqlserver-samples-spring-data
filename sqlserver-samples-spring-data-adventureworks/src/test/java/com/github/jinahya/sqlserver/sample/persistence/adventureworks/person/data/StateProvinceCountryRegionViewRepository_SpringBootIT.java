@@ -8,17 +8,20 @@ import com.github.jinahya.sqlserver.sample.persistence.adventureworks.person.dat
  * Tests {@link StateProvinceCountryRegionViewRepository} against AdventureWorks, through
  * {@link _Repository_SpringBootIT}.
  * <p>
- * See that class for the context and the transactions. Needs the database of {@code application.yaml} up, with
- * AdventureWorks loaded; see that file.
+ * See that class for the context and the transactions. Needs the database of
+ * {@code application.yaml} up, with AdventureWorks loaded; see that file.
  */
 class StateProvinceCountryRegionViewRepository_SpringBootIT
-        extends _Repository_SpringBootIT<StateProvinceCountryRegionViewRepository, StateProvinceCountryRegionView,
-                                         Integer> {
+        extends
+        _Repository_SpringBootIT<StateProvinceCountryRegionViewRepository,
+                StateProvinceCountryRegionView,
+                Integer> {
 
     /**
      * Creates a new instance.
      */
     StateProvinceCountryRegionViewRepository_SpringBootIT() {
-        super(StateProvinceCountryRegionViewRepository.class, StateProvinceCountryRegionView.class, Integer.class);
+        super(StateProvinceCountryRegionViewRepository.class, StateProvinceCountryRegionView.class,
+              Integer.class);
     }
 }

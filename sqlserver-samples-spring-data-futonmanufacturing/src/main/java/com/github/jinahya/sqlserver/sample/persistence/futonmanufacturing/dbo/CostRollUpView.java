@@ -31,7 +31,8 @@ import jakarta.persistence.Table;
  */
 @Entity(name = "DboCostRollUpView")
 @Table(schema = MappedCostRollUpView.TABLE_SCHEMA, name = MappedCostRollUpView.TABLE_NAME)
-public class CostRollUpView extends MappedCostRollUpView {
+public class CostRollUpView
+        extends MappedCostRollUpView {
 
     // -------------------------------------------------------------------------------- CONSTRUCTORS
 

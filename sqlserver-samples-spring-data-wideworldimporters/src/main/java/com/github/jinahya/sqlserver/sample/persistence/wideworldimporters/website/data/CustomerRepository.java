@@ -9,8 +9,9 @@ import org.springframework.stereotype.Repository;
  * <p>
  * The id is {@link Integer}.
  * <p>
- * The bean is named {@code websiteCustomerRepository}, not after the interface: another schema of this module has a
- * {@code CustomerRepository} too, and Spring Data names a repository bean after its simple name.
+ * The bean is named {@code websiteCustomerRepository}, not after the interface: another schema of
+ * this module has a {@code CustomerRepository} too, and Spring Data names a repository bean after
+ * its simple name.
  *
  * @see Customer
  */

@@ -5,7 +5,8 @@ import com.github.jinahya.sqlserver.sample.persistence.adventureworks.purchasing
 import org.springframework.stereotype.Repository;
 
 /**
- * A repository for {@link PurchaseOrderHeader}, the {@code Purchasing.PurchaseOrderHeader} table of AdventureWorks.
+ * A repository for {@link PurchaseOrderHeader}, the {@code Purchasing.PurchaseOrderHeader} table of
+ * AdventureWorks.
  * <p>
  * The id is {@link Integer}.
  *

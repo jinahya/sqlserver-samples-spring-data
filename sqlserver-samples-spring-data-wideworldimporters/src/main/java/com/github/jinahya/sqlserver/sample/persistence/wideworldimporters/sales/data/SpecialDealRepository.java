@@ -5,7 +5,8 @@ import com.github.jinahya.sqlserver.sample.persistence.wideworldimporters.sales.
 import org.springframework.stereotype.Repository;
 
 /**
- * A repository for {@link SpecialDeal}, the {@code Sales.SpecialDeals} table of WideWorldImporters.
+ * A repository for {@link SpecialDeal}, the {@code Sales.SpecialDeals} table of
+ * WideWorldImporters.
  * <p>
  * The id is {@link Integer}.
  *

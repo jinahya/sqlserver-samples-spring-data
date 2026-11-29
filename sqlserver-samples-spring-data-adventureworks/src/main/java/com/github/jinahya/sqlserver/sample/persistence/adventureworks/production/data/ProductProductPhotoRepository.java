@@ -6,10 +6,11 @@ import com.github.jinahya.sqlserver.sample.persistence.adventureworks.production
 import org.springframework.stereotype.Repository;
 
 /**
- * A repository for {@link ProductProductPhoto}, the {@code Production.ProductProductPhoto} table of AdventureWorks.
+ * A repository for {@link ProductProductPhoto}, the {@code Production.ProductProductPhoto} table of
+ * AdventureWorks.
  * <p>
- * The id is {@link ProductProductPhotoId}, upstream's {@code @Embeddable} id class, which the entity maps with
- * {@code @EmbeddedId}.
+ * The id is {@link ProductProductPhotoId}, upstream's {@code @Embeddable} id class, which the
+ * entity maps with {@code @EmbeddedId}.
  *
  * @see ProductProductPhoto
  */

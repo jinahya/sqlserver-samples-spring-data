@@ -6,10 +6,11 @@ import com.github.jinahya.sqlserver.sample.persistence.adventureworks.mapped.hum
 import org.springframework.stereotype.Repository;
 
 /**
- * A repository for {@link EmployeeDepartmentHistory}, the {@code HumanResources.EmployeeDepartmentHistory} table of
- * AdventureWorks.
+ * A repository for {@link EmployeeDepartmentHistory}, the
+ * {@code HumanResources.EmployeeDepartmentHistory} table of AdventureWorks.
  * <p>
- * The id is {@link EmployeeDepartmentHistoryId}, upstream's id class, which the entity names with {@code @IdClass}.
+ * The id is {@link EmployeeDepartmentHistoryId}, upstream's id class, which the entity names with
+ * {@code @IdClass}.
  *
  * @see EmployeeDepartmentHistory
  */

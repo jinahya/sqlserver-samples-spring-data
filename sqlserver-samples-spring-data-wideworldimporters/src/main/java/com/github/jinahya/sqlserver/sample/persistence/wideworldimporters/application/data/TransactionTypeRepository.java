@@ -5,7 +5,8 @@ import com.github.jinahya.sqlserver.sample.persistence.wideworldimporters.data._
 import org.springframework.stereotype.Repository;
 
 /**
- * A repository for {@link TransactionType}, the {@code Application.TransactionTypes} table of WideWorldImporters.
+ * A repository for {@link TransactionType}, the {@code Application.TransactionTypes} table of
+ * WideWorldImporters.
  * <p>
  * The id is {@link Integer}.
  *

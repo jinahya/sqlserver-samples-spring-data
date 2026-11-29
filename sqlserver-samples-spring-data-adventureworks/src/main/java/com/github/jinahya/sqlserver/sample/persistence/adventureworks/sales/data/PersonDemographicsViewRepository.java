@@ -5,7 +5,8 @@ import com.github.jinahya.sqlserver.sample.persistence.adventureworks.sales.Pers
 import org.springframework.stereotype.Repository;
 
 /**
- * A repository for {@link PersonDemographicsView}, the {@code Sales.vPersonDemographics} view of AdventureWorks.
+ * A repository for {@link PersonDemographicsView}, the {@code Sales.vPersonDemographics} view of
+ * AdventureWorks.
  * <p>
  * The id is {@link Integer}.
  *

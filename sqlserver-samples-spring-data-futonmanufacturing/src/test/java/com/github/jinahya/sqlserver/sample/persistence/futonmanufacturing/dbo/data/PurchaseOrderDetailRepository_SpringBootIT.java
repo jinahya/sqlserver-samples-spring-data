@@ -5,13 +5,15 @@ import com.github.jinahya.sqlserver.sample.persistence.futonmanufacturing.dbo.Pu
 import com.github.jinahya.sqlserver.sample.persistence.futonmanufacturing.dbo.data.PurchaseOrderDetailRepository;
 
 /**
- * Tests {@link PurchaseOrderDetailRepository} against FutonManufacturing, through {@link _Repository_SpringBootIT}.
+ * Tests {@link PurchaseOrderDetailRepository} against FutonManufacturing, through
+ * {@link _Repository_SpringBootIT}.
  * <p>
- * See that class for the context and the transactions. Needs the database of {@code application.yaml} up, with
- * FutonManufacturing loaded; see that file.
+ * See that class for the context and the transactions. Needs the database of
+ * {@code application.yaml} up, with FutonManufacturing loaded; see that file.
  */
 class PurchaseOrderDetailRepository_SpringBootIT
-        extends _Repository_SpringBootIT<PurchaseOrderDetailRepository, PurchaseOrderDetail, Integer> {
+        extends
+        _Repository_SpringBootIT<PurchaseOrderDetailRepository, PurchaseOrderDetail, Integer> {
 
     /**
      * Creates a new instance.

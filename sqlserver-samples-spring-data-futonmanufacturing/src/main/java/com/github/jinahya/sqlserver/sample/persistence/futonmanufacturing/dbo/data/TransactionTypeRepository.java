@@ -5,7 +5,8 @@ import com.github.jinahya.sqlserver.sample.persistence.futonmanufacturing.dbo.Tr
 import org.springframework.stereotype.Repository;
 
 /**
- * A repository for {@link TransactionType}, the {@code dbo.TransactionType} table of FutonManufacturing.
+ * A repository for {@link TransactionType}, the {@code dbo.TransactionType} table of
+ * FutonManufacturing.
  * <p>
  * The id is {@link Integer}.
  *

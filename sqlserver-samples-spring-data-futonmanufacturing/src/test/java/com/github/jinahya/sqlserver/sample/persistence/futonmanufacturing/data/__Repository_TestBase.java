@@ -110,8 +110,8 @@ public abstract class __Repository_TestBase<T extends _Repository<U, V>, U, V> {
      * @return the id of {@code entityInstance}.
      */
     protected V identifier(final U entityInstance) {
-        return JinahyaEntityManagerFactoryUtils.getIdentifier(entityManagerFactory(),
-                                                              entityInstance);
+        return JinahyaEntityManagerFactoryUtils.getEntityIdentifier(entityManagerFactory(),
+                                                                    entityInstance);
     }
 
     // -----------------------------------------------------------------------------------------------------------------

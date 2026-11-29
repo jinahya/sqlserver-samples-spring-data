@@ -1,6 +1,6 @@
 package com.github.jinahya.sqlserver.sample.persistence.wideworldimporters.data;
 
-import com.github.jinahya.persistence.test.util.JinahyaPersistenceTestUtils;
+import com.github.jinahya.persistence.test.util.JinahyaEntityManagerTestUtils;
 import com.github.jinahya.sqlserver.sample.persistence.wideworldimporters.___Spring_TestContext;
 import com.github.jinahya.sqlserver.sample.persistence.wideworldimporters.data._Repository;
 import org.springframework.boot.test.context.SpringBootTest;
@@ -49,7 +49,7 @@ public abstract class _Repository_SpringBootIT<T extends _Repository<U, V>, U, V
      * @return a random entity, or an empty optional if the table holds none.
      */
     protected Optional<U> selectRandom() {
-        return JinahyaPersistenceTestUtils.selectRandom(entityManager(), entityClass);
+        return JinahyaEntityManagerTestUtils.selectRandomEntity(entityManager(), entityClass);
     }
 
     /**

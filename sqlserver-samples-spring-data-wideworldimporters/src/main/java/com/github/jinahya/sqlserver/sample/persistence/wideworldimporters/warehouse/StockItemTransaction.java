@@ -44,58 +44,51 @@ import jakarta.persistence.Table;
  * An entity which maps the {@code Warehouse.StockItemTransactions} table.
  */
 @Entity(name = "WarehouseStockItemTransaction")
-@Table(schema = MappedStockItemTransaction.TABLE_SCHEMA,
-       name = MappedStockItemTransaction.TABLE_NAME,
+@Table(schema = MappedStockItemTransaction.TABLE_SCHEMA, name = MappedStockItemTransaction.TABLE_NAME,
        comment = "Transactions covering all movements of all stock items")
-public class StockItemTransaction
-        extends MappedStockItemTransaction {
+public class StockItemTransaction extends MappedStockItemTransaction {
 
     /**
-     * The name of the attribute of the
-     * {@code FK_Warehouse_StockItemTransactions_StockItemID_Warehouse_StockItems} foreign key. The
-     * value is {@value}.
+     * The name of the attribute of the {@code FK_Warehouse_StockItemTransactions_StockItemID_Warehouse_StockItems}
+     * foreign key. The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_STOCK_ITEM = "stockItem";
 
     /**
      * The name of the attribute of the
-     * {@code FK_Warehouse_StockItemTransactions_TransactionTypeID_Application_TransactionTypes}
-     * foreign key. The value is {@value}.
+     * {@code FK_Warehouse_StockItemTransactions_TransactionTypeID_Application_TransactionTypes} foreign key. The value
+     * is {@value}.
      */
     public static final String ATTRIBUTE_NAME_TRANSACTION_TYPE = "transactionType";
 
     /**
-     * The name of the attribute of the
-     * {@code FK_Warehouse_StockItemTransactions_CustomerID_Sales_Customers} foreign key. The value
-     * is {@value}.
+     * The name of the attribute of the {@code FK_Warehouse_StockItemTransactions_CustomerID_Sales_Customers} foreign
+     * key. The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_CUSTOMER = "customer";
 
     /**
-     * The name of the attribute of the
-     * {@code FK_Warehouse_StockItemTransactions_InvoiceID_Sales_Invoices} foreign key. The value is
-     * {@value}.
+     * The name of the attribute of the {@code FK_Warehouse_StockItemTransactions_InvoiceID_Sales_Invoices} foreign key.
+     * The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_INVOICE = "invoice";
 
     /**
-     * The name of the attribute of the
-     * {@code FK_Warehouse_StockItemTransactions_SupplierID_Purchasing_Suppliers} foreign key. The
-     * value is {@value}.
+     * The name of the attribute of the {@code FK_Warehouse_StockItemTransactions_SupplierID_Purchasing_Suppliers}
+     * foreign key. The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_SUPPLIER = "supplier";
 
     /**
      * The name of the attribute of the
-     * {@code FK_Warehouse_StockItemTransactions_PurchaseOrderID_Purchasing_PurchaseOrders} foreign
-     * key. The value is {@value}.
+     * {@code FK_Warehouse_StockItemTransactions_PurchaseOrderID_Purchasing_PurchaseOrders} foreign key. The value is
+     * {@value}.
      */
     public static final String ATTRIBUTE_NAME_PURCHASE_ORDER = "purchaseOrder";
 
     /**
-     * The name of the attribute of the
-     * {@code FK_Warehouse_StockItemTransactions_Application_People} foreign key. The value is
-     * {@value}.
+     * The name of the attribute of the {@code FK_Warehouse_StockItemTransactions_Application_People} foreign key. The
+     * value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_LAST_EDITED_BY_PERSON = "lastEditedByPerson";
 
@@ -112,8 +105,7 @@ public class StockItemTransaction
 
     /**
      * Returns the {@code StockItem} which the
-     * {@code FK_Warehouse_StockItemTransactions_StockItemID_Warehouse_StockItems} foreign key
-     * references.
+     * {@code FK_Warehouse_StockItemTransactions_StockItemID_Warehouse_StockItems} foreign key references.
      *
      * @return the {@code StockItem} referenced; {@code null} when none is.
      */
@@ -123,8 +115,8 @@ public class StockItemTransaction
 
     /**
      * Replaces the {@code StockItem} which the
-     * {@code FK_Warehouse_StockItemTransactions_StockItemID_Warehouse_StockItems} foreign key
-     * references, and the value of the column it consists of.
+     * {@code FK_Warehouse_StockItemTransactions_StockItemID_Warehouse_StockItems} foreign key references, and the value
+     * of the column it consists of.
      *
      * @param stockItem the {@code StockItem} to reference; {@code null} for none.
      */
@@ -137,8 +129,8 @@ public class StockItemTransaction
 
     /**
      * Returns the {@code TransactionType} which the
-     * {@code FK_Warehouse_StockItemTransactions_TransactionTypeID_Application_TransactionTypes}
-     * foreign key references.
+     * {@code FK_Warehouse_StockItemTransactions_TransactionTypeID_Application_TransactionTypes} foreign key
+     * references.
      *
      * @return the {@code TransactionType} referenced; {@code null} when none is.
      */
@@ -148,23 +140,21 @@ public class StockItemTransaction
 
     /**
      * Replaces the {@code TransactionType} which the
-     * {@code FK_Warehouse_StockItemTransactions_TransactionTypeID_Application_TransactionTypes}
-     * foreign key references, and the value of the column it consists of.
+     * {@code FK_Warehouse_StockItemTransactions_TransactionTypeID_Application_TransactionTypes} foreign key references,
+     * and the value of the column it consists of.
      *
      * @param transactionType the {@code TransactionType} to reference; {@code null} for none.
      */
     public void setTransactionType(final TransactionType transactionType) {
         this.transactionType = transactionType;
-        setTransactionTypeId(
-                transactionType == null ? null : transactionType.getTransactionTypeId());
+        setTransactionTypeId(transactionType == null ? null : transactionType.getTransactionTypeId());
     }
 
     // ------------------------------------------------------------------------------------ customer
 
     /**
-     * Returns the {@code Customer} which the
-     * {@code FK_Warehouse_StockItemTransactions_CustomerID_Sales_Customers} foreign key
-     * references.
+     * Returns the {@code Customer} which the {@code FK_Warehouse_StockItemTransactions_CustomerID_Sales_Customers}
+     * foreign key references.
      *
      * @return the {@code Customer} referenced; {@code null} when none is.
      */
@@ -173,9 +163,8 @@ public class StockItemTransaction
     }
 
     /**
-     * Replaces the {@code Customer} which the
-     * {@code FK_Warehouse_StockItemTransactions_CustomerID_Sales_Customers} foreign key references,
-     * and the value of the column it consists of.
+     * Replaces the {@code Customer} which the {@code FK_Warehouse_StockItemTransactions_CustomerID_Sales_Customers}
+     * foreign key references, and the value of the column it consists of.
      *
      * @param customer the {@code Customer} to reference; {@code null} for none.
      */
@@ -187,8 +176,8 @@ public class StockItemTransaction
     // ------------------------------------------------------------------------------------- invoice
 
     /**
-     * Returns the {@code Invoice} which the
-     * {@code FK_Warehouse_StockItemTransactions_InvoiceID_Sales_Invoices} foreign key references.
+     * Returns the {@code Invoice} which the {@code FK_Warehouse_StockItemTransactions_InvoiceID_Sales_Invoices} foreign
+     * key references.
      *
      * @return the {@code Invoice} referenced; {@code null} when none is.
      */
@@ -197,9 +186,8 @@ public class StockItemTransaction
     }
 
     /**
-     * Replaces the {@code Invoice} which the
-     * {@code FK_Warehouse_StockItemTransactions_InvoiceID_Sales_Invoices} foreign key references,
-     * and the value of the column it consists of.
+     * Replaces the {@code Invoice} which the {@code FK_Warehouse_StockItemTransactions_InvoiceID_Sales_Invoices}
+     * foreign key references, and the value of the column it consists of.
      *
      * @param invoice the {@code Invoice} to reference; {@code null} for none.
      */
@@ -211,9 +199,8 @@ public class StockItemTransaction
     // ------------------------------------------------------------------------------------ supplier
 
     /**
-     * Returns the {@code Supplier} which the
-     * {@code FK_Warehouse_StockItemTransactions_SupplierID_Purchasing_Suppliers} foreign key
-     * references.
+     * Returns the {@code Supplier} which the {@code FK_Warehouse_StockItemTransactions_SupplierID_Purchasing_Suppliers}
+     * foreign key references.
      *
      * @return the {@code Supplier} referenced; {@code null} when none is.
      */
@@ -223,8 +210,8 @@ public class StockItemTransaction
 
     /**
      * Replaces the {@code Supplier} which the
-     * {@code FK_Warehouse_StockItemTransactions_SupplierID_Purchasing_Suppliers} foreign key
-     * references, and the value of the column it consists of.
+     * {@code FK_Warehouse_StockItemTransactions_SupplierID_Purchasing_Suppliers} foreign key references, and the value
+     * of the column it consists of.
      *
      * @param supplier the {@code Supplier} to reference; {@code null} for none.
      */
@@ -237,8 +224,7 @@ public class StockItemTransaction
 
     /**
      * Returns the {@code PurchaseOrder} which the
-     * {@code FK_Warehouse_StockItemTransactions_PurchaseOrderID_Purchasing_PurchaseOrders} foreign
-     * key references.
+     * {@code FK_Warehouse_StockItemTransactions_PurchaseOrderID_Purchasing_PurchaseOrders} foreign key references.
      *
      * @return the {@code PurchaseOrder} referenced; {@code null} when none is.
      */
@@ -248,8 +234,8 @@ public class StockItemTransaction
 
     /**
      * Replaces the {@code PurchaseOrder} which the
-     * {@code FK_Warehouse_StockItemTransactions_PurchaseOrderID_Purchasing_PurchaseOrders} foreign
-     * key references, and the value of the column it consists of.
+     * {@code FK_Warehouse_StockItemTransactions_PurchaseOrderID_Purchasing_PurchaseOrders} foreign key references, and
+     * the value of the column it consists of.
      *
      * @param purchaseOrder the {@code PurchaseOrder} to reference; {@code null} for none.
      */
@@ -261,8 +247,8 @@ public class StockItemTransaction
     // -------------------------------------------------------------------------- lastEditedByPerson
 
     /**
-     * Returns the {@code Person} which the
-     * {@code FK_Warehouse_StockItemTransactions_Application_People} foreign key references.
+     * Returns the {@code Person} which the {@code FK_Warehouse_StockItemTransactions_Application_People} foreign key
+     * references.
      *
      * @return the {@code Person} referenced; {@code null} when none is.
      */
@@ -271,9 +257,8 @@ public class StockItemTransaction
     }
 
     /**
-     * Replaces the {@code Person} which the
-     * {@code FK_Warehouse_StockItemTransactions_Application_People} foreign key references, and the
-     * value of the column it consists of.
+     * Replaces the {@code Person} which the {@code FK_Warehouse_StockItemTransactions_Application_People} foreign key
+     * references, and the value of the column it consists of.
      *
      * @param lastEditedByPerson the {@code Person} to reference; {@code null} for none.
      */

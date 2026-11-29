@@ -51,54 +51,47 @@ import jakarta.persistence.UniqueConstraint;
                )
        }
 )
-public class Supplier
-        extends MappedSupplier {
+public class Supplier extends MappedSupplier {
 
     /**
-     * The name of the attribute of the
-     * {@code FK_Purchasing_Suppliers_SupplierCategoryID_Purchasing_SupplierCategories} foreign key.
-     * The value is {@value}.
+     * The name of the attribute of the {@code FK_Purchasing_Suppliers_SupplierCategoryID_Purchasing_SupplierCategories}
+     * foreign key. The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_SUPPLIER_CATEGORY = "supplierCategory";
 
     /**
-     * The name of the attribute of the
-     * {@code FK_Purchasing_Suppliers_PrimaryContactPersonID_Application_People} foreign key. The
-     * value is {@value}.
+     * The name of the attribute of the {@code FK_Purchasing_Suppliers_PrimaryContactPersonID_Application_People}
+     * foreign key. The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_PRIMARY_CONTACT_PERSON = "primaryContactPerson";
 
     /**
-     * The name of the attribute of the
-     * {@code FK_Purchasing_Suppliers_AlternateContactPersonID_Application_People} foreign key. The
-     * value is {@value}.
+     * The name of the attribute of the {@code FK_Purchasing_Suppliers_AlternateContactPersonID_Application_People}
+     * foreign key. The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_ALTERNATE_CONTACT_PERSON = "alternateContactPerson";
 
     /**
-     * The name of the attribute of the
-     * {@code FK_Purchasing_Suppliers_DeliveryMethodID_Application_DeliveryMethods} foreign key. The
-     * value is {@value}.
+     * The name of the attribute of the {@code FK_Purchasing_Suppliers_DeliveryMethodID_Application_DeliveryMethods}
+     * foreign key. The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_DELIVERY_METHOD = "deliveryMethod";
 
     /**
-     * The name of the attribute of the
-     * {@code FK_Purchasing_Suppliers_DeliveryCityID_Application_Cities} foreign key. The value is
-     * {@value}.
+     * The name of the attribute of the {@code FK_Purchasing_Suppliers_DeliveryCityID_Application_Cities} foreign key.
+     * The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_DELIVERY_CITY = "deliveryCity";
 
     /**
-     * The name of the attribute of the
-     * {@code FK_Purchasing_Suppliers_PostalCityID_Application_Cities} foreign key. The value is
-     * {@value}.
+     * The name of the attribute of the {@code FK_Purchasing_Suppliers_PostalCityID_Application_Cities} foreign key. The
+     * value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_POSTAL_CITY = "postalCity";
 
     /**
-     * The name of the attribute of the {@code FK_Purchasing_Suppliers_Application_People} foreign
-     * key. The value is {@value}.
+     * The name of the attribute of the {@code FK_Purchasing_Suppliers_Application_People} foreign key. The value is
+     * {@value}.
      */
     public static final String ATTRIBUTE_NAME_LAST_EDITED_BY_PERSON = "lastEditedByPerson";
 
@@ -115,8 +108,7 @@ public class Supplier
 
     /**
      * Returns the {@code SupplierCategory} which the
-     * {@code FK_Purchasing_Suppliers_SupplierCategoryID_Purchasing_SupplierCategories} foreign key
-     * references.
+     * {@code FK_Purchasing_Suppliers_SupplierCategoryID_Purchasing_SupplierCategories} foreign key references.
      *
      * @return the {@code SupplierCategory} referenced; {@code null} when none is.
      */
@@ -126,23 +118,21 @@ public class Supplier
 
     /**
      * Replaces the {@code SupplierCategory} which the
-     * {@code FK_Purchasing_Suppliers_SupplierCategoryID_Purchasing_SupplierCategories} foreign key
-     * references, and the value of the column it consists of.
+     * {@code FK_Purchasing_Suppliers_SupplierCategoryID_Purchasing_SupplierCategories} foreign key references, and the
+     * value of the column it consists of.
      *
      * @param supplierCategory the {@code SupplierCategory} to reference; {@code null} for none.
      */
     public void setSupplierCategory(final SupplierCategory supplierCategory) {
         this.supplierCategory = supplierCategory;
-        setSupplierCategoryId(
-                supplierCategory == null ? null : supplierCategory.getSupplierCategoryId());
+        setSupplierCategoryId(supplierCategory == null ? null : supplierCategory.getSupplierCategoryId());
     }
 
     // ------------------------------------------------------------------------ primaryContactPerson
 
     /**
-     * Returns the {@code Person} which the
-     * {@code FK_Purchasing_Suppliers_PrimaryContactPersonID_Application_People} foreign key
-     * references.
+     * Returns the {@code Person} which the {@code FK_Purchasing_Suppliers_PrimaryContactPersonID_Application_People}
+     * foreign key references.
      *
      * @return the {@code Person} referenced; {@code null} when none is.
      */
@@ -151,24 +141,21 @@ public class Supplier
     }
 
     /**
-     * Replaces the {@code Person} which the
-     * {@code FK_Purchasing_Suppliers_PrimaryContactPersonID_Application_People} foreign key
-     * references, and the value of the column it consists of.
+     * Replaces the {@code Person} which the {@code FK_Purchasing_Suppliers_PrimaryContactPersonID_Application_People}
+     * foreign key references, and the value of the column it consists of.
      *
      * @param primaryContactPerson the {@code Person} to reference; {@code null} for none.
      */
     public void setPrimaryContactPerson(final Person primaryContactPerson) {
         this.primaryContactPerson = primaryContactPerson;
-        setPrimaryContactPersonId(
-                primaryContactPerson == null ? null : primaryContactPerson.getPersonId());
+        setPrimaryContactPersonId(primaryContactPerson == null ? null : primaryContactPerson.getPersonId());
     }
 
     // ---------------------------------------------------------------------- alternateContactPerson
 
     /**
-     * Returns the {@code Person} which the
-     * {@code FK_Purchasing_Suppliers_AlternateContactPersonID_Application_People} foreign key
-     * references.
+     * Returns the {@code Person} which the {@code FK_Purchasing_Suppliers_AlternateContactPersonID_Application_People}
+     * foreign key references.
      *
      * @return the {@code Person} referenced; {@code null} when none is.
      */
@@ -177,24 +164,21 @@ public class Supplier
     }
 
     /**
-     * Replaces the {@code Person} which the
-     * {@code FK_Purchasing_Suppliers_AlternateContactPersonID_Application_People} foreign key
-     * references, and the value of the column it consists of.
+     * Replaces the {@code Person} which the {@code FK_Purchasing_Suppliers_AlternateContactPersonID_Application_People}
+     * foreign key references, and the value of the column it consists of.
      *
      * @param alternateContactPerson the {@code Person} to reference; {@code null} for none.
      */
     public void setAlternateContactPerson(final Person alternateContactPerson) {
         this.alternateContactPerson = alternateContactPerson;
-        setAlternateContactPersonId(
-                alternateContactPerson == null ? null : alternateContactPerson.getPersonId());
+        setAlternateContactPersonId(alternateContactPerson == null ? null : alternateContactPerson.getPersonId());
     }
 
     // ------------------------------------------------------------------------------ deliveryMethod
 
     /**
      * Returns the {@code DeliveryMethod} which the
-     * {@code FK_Purchasing_Suppliers_DeliveryMethodID_Application_DeliveryMethods} foreign key
-     * references.
+     * {@code FK_Purchasing_Suppliers_DeliveryMethodID_Application_DeliveryMethods} foreign key references.
      *
      * @return the {@code DeliveryMethod} referenced; {@code null} when none is.
      */
@@ -204,8 +188,8 @@ public class Supplier
 
     /**
      * Replaces the {@code DeliveryMethod} which the
-     * {@code FK_Purchasing_Suppliers_DeliveryMethodID_Application_DeliveryMethods} foreign key
-     * references, and the value of the column it consists of.
+     * {@code FK_Purchasing_Suppliers_DeliveryMethodID_Application_DeliveryMethods} foreign key references, and the
+     * value of the column it consists of.
      *
      * @param deliveryMethod the {@code DeliveryMethod} to reference; {@code null} for none.
      */
@@ -217,8 +201,8 @@ public class Supplier
     // -------------------------------------------------------------------------------- deliveryCity
 
     /**
-     * Returns the {@code City} which the
-     * {@code FK_Purchasing_Suppliers_DeliveryCityID_Application_Cities} foreign key references.
+     * Returns the {@code City} which the {@code FK_Purchasing_Suppliers_DeliveryCityID_Application_Cities} foreign key
+     * references.
      *
      * @return the {@code City} referenced; {@code null} when none is.
      */
@@ -227,9 +211,8 @@ public class Supplier
     }
 
     /**
-     * Replaces the {@code City} which the
-     * {@code FK_Purchasing_Suppliers_DeliveryCityID_Application_Cities} foreign key references, and
-     * the value of the column it consists of.
+     * Replaces the {@code City} which the {@code FK_Purchasing_Suppliers_DeliveryCityID_Application_Cities} foreign key
+     * references, and the value of the column it consists of.
      *
      * @param deliveryCity the {@code City} to reference; {@code null} for none.
      */
@@ -241,8 +224,8 @@ public class Supplier
     // ---------------------------------------------------------------------------------- postalCity
 
     /**
-     * Returns the {@code City} which the
-     * {@code FK_Purchasing_Suppliers_PostalCityID_Application_Cities} foreign key references.
+     * Returns the {@code City} which the {@code FK_Purchasing_Suppliers_PostalCityID_Application_Cities} foreign key
+     * references.
      *
      * @return the {@code City} referenced; {@code null} when none is.
      */
@@ -251,9 +234,8 @@ public class Supplier
     }
 
     /**
-     * Replaces the {@code City} which the
-     * {@code FK_Purchasing_Suppliers_PostalCityID_Application_Cities} foreign key references, and
-     * the value of the column it consists of.
+     * Replaces the {@code City} which the {@code FK_Purchasing_Suppliers_PostalCityID_Application_Cities} foreign key
+     * references, and the value of the column it consists of.
      *
      * @param postalCity the {@code City} to reference; {@code null} for none.
      */
@@ -265,8 +247,7 @@ public class Supplier
     // -------------------------------------------------------------------------- lastEditedByPerson
 
     /**
-     * Returns the {@code Person} which the {@code FK_Purchasing_Suppliers_Application_People}
-     * foreign key references.
+     * Returns the {@code Person} which the {@code FK_Purchasing_Suppliers_Application_People} foreign key references.
      *
      * @return the {@code Person} referenced; {@code null} when none is.
      */
@@ -275,8 +256,8 @@ public class Supplier
     }
 
     /**
-     * Replaces the {@code Person} which the {@code FK_Purchasing_Suppliers_Application_People}
-     * foreign key references, and the value of the column it consists of.
+     * Replaces the {@code Person} which the {@code FK_Purchasing_Suppliers_Application_People} foreign key references,
+     * and the value of the column it consists of.
      *
      * @param lastEditedByPerson the {@code Person} to reference; {@code null} for none.
      */

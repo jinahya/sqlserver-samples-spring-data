@@ -39,8 +39,7 @@ import jakarta.persistence.UniqueConstraint;
                )
        }
 )
-public class UnitOfMeasure
-        extends MappedUnitOfMeasure {
+public class UnitOfMeasure extends MappedUnitOfMeasure {
 
     // -------------------------------------------------------------------------------- CONSTRUCTORS
 

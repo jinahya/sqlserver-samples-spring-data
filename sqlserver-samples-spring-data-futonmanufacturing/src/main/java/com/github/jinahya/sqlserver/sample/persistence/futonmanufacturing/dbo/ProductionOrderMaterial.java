@@ -33,20 +33,16 @@ import jakarta.persistence.Table;
  * An entity which maps the {@code dbo.ProductionOrderMaterial} table.
  */
 @Entity(name = "DboProductionOrderMaterial")
-@Table(schema = MappedProductionOrderMaterial.TABLE_SCHEMA,
-       name = MappedProductionOrderMaterial.TABLE_NAME)
-public class ProductionOrderMaterial
-        extends MappedProductionOrderMaterial {
+@Table(schema = MappedProductionOrderMaterial.TABLE_SCHEMA, name = MappedProductionOrderMaterial.TABLE_NAME)
+public class ProductionOrderMaterial extends MappedProductionOrderMaterial {
 
     /**
-     * The name of the attribute of the {@code FK_ProdMaterial_ProdOrder} foreign key. The value is
-     * {@value}.
+     * The name of the attribute of the {@code FK_ProdMaterial_ProdOrder} foreign key. The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_PRODUCTION_ORDER = "productionOrder";
 
     /**
-     * The name of the attribute of the {@code FK_ProdMaterial_Item} foreign key. The value is
-     * {@value}.
+     * The name of the attribute of the {@code FK_ProdMaterial_Item} foreign key. The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_ITEM = "item";
 
@@ -62,8 +58,7 @@ public class ProductionOrderMaterial
     // ----------------------------------------------------------------------------- productionOrder
 
     /**
-     * Returns the {@code ProductionOrder} which the {@code FK_ProdMaterial_ProdOrder} foreign key
-     * references.
+     * Returns the {@code ProductionOrder} which the {@code FK_ProdMaterial_ProdOrder} foreign key references.
      *
      * @return the {@code ProductionOrder} referenced; {@code null} when none is.
      */
@@ -72,15 +67,14 @@ public class ProductionOrderMaterial
     }
 
     /**
-     * Replaces the {@code ProductionOrder} which the {@code FK_ProdMaterial_ProdOrder} foreign key
-     * references, and the value of the column it consists of.
+     * Replaces the {@code ProductionOrder} which the {@code FK_ProdMaterial_ProdOrder} foreign key references, and the
+     * value of the column it consists of.
      *
      * @param productionOrder the {@code ProductionOrder} to reference; {@code null} for none.
      */
     public void setProductionOrder(final ProductionOrder productionOrder) {
         this.productionOrder = productionOrder;
-        setProductionOrderId(
-                productionOrder == null ? null : productionOrder.getProductionOrderId());
+        setProductionOrderId(productionOrder == null ? null : productionOrder.getProductionOrderId());
     }
 
     // ---------------------------------------------------------------------------------------- item
@@ -95,8 +89,8 @@ public class ProductionOrderMaterial
     }
 
     /**
-     * Replaces the {@code Item} which the {@code FK_ProdMaterial_Item} foreign key references, and
-     * the value of the column it consists of.
+     * Replaces the {@code Item} which the {@code FK_ProdMaterial_Item} foreign key references, and the value of the
+     * column it consists of.
      *
      * @param item the {@code Item} to reference; {@code null} for none.
      */

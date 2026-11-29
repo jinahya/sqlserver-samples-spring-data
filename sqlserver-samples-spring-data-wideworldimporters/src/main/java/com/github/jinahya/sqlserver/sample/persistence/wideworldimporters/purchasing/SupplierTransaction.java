@@ -41,41 +41,38 @@ import jakarta.persistence.Table;
 @Entity(name = "PurchasingSupplierTransaction")
 @Table(schema = MappedSupplierTransaction.TABLE_SCHEMA, name = MappedSupplierTransaction.TABLE_NAME,
        comment = "All financial transactions that are supplier-related")
-public class SupplierTransaction
-        extends MappedSupplierTransaction {
+public class SupplierTransaction extends MappedSupplierTransaction {
 
     /**
-     * The name of the attribute of the
-     * {@code FK_Purchasing_SupplierTransactions_SupplierID_Purchasing_Suppliers} foreign key. The
-     * value is {@value}.
+     * The name of the attribute of the {@code FK_Purchasing_SupplierTransactions_SupplierID_Purchasing_Suppliers}
+     * foreign key. The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_SUPPLIER = "supplier";
 
     /**
      * The name of the attribute of the
-     * {@code FK_Purchasing_SupplierTransactions_TransactionTypeID_Application_TransactionTypes}
-     * foreign key. The value is {@value}.
+     * {@code FK_Purchasing_SupplierTransactions_TransactionTypeID_Application_TransactionTypes} foreign key. The value
+     * is {@value}.
      */
     public static final String ATTRIBUTE_NAME_TRANSACTION_TYPE = "transactionType";
 
     /**
      * The name of the attribute of the
-     * {@code FK_Purchasing_SupplierTransactions_PurchaseOrderID_Purchasing_PurchaseOrders} foreign
-     * key. The value is {@value}.
+     * {@code FK_Purchasing_SupplierTransactions_PurchaseOrderID_Purchasing_PurchaseOrders} foreign key. The value is
+     * {@value}.
      */
     public static final String ATTRIBUTE_NAME_PURCHASE_ORDER = "purchaseOrder";
 
     /**
      * The name of the attribute of the
-     * {@code FK_Purchasing_SupplierTransactions_PaymentMethodID_Application_PaymentMethods} foreign
-     * key. The value is {@value}.
+     * {@code FK_Purchasing_SupplierTransactions_PaymentMethodID_Application_PaymentMethods} foreign key. The value is
+     * {@value}.
      */
     public static final String ATTRIBUTE_NAME_PAYMENT_METHOD = "paymentMethod";
 
     /**
-     * The name of the attribute of the
-     * {@code FK_Purchasing_SupplierTransactions_Application_People} foreign key. The value is
-     * {@value}.
+     * The name of the attribute of the {@code FK_Purchasing_SupplierTransactions_Application_People} foreign key. The
+     * value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_LAST_EDITED_BY_PERSON = "lastEditedByPerson";
 
@@ -91,9 +88,8 @@ public class SupplierTransaction
     // ------------------------------------------------------------------------------------ supplier
 
     /**
-     * Returns the {@code Supplier} which the
-     * {@code FK_Purchasing_SupplierTransactions_SupplierID_Purchasing_Suppliers} foreign key
-     * references.
+     * Returns the {@code Supplier} which the {@code FK_Purchasing_SupplierTransactions_SupplierID_Purchasing_Suppliers}
+     * foreign key references.
      *
      * @return the {@code Supplier} referenced; {@code null} when none is.
      */
@@ -103,8 +99,8 @@ public class SupplierTransaction
 
     /**
      * Replaces the {@code Supplier} which the
-     * {@code FK_Purchasing_SupplierTransactions_SupplierID_Purchasing_Suppliers} foreign key
-     * references, and the value of the column it consists of.
+     * {@code FK_Purchasing_SupplierTransactions_SupplierID_Purchasing_Suppliers} foreign key references, and the value
+     * of the column it consists of.
      *
      * @param supplier the {@code Supplier} to reference; {@code null} for none.
      */
@@ -117,8 +113,8 @@ public class SupplierTransaction
 
     /**
      * Returns the {@code TransactionType} which the
-     * {@code FK_Purchasing_SupplierTransactions_TransactionTypeID_Application_TransactionTypes}
-     * foreign key references.
+     * {@code FK_Purchasing_SupplierTransactions_TransactionTypeID_Application_TransactionTypes} foreign key
+     * references.
      *
      * @return the {@code TransactionType} referenced; {@code null} when none is.
      */
@@ -128,23 +124,21 @@ public class SupplierTransaction
 
     /**
      * Replaces the {@code TransactionType} which the
-     * {@code FK_Purchasing_SupplierTransactions_TransactionTypeID_Application_TransactionTypes}
-     * foreign key references, and the value of the column it consists of.
+     * {@code FK_Purchasing_SupplierTransactions_TransactionTypeID_Application_TransactionTypes} foreign key references,
+     * and the value of the column it consists of.
      *
      * @param transactionType the {@code TransactionType} to reference; {@code null} for none.
      */
     public void setTransactionType(final TransactionType transactionType) {
         this.transactionType = transactionType;
-        setTransactionTypeId(
-                transactionType == null ? null : transactionType.getTransactionTypeId());
+        setTransactionTypeId(transactionType == null ? null : transactionType.getTransactionTypeId());
     }
 
     // ------------------------------------------------------------------------------- purchaseOrder
 
     /**
      * Returns the {@code PurchaseOrder} which the
-     * {@code FK_Purchasing_SupplierTransactions_PurchaseOrderID_Purchasing_PurchaseOrders} foreign
-     * key references.
+     * {@code FK_Purchasing_SupplierTransactions_PurchaseOrderID_Purchasing_PurchaseOrders} foreign key references.
      *
      * @return the {@code PurchaseOrder} referenced; {@code null} when none is.
      */
@@ -154,8 +148,8 @@ public class SupplierTransaction
 
     /**
      * Replaces the {@code PurchaseOrder} which the
-     * {@code FK_Purchasing_SupplierTransactions_PurchaseOrderID_Purchasing_PurchaseOrders} foreign
-     * key references, and the value of the column it consists of.
+     * {@code FK_Purchasing_SupplierTransactions_PurchaseOrderID_Purchasing_PurchaseOrders} foreign key references, and
+     * the value of the column it consists of.
      *
      * @param purchaseOrder the {@code PurchaseOrder} to reference; {@code null} for none.
      */
@@ -168,8 +162,7 @@ public class SupplierTransaction
 
     /**
      * Returns the {@code PaymentMethod} which the
-     * {@code FK_Purchasing_SupplierTransactions_PaymentMethodID_Application_PaymentMethods} foreign
-     * key references.
+     * {@code FK_Purchasing_SupplierTransactions_PaymentMethodID_Application_PaymentMethods} foreign key references.
      *
      * @return the {@code PaymentMethod} referenced; {@code null} when none is.
      */
@@ -179,8 +172,8 @@ public class SupplierTransaction
 
     /**
      * Replaces the {@code PaymentMethod} which the
-     * {@code FK_Purchasing_SupplierTransactions_PaymentMethodID_Application_PaymentMethods} foreign
-     * key references, and the value of the column it consists of.
+     * {@code FK_Purchasing_SupplierTransactions_PaymentMethodID_Application_PaymentMethods} foreign key references, and
+     * the value of the column it consists of.
      *
      * @param paymentMethod the {@code PaymentMethod} to reference; {@code null} for none.
      */
@@ -192,8 +185,8 @@ public class SupplierTransaction
     // -------------------------------------------------------------------------- lastEditedByPerson
 
     /**
-     * Returns the {@code Person} which the
-     * {@code FK_Purchasing_SupplierTransactions_Application_People} foreign key references.
+     * Returns the {@code Person} which the {@code FK_Purchasing_SupplierTransactions_Application_People} foreign key
+     * references.
      *
      * @return the {@code Person} referenced; {@code null} when none is.
      */
@@ -202,9 +195,8 @@ public class SupplierTransaction
     }
 
     /**
-     * Replaces the {@code Person} which the
-     * {@code FK_Purchasing_SupplierTransactions_Application_People} foreign key references, and the
-     * value of the column it consists of.
+     * Replaces the {@code Person} which the {@code FK_Purchasing_SupplierTransactions_Application_People} foreign key
+     * references, and the value of the column it consists of.
      *
      * @param lastEditedByPerson the {@code Person} to reference; {@code null} for none.
      */

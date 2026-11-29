@@ -43,12 +43,10 @@ import jakarta.persistence.UniqueConstraint;
                )
        }
 )
-public class SalesRep
-        extends MappedSalesRep {
+public class SalesRep extends MappedSalesRep {
 
     /**
-     * The name of the attribute of the {@code FK_SalesRep_Territory} foreign key. The value is
-     * {@value}.
+     * The name of the attribute of the {@code FK_SalesRep_Territory} foreign key. The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_TERRITORY = "territory";
 
@@ -64,8 +62,7 @@ public class SalesRep
     // ----------------------------------------------------------------------------------- territory
 
     /**
-     * Returns the {@code SalesTerritory} which the {@code FK_SalesRep_Territory} foreign key
-     * references.
+     * Returns the {@code SalesTerritory} which the {@code FK_SalesRep_Territory} foreign key references.
      *
      * @return the {@code SalesTerritory} referenced; {@code null} when none is.
      */
@@ -74,8 +71,8 @@ public class SalesRep
     }
 
     /**
-     * Replaces the {@code SalesTerritory} which the {@code FK_SalesRep_Territory} foreign key
-     * references, and the value of the column it consists of.
+     * Replaces the {@code SalesTerritory} which the {@code FK_SalesRep_Territory} foreign key references, and the value
+     * of the column it consists of.
      *
      * @param territory the {@code SalesTerritory} to reference; {@code null} for none.
      */

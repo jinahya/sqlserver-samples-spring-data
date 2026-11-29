@@ -43,12 +43,10 @@ import jakarta.persistence.UniqueConstraint;
                )
        }
 )
-public class Store
-        extends MappedStore {
+public class Store extends MappedStore {
 
     /**
-     * The name of the attribute of the {@code FK_Store_SalesChannel} foreign key. The value is
-     * {@value}.
+     * The name of the attribute of the {@code FK_Store_SalesChannel} foreign key. The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_SALES_CHANNEL = "salesChannel";
 
@@ -64,8 +62,7 @@ public class Store
     // -------------------------------------------------------------------------------- salesChannel
 
     /**
-     * Returns the {@code SalesChannel} which the {@code FK_Store_SalesChannel} foreign key
-     * references.
+     * Returns the {@code SalesChannel} which the {@code FK_Store_SalesChannel} foreign key references.
      *
      * @return the {@code SalesChannel} referenced; {@code null} when none is.
      */
@@ -74,8 +71,8 @@ public class Store
     }
 
     /**
-     * Replaces the {@code SalesChannel} which the {@code FK_Store_SalesChannel} foreign key
-     * references, and the value of the column it consists of.
+     * Replaces the {@code SalesChannel} which the {@code FK_Store_SalesChannel} foreign key references, and the value
+     * of the column it consists of.
      *
      * @param salesChannel the {@code SalesChannel} to reference; {@code null} for none.
      */

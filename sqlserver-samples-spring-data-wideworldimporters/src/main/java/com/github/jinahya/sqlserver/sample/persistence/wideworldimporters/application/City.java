@@ -35,19 +35,17 @@ import jakarta.persistence.Table;
 @Entity(name = "ApplicationCity")
 @Table(schema = MappedCity.TABLE_SCHEMA, name = MappedCity.TABLE_NAME,
        comment = "Cities that are part of any address (including geographic location)")
-public class City
-        extends MappedCity {
+public class City extends MappedCity {
 
     /**
-     * The name of the attribute of the
-     * {@code FK_Application_Cities_StateProvinceID_Application_StateProvinces} foreign key. The
-     * value is {@value}.
+     * The name of the attribute of the {@code FK_Application_Cities_StateProvinceID_Application_StateProvinces} foreign
+     * key. The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_STATE_PROVINCE = "stateProvince";
 
     /**
-     * The name of the attribute of the {@code FK_Application_Cities_Application_People} foreign
-     * key. The value is {@value}.
+     * The name of the attribute of the {@code FK_Application_Cities_Application_People} foreign key. The value is
+     * {@value}.
      */
     public static final String ATTRIBUTE_NAME_LAST_EDITED_BY_PERSON = "lastEditedByPerson";
 
@@ -64,8 +62,7 @@ public class City
 
     /**
      * Returns the {@code StateProvince} which the
-     * {@code FK_Application_Cities_StateProvinceID_Application_StateProvinces} foreign key
-     * references.
+     * {@code FK_Application_Cities_StateProvinceID_Application_StateProvinces} foreign key references.
      *
      * @return the {@code StateProvince} referenced; {@code null} when none is.
      */
@@ -75,8 +72,8 @@ public class City
 
     /**
      * Replaces the {@code StateProvince} which the
-     * {@code FK_Application_Cities_StateProvinceID_Application_StateProvinces} foreign key
-     * references, and the value of the column it consists of.
+     * {@code FK_Application_Cities_StateProvinceID_Application_StateProvinces} foreign key references, and the value of
+     * the column it consists of.
      *
      * @param stateProvince the {@code StateProvince} to reference; {@code null} for none.
      */
@@ -88,8 +85,7 @@ public class City
     // -------------------------------------------------------------------------- lastEditedByPerson
 
     /**
-     * Returns the {@code Person} which the {@code FK_Application_Cities_Application_People} foreign
-     * key references.
+     * Returns the {@code Person} which the {@code FK_Application_Cities_Application_People} foreign key references.
      *
      * @return the {@code Person} referenced; {@code null} when none is.
      */
@@ -98,8 +94,8 @@ public class City
     }
 
     /**
-     * Replaces the {@code Person} which the {@code FK_Application_Cities_Application_People}
-     * foreign key references, and the value of the column it consists of.
+     * Replaces the {@code Person} which the {@code FK_Application_Cities_Application_People} foreign key references,
+     * and the value of the column it consists of.
      *
      * @param lastEditedByPerson the {@code Person} to reference; {@code null} for none.
      */

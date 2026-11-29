@@ -44,8 +44,7 @@ import jakarta.persistence.UniqueConstraint;
                )
        }
 )
-public class PurchaseOrder
-        extends MappedPurchaseOrder {
+public class PurchaseOrder extends MappedPurchaseOrder {
 
     /**
      * The name of the attribute of the {@code FK_PO_Supplier} foreign key. The value is {@value}.
@@ -78,8 +77,8 @@ public class PurchaseOrder
     }
 
     /**
-     * Replaces the {@code Supplier} which the {@code FK_PO_Supplier} foreign key references, and
-     * the value of the column it consists of.
+     * Replaces the {@code Supplier} which the {@code FK_PO_Supplier} foreign key references, and the value of the
+     * column it consists of.
      *
      * @param supplier the {@code Supplier} to reference; {@code null} for none.
      */
@@ -100,8 +99,8 @@ public class PurchaseOrder
     }
 
     /**
-     * Replaces the {@code Warehouse} which the {@code FK_PO_Warehouse} foreign key references, and
-     * the value of the column it consists of.
+     * Replaces the {@code Warehouse} which the {@code FK_PO_Warehouse} foreign key references, and the value of the
+     * column it consists of.
      *
      * @param warehouse the {@code Warehouse} to reference; {@code null} for none.
      */

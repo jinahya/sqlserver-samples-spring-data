@@ -37,7 +37,7 @@ class SpringTestContext_SpringBootTest {
          * Asserts that the persistence unit holds all 50 entities of this module, among them the
          * named ones, by their entity names.
          * <p>
-         * A view ({@code CostRollUpView}) is not named; the tables are enough to notice the scan
+         * A view ({@code CostRollUp}) is not named; the tables are enough to notice the scan
          * missing the package.
          */
         @Test

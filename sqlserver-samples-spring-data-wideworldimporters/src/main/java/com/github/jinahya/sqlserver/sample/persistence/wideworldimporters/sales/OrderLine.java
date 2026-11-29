@@ -40,31 +40,29 @@ import jakarta.persistence.Table;
 @Entity(name = "SalesOrderLine")
 @Table(schema = MappedOrderLine.TABLE_SCHEMA, name = MappedOrderLine.TABLE_NAME,
        comment = "Detail lines from customer orders")
-public class OrderLine
-        extends MappedOrderLine {
+public class OrderLine extends MappedOrderLine {
 
     /**
-     * The name of the attribute of the {@code FK_Sales_OrderLines_OrderID_Sales_Orders} foreign
-     * key. The value is {@value}.
+     * The name of the attribute of the {@code FK_Sales_OrderLines_OrderID_Sales_Orders} foreign key. The value is
+     * {@value}.
      */
     public static final String ATTRIBUTE_NAME_ORDER = "order";
 
     /**
-     * The name of the attribute of the {@code FK_Sales_OrderLines_StockItemID_Warehouse_StockItems}
-     * foreign key. The value is {@value}.
+     * The name of the attribute of the {@code FK_Sales_OrderLines_StockItemID_Warehouse_StockItems} foreign key. The
+     * value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_STOCK_ITEM = "stockItem";
 
     /**
-     * The name of the attribute of the
-     * {@code FK_Sales_OrderLines_PackageTypeID_Warehouse_PackageTypes} foreign key. The value is
-     * {@value}.
+     * The name of the attribute of the {@code FK_Sales_OrderLines_PackageTypeID_Warehouse_PackageTypes} foreign key.
+     * The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_PACKAGE_TYPE = "packageType";
 
     /**
-     * The name of the attribute of the {@code FK_Sales_OrderLines_Application_People} foreign key.
-     * The value is {@value}.
+     * The name of the attribute of the {@code FK_Sales_OrderLines_Application_People} foreign key. The value is
+     * {@value}.
      */
     public static final String ATTRIBUTE_NAME_LAST_EDITED_BY_PERSON = "lastEditedByPerson";
 
@@ -80,8 +78,7 @@ public class OrderLine
     // --------------------------------------------------------------------------------------- order
 
     /**
-     * Returns the {@code Order} which the {@code FK_Sales_OrderLines_OrderID_Sales_Orders} foreign
-     * key references.
+     * Returns the {@code Order} which the {@code FK_Sales_OrderLines_OrderID_Sales_Orders} foreign key references.
      *
      * @return the {@code Order} referenced; {@code null} when none is.
      */
@@ -90,8 +87,8 @@ public class OrderLine
     }
 
     /**
-     * Replaces the {@code Order} which the {@code FK_Sales_OrderLines_OrderID_Sales_Orders} foreign
-     * key references, and the value of the column it consists of.
+     * Replaces the {@code Order} which the {@code FK_Sales_OrderLines_OrderID_Sales_Orders} foreign key references, and
+     * the value of the column it consists of.
      *
      * @param order the {@code Order} to reference; {@code null} for none.
      */
@@ -103,8 +100,8 @@ public class OrderLine
     // ----------------------------------------------------------------------------------- stockItem
 
     /**
-     * Returns the {@code StockItem} which the
-     * {@code FK_Sales_OrderLines_StockItemID_Warehouse_StockItems} foreign key references.
+     * Returns the {@code StockItem} which the {@code FK_Sales_OrderLines_StockItemID_Warehouse_StockItems} foreign key
+     * references.
      *
      * @return the {@code StockItem} referenced; {@code null} when none is.
      */
@@ -113,9 +110,8 @@ public class OrderLine
     }
 
     /**
-     * Replaces the {@code StockItem} which the
-     * {@code FK_Sales_OrderLines_StockItemID_Warehouse_StockItems} foreign key references, and the
-     * value of the column it consists of.
+     * Replaces the {@code StockItem} which the {@code FK_Sales_OrderLines_StockItemID_Warehouse_StockItems} foreign key
+     * references, and the value of the column it consists of.
      *
      * @param stockItem the {@code StockItem} to reference; {@code null} for none.
      */
@@ -127,8 +123,8 @@ public class OrderLine
     // --------------------------------------------------------------------------------- packageType
 
     /**
-     * Returns the {@code PackageType} which the
-     * {@code FK_Sales_OrderLines_PackageTypeID_Warehouse_PackageTypes} foreign key references.
+     * Returns the {@code PackageType} which the {@code FK_Sales_OrderLines_PackageTypeID_Warehouse_PackageTypes}
+     * foreign key references.
      *
      * @return the {@code PackageType} referenced; {@code null} when none is.
      */
@@ -137,9 +133,8 @@ public class OrderLine
     }
 
     /**
-     * Replaces the {@code PackageType} which the
-     * {@code FK_Sales_OrderLines_PackageTypeID_Warehouse_PackageTypes} foreign key references, and
-     * the value of the column it consists of.
+     * Replaces the {@code PackageType} which the {@code FK_Sales_OrderLines_PackageTypeID_Warehouse_PackageTypes}
+     * foreign key references, and the value of the column it consists of.
      *
      * @param packageType the {@code PackageType} to reference; {@code null} for none.
      */
@@ -151,8 +146,7 @@ public class OrderLine
     // -------------------------------------------------------------------------- lastEditedByPerson
 
     /**
-     * Returns the {@code Person} which the {@code FK_Sales_OrderLines_Application_People} foreign
-     * key references.
+     * Returns the {@code Person} which the {@code FK_Sales_OrderLines_Application_People} foreign key references.
      *
      * @return the {@code Person} referenced; {@code null} when none is.
      */
@@ -161,8 +155,8 @@ public class OrderLine
     }
 
     /**
-     * Replaces the {@code Person} which the {@code FK_Sales_OrderLines_Application_People} foreign
-     * key references, and the value of the column it consists of.
+     * Replaces the {@code Person} which the {@code FK_Sales_OrderLines_Application_People} foreign key references, and
+     * the value of the column it consists of.
      *
      * @param lastEditedByPerson the {@code Person} to reference; {@code null} for none.
      */

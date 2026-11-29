@@ -31,8 +31,7 @@ import jakarta.persistence.Table;
  */
 @Entity(name = "WebsiteSupplier")
 @Table(schema = MappedSupplier.TABLE_SCHEMA, name = MappedSupplier.TABLE_NAME)
-public class Supplier
-        extends MappedSupplier {
+public class Supplier extends MappedSupplier {
 
     // -------------------------------------------------------------------------------- CONSTRUCTORS
 

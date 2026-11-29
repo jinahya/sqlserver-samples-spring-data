@@ -35,26 +35,23 @@ import jakarta.persistence.Table;
 @Entity(name = "ApplicationSystemParameter")
 @Table(schema = MappedSystemParameter.TABLE_SCHEMA, name = MappedSystemParameter.TABLE_NAME,
        comment = "Any configurable parameters for the whole system")
-public class SystemParameter
-        extends MappedSystemParameter {
+public class SystemParameter extends MappedSystemParameter {
 
     /**
-     * The name of the attribute of the
-     * {@code FK_Application_SystemParameters_DeliveryCityID_Application_Cities} foreign key. The
-     * value is {@value}.
+     * The name of the attribute of the {@code FK_Application_SystemParameters_DeliveryCityID_Application_Cities}
+     * foreign key. The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_DELIVERY_CITY = "deliveryCity";
 
     /**
-     * The name of the attribute of the
-     * {@code FK_Application_SystemParameters_PostalCityID_Application_Cities} foreign key. The
-     * value is {@value}.
+     * The name of the attribute of the {@code FK_Application_SystemParameters_PostalCityID_Application_Cities} foreign
+     * key. The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_POSTAL_CITY = "postalCity";
 
     /**
-     * The name of the attribute of the {@code FK_Application_SystemParameters_Application_People}
-     * foreign key. The value is {@value}.
+     * The name of the attribute of the {@code FK_Application_SystemParameters_Application_People} foreign key. The
+     * value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_LAST_EDITED_BY_PERSON = "lastEditedByPerson";
 
@@ -70,9 +67,8 @@ public class SystemParameter
     // -------------------------------------------------------------------------------- deliveryCity
 
     /**
-     * Returns the {@code City} which the
-     * {@code FK_Application_SystemParameters_DeliveryCityID_Application_Cities} foreign key
-     * references.
+     * Returns the {@code City} which the {@code FK_Application_SystemParameters_DeliveryCityID_Application_Cities}
+     * foreign key references.
      *
      * @return the {@code City} referenced; {@code null} when none is.
      */
@@ -81,9 +77,8 @@ public class SystemParameter
     }
 
     /**
-     * Replaces the {@code City} which the
-     * {@code FK_Application_SystemParameters_DeliveryCityID_Application_Cities} foreign key
-     * references, and the value of the column it consists of.
+     * Replaces the {@code City} which the {@code FK_Application_SystemParameters_DeliveryCityID_Application_Cities}
+     * foreign key references, and the value of the column it consists of.
      *
      * @param deliveryCity the {@code City} to reference; {@code null} for none.
      */
@@ -95,9 +90,8 @@ public class SystemParameter
     // ---------------------------------------------------------------------------------- postalCity
 
     /**
-     * Returns the {@code City} which the
-     * {@code FK_Application_SystemParameters_PostalCityID_Application_Cities} foreign key
-     * references.
+     * Returns the {@code City} which the {@code FK_Application_SystemParameters_PostalCityID_Application_Cities}
+     * foreign key references.
      *
      * @return the {@code City} referenced; {@code null} when none is.
      */
@@ -106,9 +100,8 @@ public class SystemParameter
     }
 
     /**
-     * Replaces the {@code City} which the
-     * {@code FK_Application_SystemParameters_PostalCityID_Application_Cities} foreign key
-     * references, and the value of the column it consists of.
+     * Replaces the {@code City} which the {@code FK_Application_SystemParameters_PostalCityID_Application_Cities}
+     * foreign key references, and the value of the column it consists of.
      *
      * @param postalCity the {@code City} to reference; {@code null} for none.
      */
@@ -120,8 +113,8 @@ public class SystemParameter
     // -------------------------------------------------------------------------- lastEditedByPerson
 
     /**
-     * Returns the {@code Person} which the
-     * {@code FK_Application_SystemParameters_Application_People} foreign key references.
+     * Returns the {@code Person} which the {@code FK_Application_SystemParameters_Application_People} foreign key
+     * references.
      *
      * @return the {@code Person} referenced; {@code null} when none is.
      */
@@ -130,9 +123,8 @@ public class SystemParameter
     }
 
     /**
-     * Replaces the {@code Person} which the
-     * {@code FK_Application_SystemParameters_Application_People} foreign key references, and the
-     * value of the column it consists of.
+     * Replaces the {@code Person} which the {@code FK_Application_SystemParameters_Application_People} foreign key
+     * references, and the value of the column it consists of.
      *
      * @param lastEditedByPerson the {@code Person} to reference; {@code null} for none.
      */

@@ -34,26 +34,21 @@ import jakarta.persistence.Table;
  * An entity which maps the {@code dbo.InventoryTransaction} table.
  */
 @Entity(name = "DboInventoryTransaction")
-@Table(schema = MappedInventoryTransaction.TABLE_SCHEMA,
-       name = MappedInventoryTransaction.TABLE_NAME)
-public class InventoryTransaction
-        extends MappedInventoryTransaction {
+@Table(schema = MappedInventoryTransaction.TABLE_SCHEMA, name = MappedInventoryTransaction.TABLE_NAME)
+public class InventoryTransaction extends MappedInventoryTransaction {
 
     /**
-     * The name of the attribute of the {@code FK_InvTrans_Item} foreign key. The value is
-     * {@value}.
+     * The name of the attribute of the {@code FK_InvTrans_Item} foreign key. The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_ITEM = "item";
 
     /**
-     * The name of the attribute of the {@code FK_InvTrans_Warehouse} foreign key. The value is
-     * {@value}.
+     * The name of the attribute of the {@code FK_InvTrans_Warehouse} foreign key. The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_WAREHOUSE = "warehouse";
 
     /**
-     * The name of the attribute of the {@code FK_InvTrans_Type} foreign key. The value is
-     * {@value}.
+     * The name of the attribute of the {@code FK_InvTrans_Type} foreign key. The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_TRANSACTION_TYPE = "transactionType";
 
@@ -78,8 +73,8 @@ public class InventoryTransaction
     }
 
     /**
-     * Replaces the {@code Item} which the {@code FK_InvTrans_Item} foreign key references, and the
-     * value of the column it consists of.
+     * Replaces the {@code Item} which the {@code FK_InvTrans_Item} foreign key references, and the value of the column
+     * it consists of.
      *
      * @param item the {@code Item} to reference; {@code null} for none.
      */
@@ -91,8 +86,7 @@ public class InventoryTransaction
     // ----------------------------------------------------------------------------------- warehouse
 
     /**
-     * Returns the {@code Warehouse} which the {@code FK_InvTrans_Warehouse} foreign key
-     * references.
+     * Returns the {@code Warehouse} which the {@code FK_InvTrans_Warehouse} foreign key references.
      *
      * @return the {@code Warehouse} referenced; {@code null} when none is.
      */
@@ -101,8 +95,8 @@ public class InventoryTransaction
     }
 
     /**
-     * Replaces the {@code Warehouse} which the {@code FK_InvTrans_Warehouse} foreign key
-     * references, and the value of the column it consists of.
+     * Replaces the {@code Warehouse} which the {@code FK_InvTrans_Warehouse} foreign key references, and the value of
+     * the column it consists of.
      *
      * @param warehouse the {@code Warehouse} to reference; {@code null} for none.
      */
@@ -114,8 +108,7 @@ public class InventoryTransaction
     // ----------------------------------------------------------------------------- transactionType
 
     /**
-     * Returns the {@code TransactionType} which the {@code FK_InvTrans_Type} foreign key
-     * references.
+     * Returns the {@code TransactionType} which the {@code FK_InvTrans_Type} foreign key references.
      *
      * @return the {@code TransactionType} referenced; {@code null} when none is.
      */
@@ -124,15 +117,14 @@ public class InventoryTransaction
     }
 
     /**
-     * Replaces the {@code TransactionType} which the {@code FK_InvTrans_Type} foreign key
-     * references, and the value of the column it consists of.
+     * Replaces the {@code TransactionType} which the {@code FK_InvTrans_Type} foreign key references, and the value of
+     * the column it consists of.
      *
      * @param transactionType the {@code TransactionType} to reference; {@code null} for none.
      */
     public void setTransactionType(final TransactionType transactionType) {
         this.transactionType = transactionType;
-        setTransactionTypeId(
-                transactionType == null ? null : transactionType.getTransactionTypeId());
+        setTransactionTypeId(transactionType == null ? null : transactionType.getTransactionTypeId());
     }
 
     // ---------------------------------------------------------------------------------------------

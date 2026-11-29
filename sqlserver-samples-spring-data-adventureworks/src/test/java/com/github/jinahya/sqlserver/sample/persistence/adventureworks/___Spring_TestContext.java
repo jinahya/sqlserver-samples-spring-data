@@ -2,7 +2,7 @@ package com.github.jinahya.sqlserver.sample.persistence.adventureworks;
 
 import com.github.jinahya.sqlserver.sample.persistence.adventureworks.dbo.AwBuildVersion;
 import com.github.jinahya.sqlserver.sample.persistence.adventureworks.humanresources.Department;
-import com.github.jinahya.sqlserver.sample.persistence.adventureworks.person.AdditionalContactInfoView;
+import com.github.jinahya.sqlserver.sample.persistence.adventureworks.person.AdditionalContactInfo;
 import com.github.jinahya.sqlserver.sample.persistence.adventureworks.production.BillOfMaterials;
 import com.github.jinahya.sqlserver.sample.persistence.adventureworks.purchasing.ProductVendor;
 import com.github.jinahya.sqlserver.sample.persistence.adventureworks.sales.CountryRegionCurrency;
@@ -31,7 +31,7 @@ import org.springframework.boot.persistence.autoconfigure.EntityScan;
 @EntityScan(basePackageClasses = {
         AwBuildVersion.class,
         Department.class,
-        AdditionalContactInfoView.class,
+        AdditionalContactInfo.class,
         BillOfMaterials.class,
         ProductVendor.class,
         CountryRegionCurrency.class

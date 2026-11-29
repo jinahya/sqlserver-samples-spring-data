@@ -44,18 +44,15 @@ import jakarta.persistence.UniqueConstraint;
                )
        }
 )
-public class Item
-        extends MappedItem {
+public class Item extends MappedItem {
 
     /**
-     * The name of the attribute of the {@code FK_Items_ItemType} foreign key. The value is
-     * {@value}.
+     * The name of the attribute of the {@code FK_Items_ItemType} foreign key. The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_ITEM_TYPE = "itemType";
 
     /**
-     * The name of the attribute of the {@code FK_Items_UnitOfMeasure} foreign key. The value is
-     * {@value}.
+     * The name of the attribute of the {@code FK_Items_UnitOfMeasure} foreign key. The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_UNIT = "unit";
 
@@ -80,8 +77,8 @@ public class Item
     }
 
     /**
-     * Replaces the {@code ItemType} which the {@code FK_Items_ItemType} foreign key references, and
-     * the value of the column it consists of.
+     * Replaces the {@code ItemType} which the {@code FK_Items_ItemType} foreign key references, and the value of the
+     * column it consists of.
      *
      * @param itemType the {@code ItemType} to reference; {@code null} for none.
      */
@@ -93,8 +90,7 @@ public class Item
     // ---------------------------------------------------------------------------------------- unit
 
     /**
-     * Returns the {@code UnitOfMeasure} which the {@code FK_Items_UnitOfMeasure} foreign key
-     * references.
+     * Returns the {@code UnitOfMeasure} which the {@code FK_Items_UnitOfMeasure} foreign key references.
      *
      * @return the {@code UnitOfMeasure} referenced; {@code null} when none is.
      */
@@ -103,8 +99,8 @@ public class Item
     }
 
     /**
-     * Replaces the {@code UnitOfMeasure} which the {@code FK_Items_UnitOfMeasure} foreign key
-     * references, and the value of the column it consists of.
+     * Replaces the {@code UnitOfMeasure} which the {@code FK_Items_UnitOfMeasure} foreign key references, and the value
+     * of the column it consists of.
      *
      * @param unit the {@code UnitOfMeasure} to reference; {@code null} for none.
      */

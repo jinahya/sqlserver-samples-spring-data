@@ -39,8 +39,7 @@ import jakarta.persistence.UniqueConstraint;
                )
        }
 )
-public class SalesTerritory
-        extends MappedSalesTerritory {
+public class SalesTerritory extends MappedSalesTerritory {
 
     // -------------------------------------------------------------------------------- CONSTRUCTORS
 

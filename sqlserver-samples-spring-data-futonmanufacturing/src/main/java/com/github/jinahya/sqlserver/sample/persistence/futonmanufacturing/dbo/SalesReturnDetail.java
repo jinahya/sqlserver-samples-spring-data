@@ -35,24 +35,20 @@ import jakarta.persistence.Table;
  */
 @Entity(name = "DboSalesReturnDetail")
 @Table(schema = MappedSalesReturnDetail.TABLE_SCHEMA, name = MappedSalesReturnDetail.TABLE_NAME)
-public class SalesReturnDetail
-        extends MappedSalesReturnDetail {
+public class SalesReturnDetail extends MappedSalesReturnDetail {
 
     /**
-     * The name of the attribute of the {@code FK_ReturnDetail_Return} foreign key. The value is
-     * {@value}.
+     * The name of the attribute of the {@code FK_ReturnDetail_Return} foreign key. The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_RETURN_SALES_RETURN = "returnSalesReturn";
 
     /**
-     * The name of the attribute of the {@code FK_ReturnDetail_SODetail} foreign key. The value is
-     * {@value}.
+     * The name of the attribute of the {@code FK_ReturnDetail_SODetail} foreign key. The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_SO_DETAIL = "soDetail";
 
     /**
-     * The name of the attribute of the {@code FK_ReturnDetail_Item} foreign key. The value is
-     * {@value}.
+     * The name of the attribute of the {@code FK_ReturnDetail_Item} foreign key. The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_ITEM = "item";
 
@@ -68,8 +64,7 @@ public class SalesReturnDetail
     // --------------------------------------------------------------------------- returnSalesReturn
 
     /**
-     * Returns the {@code SalesReturn} which the {@code FK_ReturnDetail_Return} foreign key
-     * references.
+     * Returns the {@code SalesReturn} which the {@code FK_ReturnDetail_Return} foreign key references.
      *
      * @return the {@code SalesReturn} referenced; {@code null} when none is.
      */
@@ -78,8 +73,8 @@ public class SalesReturnDetail
     }
 
     /**
-     * Replaces the {@code SalesReturn} which the {@code FK_ReturnDetail_Return} foreign key
-     * references, and the value of the column it consists of.
+     * Replaces the {@code SalesReturn} which the {@code FK_ReturnDetail_Return} foreign key references, and the value
+     * of the column it consists of.
      *
      * @param returnSalesReturn the {@code SalesReturn} to reference; {@code null} for none.
      */
@@ -91,8 +86,7 @@ public class SalesReturnDetail
     // ------------------------------------------------------------------------------------ soDetail
 
     /**
-     * Returns the {@code SalesOrderDetail} which the {@code FK_ReturnDetail_SODetail} foreign key
-     * references.
+     * Returns the {@code SalesOrderDetail} which the {@code FK_ReturnDetail_SODetail} foreign key references.
      *
      * @return the {@code SalesOrderDetail} referenced; {@code null} when none is.
      */
@@ -101,8 +95,8 @@ public class SalesReturnDetail
     }
 
     /**
-     * Replaces the {@code SalesOrderDetail} which the {@code FK_ReturnDetail_SODetail} foreign key
-     * references, and the value of the column it consists of.
+     * Replaces the {@code SalesOrderDetail} which the {@code FK_ReturnDetail_SODetail} foreign key references, and the
+     * value of the column it consists of.
      *
      * @param soDetail the {@code SalesOrderDetail} to reference; {@code null} for none.
      */
@@ -123,8 +117,8 @@ public class SalesReturnDetail
     }
 
     /**
-     * Replaces the {@code Item} which the {@code FK_ReturnDetail_Item} foreign key references, and
-     * the value of the column it consists of.
+     * Replaces the {@code Item} which the {@code FK_ReturnDetail_Item} foreign key references, and the value of the
+     * column it consists of.
      *
      * @param item the {@code Item} to reference; {@code null} for none.
      */

@@ -47,8 +47,7 @@ import jakarta.persistence.UniqueConstraint;
                )
        }
 )
-public class SalesOrder
-        extends MappedSalesOrder {
+public class SalesOrder extends MappedSalesOrder {
 
     /**
      * The name of the attribute of the {@code FK_SO_Customer} foreign key. The value is {@value}.
@@ -61,20 +60,17 @@ public class SalesOrder
     public static final String ATTRIBUTE_NAME_WAREHOUSE = "warehouse";
 
     /**
-     * The name of the attribute of the {@code FK_SalesOrder_SalesChannel} foreign key. The value is
-     * {@value}.
+     * The name of the attribute of the {@code FK_SalesOrder_SalesChannel} foreign key. The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_SALES_CHANNEL = "salesChannel";
 
     /**
-     * The name of the attribute of the {@code FK_SalesOrder_Store} foreign key. The value is
-     * {@value}.
+     * The name of the attribute of the {@code FK_SalesOrder_Store} foreign key. The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_STORE = "store";
 
     /**
-     * The name of the attribute of the {@code FK_SalesOrder_SalesRep} foreign key. The value is
-     * {@value}.
+     * The name of the attribute of the {@code FK_SalesOrder_SalesRep} foreign key. The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_SALES_REP = "salesRep";
 
@@ -99,8 +95,8 @@ public class SalesOrder
     }
 
     /**
-     * Replaces the {@code Customer} which the {@code FK_SO_Customer} foreign key references, and
-     * the value of the column it consists of.
+     * Replaces the {@code Customer} which the {@code FK_SO_Customer} foreign key references, and the value of the
+     * column it consists of.
      *
      * @param customer the {@code Customer} to reference; {@code null} for none.
      */
@@ -121,8 +117,8 @@ public class SalesOrder
     }
 
     /**
-     * Replaces the {@code Warehouse} which the {@code FK_SO_Warehouse} foreign key references, and
-     * the value of the column it consists of.
+     * Replaces the {@code Warehouse} which the {@code FK_SO_Warehouse} foreign key references, and the value of the
+     * column it consists of.
      *
      * @param warehouse the {@code Warehouse} to reference; {@code null} for none.
      */
@@ -134,8 +130,7 @@ public class SalesOrder
     // -------------------------------------------------------------------------------- salesChannel
 
     /**
-     * Returns the {@code SalesChannel} which the {@code FK_SalesOrder_SalesChannel} foreign key
-     * references.
+     * Returns the {@code SalesChannel} which the {@code FK_SalesOrder_SalesChannel} foreign key references.
      *
      * @return the {@code SalesChannel} referenced; {@code null} when none is.
      */
@@ -144,8 +139,8 @@ public class SalesOrder
     }
 
     /**
-     * Replaces the {@code SalesChannel} which the {@code FK_SalesOrder_SalesChannel} foreign key
-     * references, and the value of the column it consists of.
+     * Replaces the {@code SalesChannel} which the {@code FK_SalesOrder_SalesChannel} foreign key references, and the
+     * value of the column it consists of.
      *
      * @param salesChannel the {@code SalesChannel} to reference; {@code null} for none.
      */
@@ -166,8 +161,8 @@ public class SalesOrder
     }
 
     /**
-     * Replaces the {@code Store} which the {@code FK_SalesOrder_Store} foreign key references, and
-     * the value of the column it consists of.
+     * Replaces the {@code Store} which the {@code FK_SalesOrder_Store} foreign key references, and the value of the
+     * column it consists of.
      *
      * @param store the {@code Store} to reference; {@code null} for none.
      */
@@ -179,8 +174,7 @@ public class SalesOrder
     // ------------------------------------------------------------------------------------ salesRep
 
     /**
-     * Returns the {@code SalesRep} which the {@code FK_SalesOrder_SalesRep} foreign key
-     * references.
+     * Returns the {@code SalesRep} which the {@code FK_SalesOrder_SalesRep} foreign key references.
      *
      * @return the {@code SalesRep} referenced; {@code null} when none is.
      */
@@ -189,8 +183,8 @@ public class SalesOrder
     }
 
     /**
-     * Replaces the {@code SalesRep} which the {@code FK_SalesOrder_SalesRep} foreign key
-     * references, and the value of the column it consists of.
+     * Replaces the {@code SalesRep} which the {@code FK_SalesOrder_SalesRep} foreign key references, and the value of
+     * the column it consists of.
      *
      * @param salesRep the {@code SalesRep} to reference; {@code null} for none.
      */

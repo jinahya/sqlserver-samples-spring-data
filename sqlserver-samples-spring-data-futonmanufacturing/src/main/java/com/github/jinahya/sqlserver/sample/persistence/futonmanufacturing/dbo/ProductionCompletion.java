@@ -33,20 +33,16 @@ import jakarta.persistence.Table;
  * An entity which maps the {@code dbo.ProductionCompletion} table.
  */
 @Entity(name = "DboProductionCompletion")
-@Table(schema = MappedProductionCompletion.TABLE_SCHEMA,
-       name = MappedProductionCompletion.TABLE_NAME)
-public class ProductionCompletion
-        extends MappedProductionCompletion {
+@Table(schema = MappedProductionCompletion.TABLE_SCHEMA, name = MappedProductionCompletion.TABLE_NAME)
+public class ProductionCompletion extends MappedProductionCompletion {
 
     /**
-     * The name of the attribute of the {@code FK_Completion_ProdOrder} foreign key. The value is
-     * {@value}.
+     * The name of the attribute of the {@code FK_Completion_ProdOrder} foreign key. The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_PRODUCTION_ORDER = "productionOrder";
 
     /**
-     * The name of the attribute of the {@code FK_Completion_WorkCenter} foreign key. The value is
-     * {@value}.
+     * The name of the attribute of the {@code FK_Completion_WorkCenter} foreign key. The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_WORK_CENTER = "workCenter";
 
@@ -62,8 +58,7 @@ public class ProductionCompletion
     // ----------------------------------------------------------------------------- productionOrder
 
     /**
-     * Returns the {@code ProductionOrder} which the {@code FK_Completion_ProdOrder} foreign key
-     * references.
+     * Returns the {@code ProductionOrder} which the {@code FK_Completion_ProdOrder} foreign key references.
      *
      * @return the {@code ProductionOrder} referenced; {@code null} when none is.
      */
@@ -72,22 +67,20 @@ public class ProductionCompletion
     }
 
     /**
-     * Replaces the {@code ProductionOrder} which the {@code FK_Completion_ProdOrder} foreign key
-     * references, and the value of the column it consists of.
+     * Replaces the {@code ProductionOrder} which the {@code FK_Completion_ProdOrder} foreign key references, and the
+     * value of the column it consists of.
      *
      * @param productionOrder the {@code ProductionOrder} to reference; {@code null} for none.
      */
     public void setProductionOrder(final ProductionOrder productionOrder) {
         this.productionOrder = productionOrder;
-        setProductionOrderId(
-                productionOrder == null ? null : productionOrder.getProductionOrderId());
+        setProductionOrderId(productionOrder == null ? null : productionOrder.getProductionOrderId());
     }
 
     // ---------------------------------------------------------------------------------- workCenter
 
     /**
-     * Returns the {@code WorkCenter} which the {@code FK_Completion_WorkCenter} foreign key
-     * references.
+     * Returns the {@code WorkCenter} which the {@code FK_Completion_WorkCenter} foreign key references.
      *
      * @return the {@code WorkCenter} referenced; {@code null} when none is.
      */
@@ -96,8 +89,8 @@ public class ProductionCompletion
     }
 
     /**
-     * Replaces the {@code WorkCenter} which the {@code FK_Completion_WorkCenter} foreign key
-     * references, and the value of the column it consists of.
+     * Replaces the {@code WorkCenter} which the {@code FK_Completion_WorkCenter} foreign key references, and the value
+     * of the column it consists of.
      *
      * @param workCenter the {@code WorkCenter} to reference; {@code null} for none.
      */

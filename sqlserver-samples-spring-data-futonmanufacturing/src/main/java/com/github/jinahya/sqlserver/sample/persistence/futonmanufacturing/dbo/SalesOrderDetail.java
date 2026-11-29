@@ -34,8 +34,7 @@ import jakarta.persistence.Table;
  */
 @Entity(name = "DboSalesOrderDetail")
 @Table(schema = MappedSalesOrderDetail.TABLE_SCHEMA, name = MappedSalesOrderDetail.TABLE_NAME)
-public class SalesOrderDetail
-        extends MappedSalesOrderDetail {
+public class SalesOrderDetail extends MappedSalesOrderDetail {
 
     /**
      * The name of the attribute of the {@code FK_SODetail_SO} foreign key. The value is {@value}.
@@ -43,8 +42,7 @@ public class SalesOrderDetail
     public static final String ATTRIBUTE_NAME_SALES_ORDER = "salesOrder";
 
     /**
-     * The name of the attribute of the {@code FK_SODetail_Item} foreign key. The value is
-     * {@value}.
+     * The name of the attribute of the {@code FK_SODetail_Item} foreign key. The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_ITEM = "item";
 
@@ -69,8 +67,8 @@ public class SalesOrderDetail
     }
 
     /**
-     * Replaces the {@code SalesOrder} which the {@code FK_SODetail_SO} foreign key references, and
-     * the value of the column it consists of.
+     * Replaces the {@code SalesOrder} which the {@code FK_SODetail_SO} foreign key references, and the value of the
+     * column it consists of.
      *
      * @param salesOrder the {@code SalesOrder} to reference; {@code null} for none.
      */
@@ -91,8 +89,8 @@ public class SalesOrderDetail
     }
 
     /**
-     * Replaces the {@code Item} which the {@code FK_SODetail_Item} foreign key references, and the
-     * value of the column it consists of.
+     * Replaces the {@code Item} which the {@code FK_SODetail_Item} foreign key references, and the value of the column
+     * it consists of.
      *
      * @param item the {@code Item} to reference; {@code null} for none.
      */

@@ -39,8 +39,7 @@ import jakarta.persistence.UniqueConstraint;
                )
        }
 )
-public class WorkCenter
-        extends MappedWorkCenter {
+public class WorkCenter extends MappedWorkCenter {
 
     // -------------------------------------------------------------------------------- CONSTRUCTORS
 

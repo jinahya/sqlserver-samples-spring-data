@@ -46,30 +46,25 @@ import jakarta.persistence.UniqueConstraint;
                )
        }
 )
-public class SalesQuote
-        extends MappedSalesQuote {
+public class SalesQuote extends MappedSalesQuote {
 
     /**
-     * The name of the attribute of the {@code FK_Quote_Customer} foreign key. The value is
-     * {@value}.
+     * The name of the attribute of the {@code FK_Quote_Customer} foreign key. The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_CUSTOMER = "customer";
 
     /**
-     * The name of the attribute of the {@code FK_Quote_SalesChannel} foreign key. The value is
-     * {@value}.
+     * The name of the attribute of the {@code FK_Quote_SalesChannel} foreign key. The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_SALES_CHANNEL = "salesChannel";
 
     /**
-     * The name of the attribute of the {@code FK_Quote_SalesRep} foreign key. The value is
-     * {@value}.
+     * The name of the attribute of the {@code FK_Quote_SalesRep} foreign key. The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_SALES_REP = "salesRep";
 
     /**
-     * The name of the attribute of the {@code FK_Quote_ConvertedOrder} foreign key. The value is
-     * {@value}.
+     * The name of the attribute of the {@code FK_Quote_ConvertedOrder} foreign key. The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_CONVERTED_TO_ORDER = "convertedToOrder";
 
@@ -94,8 +89,8 @@ public class SalesQuote
     }
 
     /**
-     * Replaces the {@code Customer} which the {@code FK_Quote_Customer} foreign key references, and
-     * the value of the column it consists of.
+     * Replaces the {@code Customer} which the {@code FK_Quote_Customer} foreign key references, and the value of the
+     * column it consists of.
      *
      * @param customer the {@code Customer} to reference; {@code null} for none.
      */
@@ -107,8 +102,7 @@ public class SalesQuote
     // -------------------------------------------------------------------------------- salesChannel
 
     /**
-     * Returns the {@code SalesChannel} which the {@code FK_Quote_SalesChannel} foreign key
-     * references.
+     * Returns the {@code SalesChannel} which the {@code FK_Quote_SalesChannel} foreign key references.
      *
      * @return the {@code SalesChannel} referenced; {@code null} when none is.
      */
@@ -117,8 +111,8 @@ public class SalesQuote
     }
 
     /**
-     * Replaces the {@code SalesChannel} which the {@code FK_Quote_SalesChannel} foreign key
-     * references, and the value of the column it consists of.
+     * Replaces the {@code SalesChannel} which the {@code FK_Quote_SalesChannel} foreign key references, and the value
+     * of the column it consists of.
      *
      * @param salesChannel the {@code SalesChannel} to reference; {@code null} for none.
      */
@@ -139,8 +133,8 @@ public class SalesQuote
     }
 
     /**
-     * Replaces the {@code SalesRep} which the {@code FK_Quote_SalesRep} foreign key references, and
-     * the value of the column it consists of.
+     * Replaces the {@code SalesRep} which the {@code FK_Quote_SalesRep} foreign key references, and the value of the
+     * column it consists of.
      *
      * @param salesRep the {@code SalesRep} to reference; {@code null} for none.
      */
@@ -152,8 +146,7 @@ public class SalesQuote
     // ---------------------------------------------------------------------------- convertedToOrder
 
     /**
-     * Returns the {@code SalesOrder} which the {@code FK_Quote_ConvertedOrder} foreign key
-     * references.
+     * Returns the {@code SalesOrder} which the {@code FK_Quote_ConvertedOrder} foreign key references.
      *
      * @return the {@code SalesOrder} referenced; {@code null} when none is.
      */
@@ -162,8 +155,8 @@ public class SalesQuote
     }
 
     /**
-     * Replaces the {@code SalesOrder} which the {@code FK_Quote_ConvertedOrder} foreign key
-     * references, and the value of the column it consists of.
+     * Replaces the {@code SalesOrder} which the {@code FK_Quote_ConvertedOrder} foreign key references, and the value
+     * of the column it consists of.
      *
      * @param convertedToOrder the {@code SalesOrder} to reference; {@code null} for none.
      */

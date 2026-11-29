@@ -36,8 +36,7 @@ import jakarta.persistence.UniqueConstraint;
 @Entity(name = "WarehouseStockGroup")
 @Table(schema = MappedStockGroup.TABLE_SCHEMA,
        name = MappedStockGroup.TABLE_NAME,
-       comment = "Groups for categorizing stock items (ie: novelties, toys, edible novelties, etc" +
-                 ".)",
+       comment = "Groups for categorizing stock items (ie: novelties, toys, edible novelties, etc.)",
        uniqueConstraints = {
                @UniqueConstraint(
                        name = "UQ_Warehouse_StockGroups_StockGroupName",
@@ -47,12 +46,11 @@ import jakarta.persistence.UniqueConstraint;
                )
        }
 )
-public class StockGroup
-        extends MappedStockGroup {
+public class StockGroup extends MappedStockGroup {
 
     /**
-     * The name of the attribute of the {@code FK_Warehouse_StockGroups_Application_People} foreign
-     * key. The value is {@value}.
+     * The name of the attribute of the {@code FK_Warehouse_StockGroups_Application_People} foreign key. The value is
+     * {@value}.
      */
     public static final String ATTRIBUTE_NAME_LAST_EDITED_BY_PERSON = "lastEditedByPerson";
 
@@ -68,8 +66,7 @@ public class StockGroup
     // -------------------------------------------------------------------------- lastEditedByPerson
 
     /**
-     * Returns the {@code Person} which the {@code FK_Warehouse_StockGroups_Application_People}
-     * foreign key references.
+     * Returns the {@code Person} which the {@code FK_Warehouse_StockGroups_Application_People} foreign key references.
      *
      * @return the {@code Person} referenced; {@code null} when none is.
      */
@@ -78,8 +75,8 @@ public class StockGroup
     }
 
     /**
-     * Replaces the {@code Person} which the {@code FK_Warehouse_StockGroups_Application_People}
-     * foreign key references, and the value of the column it consists of.
+     * Replaces the {@code Person} which the {@code FK_Warehouse_StockGroups_Application_People} foreign key references,
+     * and the value of the column it consists of.
      *
      * @param lastEditedByPerson the {@code Person} to reference; {@code null} for none.
      */

@@ -5,7 +5,7 @@
   <parent>
     <groupId>io.github.jinahya</groupId>
     <artifactId>sqlserver-samples-spring-data</artifactId>
-    <version>0.0.1-SNAPSHOT</version>
+    <version>0.6.12-SNAPSHOT</version>
   </parent>
 
   <artifactId>sqlserver-samples-spring-data-futonmanufacturing</artifactId>

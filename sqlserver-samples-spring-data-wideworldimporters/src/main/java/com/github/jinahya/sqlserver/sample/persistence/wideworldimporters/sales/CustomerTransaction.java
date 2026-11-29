@@ -41,40 +41,36 @@ import jakarta.persistence.Table;
 @Entity(name = "SalesCustomerTransaction")
 @Table(schema = MappedCustomerTransaction.TABLE_SCHEMA, name = MappedCustomerTransaction.TABLE_NAME,
        comment = "All financial transactions that are customer-related")
-public class CustomerTransaction
-        extends MappedCustomerTransaction {
+public class CustomerTransaction extends MappedCustomerTransaction {
 
     /**
-     * The name of the attribute of the
-     * {@code FK_Sales_CustomerTransactions_CustomerID_Sales_Customers} foreign key. The value is
-     * {@value}.
+     * The name of the attribute of the {@code FK_Sales_CustomerTransactions_CustomerID_Sales_Customers} foreign key.
+     * The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_CUSTOMER = "customer";
 
     /**
      * The name of the attribute of the
-     * {@code FK_Sales_CustomerTransactions_TransactionTypeID_Application_TransactionTypes} foreign
-     * key. The value is {@value}.
+     * {@code FK_Sales_CustomerTransactions_TransactionTypeID_Application_TransactionTypes} foreign key. The value is
+     * {@value}.
      */
     public static final String ATTRIBUTE_NAME_TRANSACTION_TYPE = "transactionType";
 
     /**
-     * The name of the attribute of the
-     * {@code FK_Sales_CustomerTransactions_InvoiceID_Sales_Invoices} foreign key. The value is
-     * {@value}.
+     * The name of the attribute of the {@code FK_Sales_CustomerTransactions_InvoiceID_Sales_Invoices} foreign key. The
+     * value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_INVOICE = "invoice";
 
     /**
-     * The name of the attribute of the
-     * {@code FK_Sales_CustomerTransactions_PaymentMethodID_Application_PaymentMethods} foreign key.
-     * The value is {@value}.
+     * The name of the attribute of the {@code FK_Sales_CustomerTransactions_PaymentMethodID_Application_PaymentMethods}
+     * foreign key. The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_PAYMENT_METHOD = "paymentMethod";
 
     /**
-     * The name of the attribute of the {@code FK_Sales_CustomerTransactions_Application_People}
-     * foreign key. The value is {@value}.
+     * The name of the attribute of the {@code FK_Sales_CustomerTransactions_Application_People} foreign key. The value
+     * is {@value}.
      */
     public static final String ATTRIBUTE_NAME_LAST_EDITED_BY_PERSON = "lastEditedByPerson";
 
@@ -90,8 +86,8 @@ public class CustomerTransaction
     // ------------------------------------------------------------------------------------ customer
 
     /**
-     * Returns the {@code Customer} which the
-     * {@code FK_Sales_CustomerTransactions_CustomerID_Sales_Customers} foreign key references.
+     * Returns the {@code Customer} which the {@code FK_Sales_CustomerTransactions_CustomerID_Sales_Customers} foreign
+     * key references.
      *
      * @return the {@code Customer} referenced; {@code null} when none is.
      */
@@ -100,9 +96,8 @@ public class CustomerTransaction
     }
 
     /**
-     * Replaces the {@code Customer} which the
-     * {@code FK_Sales_CustomerTransactions_CustomerID_Sales_Customers} foreign key references, and
-     * the value of the column it consists of.
+     * Replaces the {@code Customer} which the {@code FK_Sales_CustomerTransactions_CustomerID_Sales_Customers} foreign
+     * key references, and the value of the column it consists of.
      *
      * @param customer the {@code Customer} to reference; {@code null} for none.
      */
@@ -115,8 +110,7 @@ public class CustomerTransaction
 
     /**
      * Returns the {@code TransactionType} which the
-     * {@code FK_Sales_CustomerTransactions_TransactionTypeID_Application_TransactionTypes} foreign
-     * key references.
+     * {@code FK_Sales_CustomerTransactions_TransactionTypeID_Application_TransactionTypes} foreign key references.
      *
      * @return the {@code TransactionType} referenced; {@code null} when none is.
      */
@@ -126,22 +120,21 @@ public class CustomerTransaction
 
     /**
      * Replaces the {@code TransactionType} which the
-     * {@code FK_Sales_CustomerTransactions_TransactionTypeID_Application_TransactionTypes} foreign
-     * key references, and the value of the column it consists of.
+     * {@code FK_Sales_CustomerTransactions_TransactionTypeID_Application_TransactionTypes} foreign key references, and
+     * the value of the column it consists of.
      *
      * @param transactionType the {@code TransactionType} to reference; {@code null} for none.
      */
     public void setTransactionType(final TransactionType transactionType) {
         this.transactionType = transactionType;
-        setTransactionTypeId(
-                transactionType == null ? null : transactionType.getTransactionTypeId());
+        setTransactionTypeId(transactionType == null ? null : transactionType.getTransactionTypeId());
     }
 
     // ------------------------------------------------------------------------------------- invoice
 
     /**
-     * Returns the {@code Invoice} which the
-     * {@code FK_Sales_CustomerTransactions_InvoiceID_Sales_Invoices} foreign key references.
+     * Returns the {@code Invoice} which the {@code FK_Sales_CustomerTransactions_InvoiceID_Sales_Invoices} foreign key
+     * references.
      *
      * @return the {@code Invoice} referenced; {@code null} when none is.
      */
@@ -150,9 +143,8 @@ public class CustomerTransaction
     }
 
     /**
-     * Replaces the {@code Invoice} which the
-     * {@code FK_Sales_CustomerTransactions_InvoiceID_Sales_Invoices} foreign key references, and
-     * the value of the column it consists of.
+     * Replaces the {@code Invoice} which the {@code FK_Sales_CustomerTransactions_InvoiceID_Sales_Invoices} foreign key
+     * references, and the value of the column it consists of.
      *
      * @param invoice the {@code Invoice} to reference; {@code null} for none.
      */
@@ -165,8 +157,7 @@ public class CustomerTransaction
 
     /**
      * Returns the {@code PaymentMethod} which the
-     * {@code FK_Sales_CustomerTransactions_PaymentMethodID_Application_PaymentMethods} foreign key
-     * references.
+     * {@code FK_Sales_CustomerTransactions_PaymentMethodID_Application_PaymentMethods} foreign key references.
      *
      * @return the {@code PaymentMethod} referenced; {@code null} when none is.
      */
@@ -176,8 +167,8 @@ public class CustomerTransaction
 
     /**
      * Replaces the {@code PaymentMethod} which the
-     * {@code FK_Sales_CustomerTransactions_PaymentMethodID_Application_PaymentMethods} foreign key
-     * references, and the value of the column it consists of.
+     * {@code FK_Sales_CustomerTransactions_PaymentMethodID_Application_PaymentMethods} foreign key references, and the
+     * value of the column it consists of.
      *
      * @param paymentMethod the {@code PaymentMethod} to reference; {@code null} for none.
      */
@@ -189,8 +180,8 @@ public class CustomerTransaction
     // -------------------------------------------------------------------------- lastEditedByPerson
 
     /**
-     * Returns the {@code Person} which the {@code FK_Sales_CustomerTransactions_Application_People}
-     * foreign key references.
+     * Returns the {@code Person} which the {@code FK_Sales_CustomerTransactions_Application_People} foreign key
+     * references.
      *
      * @return the {@code Person} referenced; {@code null} when none is.
      */
@@ -199,9 +190,8 @@ public class CustomerTransaction
     }
 
     /**
-     * Replaces the {@code Person} which the
-     * {@code FK_Sales_CustomerTransactions_Application_People} foreign key references, and the
-     * value of the column it consists of.
+     * Replaces the {@code Person} which the {@code FK_Sales_CustomerTransactions_Application_People} foreign key
+     * references, and the value of the column it consists of.
      *
      * @param lastEditedByPerson the {@code Person} to reference; {@code null} for none.
      */

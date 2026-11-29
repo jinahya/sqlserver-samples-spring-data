@@ -45,68 +45,63 @@ import jakarta.persistence.Table;
                @CheckConstraint(
                        name = "CK_Sales_Invoices_ReturnedDeliveryData_Must_Be_Valid_JSON",
                        constraint = "([ReturnedDeliveryData] IS NULL OR "
-                                    + "isjson([ReturnedDeliveryData])<>(0))"
+                               + "isjson([ReturnedDeliveryData])<>(0))"
                )
        }
 )
-public class Invoice
-        extends MappedInvoice {
+public class Invoice extends MappedInvoice {
 
     /**
-     * The name of the attribute of the
-     * {@code FK_Sales_Invoices_SalespersonPersonID_Application_People} foreign key. The value is
-     * {@value}.
+     * The name of the attribute of the {@code FK_Sales_Invoices_SalespersonPersonID_Application_People} foreign key.
+     * The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_SALESPERSON_PERSON = "salespersonPerson";
 
     /**
-     * The name of the attribute of the
-     * {@code FK_Sales_Invoices_PackedByPersonID_Application_People} foreign key. The value is
-     * {@value}.
+     * The name of the attribute of the {@code FK_Sales_Invoices_PackedByPersonID_Application_People} foreign key. The
+     * value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_PACKED_BY_PERSON = "packedByPerson";
 
     /**
-     * The name of the attribute of the {@code FK_Sales_Invoices_Application_People} foreign key.
-     * The value is {@value}.
+     * The name of the attribute of the {@code FK_Sales_Invoices_Application_People} foreign key. The value is
+     * {@value}.
      */
     public static final String ATTRIBUTE_NAME_LAST_EDITED_BY_PERSON = "lastEditedByPerson";
 
     /**
-     * The name of the attribute of the {@code FK_Sales_Invoices_CustomerID_Sales_Customers} foreign
-     * key. The value is {@value}.
+     * The name of the attribute of the {@code FK_Sales_Invoices_CustomerID_Sales_Customers} foreign key. The value is
+     * {@value}.
      */
     public static final String ATTRIBUTE_NAME_CUSTOMER = "customer";
 
     /**
-     * The name of the attribute of the {@code FK_Sales_Invoices_BillToCustomerID_Sales_Customers}
-     * foreign key. The value is {@value}.
+     * The name of the attribute of the {@code FK_Sales_Invoices_BillToCustomerID_Sales_Customers} foreign key. The
+     * value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_BILL_TO_CUSTOMER = "billToCustomer";
 
     /**
-     * The name of the attribute of the {@code FK_Sales_Invoices_OrderID_Sales_Orders} foreign key.
-     * The value is {@value}.
+     * The name of the attribute of the {@code FK_Sales_Invoices_OrderID_Sales_Orders} foreign key. The value is
+     * {@value}.
      */
     public static final String ATTRIBUTE_NAME_ORDER = "order";
 
     /**
-     * The name of the attribute of the
-     * {@code FK_Sales_Invoices_DeliveryMethodID_Application_DeliveryMethods} foreign key. The value
-     * is {@value}.
+     * The name of the attribute of the {@code FK_Sales_Invoices_DeliveryMethodID_Application_DeliveryMethods} foreign
+     * key. The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_DELIVERY_METHOD = "deliveryMethod";
 
     /**
-     * The name of the attribute of the {@code FK_Sales_Invoices_ContactPersonID_Application_People}
-     * foreign key. The value is {@value}.
+     * The name of the attribute of the {@code FK_Sales_Invoices_ContactPersonID_Application_People} foreign key. The
+     * value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_CONTACT_PERSON = "contactPerson";
 
     /**
-     * The name of the attribute of the
-     * {@code FK_Sales_Invoices_AccountsPersonID_Application_People} foreign key. The value is
-     * {@value}.
+     * The name of the attribute of the {@code FK_Sales_Invoices_AccountsPersonID_Application_People} foreign key. The
+     * value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_ACCOUNTS_PERSON = "accountsPerson";
 
@@ -122,8 +117,8 @@ public class Invoice
     // --------------------------------------------------------------------------- salespersonPerson
 
     /**
-     * Returns the {@code Person} which the
-     * {@code FK_Sales_Invoices_SalespersonPersonID_Application_People} foreign key references.
+     * Returns the {@code Person} which the {@code FK_Sales_Invoices_SalespersonPersonID_Application_People} foreign key
+     * references.
      *
      * @return the {@code Person} referenced; {@code null} when none is.
      */
@@ -132,9 +127,8 @@ public class Invoice
     }
 
     /**
-     * Replaces the {@code Person} which the
-     * {@code FK_Sales_Invoices_SalespersonPersonID_Application_People} foreign key references, and
-     * the value of the column it consists of.
+     * Replaces the {@code Person} which the {@code FK_Sales_Invoices_SalespersonPersonID_Application_People} foreign
+     * key references, and the value of the column it consists of.
      *
      * @param salespersonPerson the {@code Person} to reference; {@code null} for none.
      */
@@ -146,8 +140,8 @@ public class Invoice
     // ------------------------------------------------------------------------------ packedByPerson
 
     /**
-     * Returns the {@code Person} which the
-     * {@code FK_Sales_Invoices_PackedByPersonID_Application_People} foreign key references.
+     * Returns the {@code Person} which the {@code FK_Sales_Invoices_PackedByPersonID_Application_People} foreign key
+     * references.
      *
      * @return the {@code Person} referenced; {@code null} when none is.
      */
@@ -156,9 +150,8 @@ public class Invoice
     }
 
     /**
-     * Replaces the {@code Person} which the
-     * {@code FK_Sales_Invoices_PackedByPersonID_Application_People} foreign key references, and the
-     * value of the column it consists of.
+     * Replaces the {@code Person} which the {@code FK_Sales_Invoices_PackedByPersonID_Application_People} foreign key
+     * references, and the value of the column it consists of.
      *
      * @param packedByPerson the {@code Person} to reference; {@code null} for none.
      */
@@ -170,8 +163,7 @@ public class Invoice
     // -------------------------------------------------------------------------- lastEditedByPerson
 
     /**
-     * Returns the {@code Person} which the {@code FK_Sales_Invoices_Application_People} foreign key
-     * references.
+     * Returns the {@code Person} which the {@code FK_Sales_Invoices_Application_People} foreign key references.
      *
      * @return the {@code Person} referenced; {@code null} when none is.
      */
@@ -180,8 +172,8 @@ public class Invoice
     }
 
     /**
-     * Replaces the {@code Person} which the {@code FK_Sales_Invoices_Application_People} foreign
-     * key references, and the value of the column it consists of.
+     * Replaces the {@code Person} which the {@code FK_Sales_Invoices_Application_People} foreign key references, and
+     * the value of the column it consists of.
      *
      * @param lastEditedByPerson the {@code Person} to reference; {@code null} for none.
      */
@@ -193,8 +185,8 @@ public class Invoice
     // ------------------------------------------------------------------------------------ customer
 
     /**
-     * Returns the {@code Customer} which the {@code FK_Sales_Invoices_CustomerID_Sales_Customers}
-     * foreign key references.
+     * Returns the {@code Customer} which the {@code FK_Sales_Invoices_CustomerID_Sales_Customers} foreign key
+     * references.
      *
      * @return the {@code Customer} referenced; {@code null} when none is.
      */
@@ -203,8 +195,8 @@ public class Invoice
     }
 
     /**
-     * Replaces the {@code Customer} which the {@code FK_Sales_Invoices_CustomerID_Sales_Customers}
-     * foreign key references, and the value of the column it consists of.
+     * Replaces the {@code Customer} which the {@code FK_Sales_Invoices_CustomerID_Sales_Customers} foreign key
+     * references, and the value of the column it consists of.
      *
      * @param customer the {@code Customer} to reference; {@code null} for none.
      */
@@ -216,8 +208,8 @@ public class Invoice
     // ------------------------------------------------------------------------------ billToCustomer
 
     /**
-     * Returns the {@code Customer} which the
-     * {@code FK_Sales_Invoices_BillToCustomerID_Sales_Customers} foreign key references.
+     * Returns the {@code Customer} which the {@code FK_Sales_Invoices_BillToCustomerID_Sales_Customers} foreign key
+     * references.
      *
      * @return the {@code Customer} referenced; {@code null} when none is.
      */
@@ -226,9 +218,8 @@ public class Invoice
     }
 
     /**
-     * Replaces the {@code Customer} which the
-     * {@code FK_Sales_Invoices_BillToCustomerID_Sales_Customers} foreign key references, and the
-     * value of the column it consists of.
+     * Replaces the {@code Customer} which the {@code FK_Sales_Invoices_BillToCustomerID_Sales_Customers} foreign key
+     * references, and the value of the column it consists of.
      *
      * @param billToCustomer the {@code Customer} to reference; {@code null} for none.
      */
@@ -240,8 +231,7 @@ public class Invoice
     // --------------------------------------------------------------------------------------- order
 
     /**
-     * Returns the {@code Order} which the {@code FK_Sales_Invoices_OrderID_Sales_Orders} foreign
-     * key references.
+     * Returns the {@code Order} which the {@code FK_Sales_Invoices_OrderID_Sales_Orders} foreign key references.
      *
      * @return the {@code Order} referenced; {@code null} when none is.
      */
@@ -250,8 +240,8 @@ public class Invoice
     }
 
     /**
-     * Replaces the {@code Order} which the {@code FK_Sales_Invoices_OrderID_Sales_Orders} foreign
-     * key references, and the value of the column it consists of.
+     * Replaces the {@code Order} which the {@code FK_Sales_Invoices_OrderID_Sales_Orders} foreign key references, and
+     * the value of the column it consists of.
      *
      * @param order the {@code Order} to reference; {@code null} for none.
      */
@@ -264,8 +254,7 @@ public class Invoice
 
     /**
      * Returns the {@code DeliveryMethod} which the
-     * {@code FK_Sales_Invoices_DeliveryMethodID_Application_DeliveryMethods} foreign key
-     * references.
+     * {@code FK_Sales_Invoices_DeliveryMethodID_Application_DeliveryMethods} foreign key references.
      *
      * @return the {@code DeliveryMethod} referenced; {@code null} when none is.
      */
@@ -275,8 +264,8 @@ public class Invoice
 
     /**
      * Replaces the {@code DeliveryMethod} which the
-     * {@code FK_Sales_Invoices_DeliveryMethodID_Application_DeliveryMethods} foreign key
-     * references, and the value of the column it consists of.
+     * {@code FK_Sales_Invoices_DeliveryMethodID_Application_DeliveryMethods} foreign key references, and the value of
+     * the column it consists of.
      *
      * @param deliveryMethod the {@code DeliveryMethod} to reference; {@code null} for none.
      */
@@ -288,8 +277,8 @@ public class Invoice
     // ------------------------------------------------------------------------------- contactPerson
 
     /**
-     * Returns the {@code Person} which the
-     * {@code FK_Sales_Invoices_ContactPersonID_Application_People} foreign key references.
+     * Returns the {@code Person} which the {@code FK_Sales_Invoices_ContactPersonID_Application_People} foreign key
+     * references.
      *
      * @return the {@code Person} referenced; {@code null} when none is.
      */
@@ -298,9 +287,8 @@ public class Invoice
     }
 
     /**
-     * Replaces the {@code Person} which the
-     * {@code FK_Sales_Invoices_ContactPersonID_Application_People} foreign key references, and the
-     * value of the column it consists of.
+     * Replaces the {@code Person} which the {@code FK_Sales_Invoices_ContactPersonID_Application_People} foreign key
+     * references, and the value of the column it consists of.
      *
      * @param contactPerson the {@code Person} to reference; {@code null} for none.
      */
@@ -312,8 +300,8 @@ public class Invoice
     // ------------------------------------------------------------------------------ accountsPerson
 
     /**
-     * Returns the {@code Person} which the
-     * {@code FK_Sales_Invoices_AccountsPersonID_Application_People} foreign key references.
+     * Returns the {@code Person} which the {@code FK_Sales_Invoices_AccountsPersonID_Application_People} foreign key
+     * references.
      *
      * @return the {@code Person} referenced; {@code null} when none is.
      */
@@ -322,9 +310,8 @@ public class Invoice
     }
 
     /**
-     * Replaces the {@code Person} which the
-     * {@code FK_Sales_Invoices_AccountsPersonID_Application_People} foreign key references, and the
-     * value of the column it consists of.
+     * Replaces the {@code Person} which the {@code FK_Sales_Invoices_AccountsPersonID_Application_People} foreign key
+     * references, and the value of the column it consists of.
      *
      * @param accountsPerson the {@code Person} to reference; {@code null} for none.
      */

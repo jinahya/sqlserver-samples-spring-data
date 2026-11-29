@@ -34,18 +34,15 @@ import jakarta.persistence.Table;
  */
 @Entity(name = "DboSalesQuoteDetail")
 @Table(schema = MappedSalesQuoteDetail.TABLE_SCHEMA, name = MappedSalesQuoteDetail.TABLE_NAME)
-public class SalesQuoteDetail
-        extends MappedSalesQuoteDetail {
+public class SalesQuoteDetail extends MappedSalesQuoteDetail {
 
     /**
-     * The name of the attribute of the {@code FK_QuoteDetail_Quote} foreign key. The value is
-     * {@value}.
+     * The name of the attribute of the {@code FK_QuoteDetail_Quote} foreign key. The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_QUOTE = "quote";
 
     /**
-     * The name of the attribute of the {@code FK_QuoteDetail_Item} foreign key. The value is
-     * {@value}.
+     * The name of the attribute of the {@code FK_QuoteDetail_Item} foreign key. The value is {@value}.
      */
     public static final String ATTRIBUTE_NAME_ITEM = "item";
 
@@ -61,8 +58,7 @@ public class SalesQuoteDetail
     // --------------------------------------------------------------------------------------- quote
 
     /**
-     * Returns the {@code SalesQuote} which the {@code FK_QuoteDetail_Quote} foreign key
-     * references.
+     * Returns the {@code SalesQuote} which the {@code FK_QuoteDetail_Quote} foreign key references.
      *
      * @return the {@code SalesQuote} referenced; {@code null} when none is.
      */
@@ -71,8 +67,8 @@ public class SalesQuoteDetail
     }
 
     /**
-     * Replaces the {@code SalesQuote} which the {@code FK_QuoteDetail_Quote} foreign key
-     * references, and the value of the column it consists of.
+     * Replaces the {@code SalesQuote} which the {@code FK_QuoteDetail_Quote} foreign key references, and the value of
+     * the column it consists of.
      *
      * @param quote the {@code SalesQuote} to reference; {@code null} for none.
      */
@@ -93,8 +89,8 @@ public class SalesQuoteDetail
     }
 
     /**
-     * Replaces the {@code Item} which the {@code FK_QuoteDetail_Item} foreign key references, and
-     * the value of the column it consists of.
+     * Replaces the {@code Item} which the {@code FK_QuoteDetail_Item} foreign key references, and the value of the
+     * column it consists of.
      *
      * @param item the {@code Item} to reference; {@code null} for none.
      */
